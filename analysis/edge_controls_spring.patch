@@ -1,0 +1,91 @@
+Not applied. Adds sim.set({ spring: 'silent_stud' }) with the names of engine/springs.js, and lets the solver look at a lifted curve and the coils under it one plane at a time.
+Left out so that the engine stays the one that gave the printed results. Tested against it on 2026-12-24: the untouched watch gives the same readout to the last digit through five settings. Apply: git apply analysis/edge_controls_spring.patch
+
+--- a/engine/engine.js
++++ b/engine/engine.js
+@@ -19,6 +19,7 @@
+ // Frames, signs and names: CONTRIBUTING.md. Inside everything is SI. The wheel turns clockwise, so psi falls.
+ 
+ import { makeHairspring } from './hairspring.js';
++import { SPRINGS } from './springs.js';
+ import { makeMainspring } from './mainspring.js';
+ import { makePositions } from './positions.js';
+ import { makeTrain, oilAge } from './train.js';
+@@ -48,14 +49,15 @@
+ export const HARDEST = { g_ms: 1600, spin_ms: 1e6, why: 'No watch part survives this blow.' };
+ 
+ // ---- the hairspring, solved by hairspring.js and laid out as plain arrays so a worker can post it -------------------------
+-// spec: { bend: {at, mm}|null, index_deg, pinGap_mm, pinningShift_deg (turns the place where the wire leaves the collet, wire recut to the beat), lean_mm (where the wire rests between the pins), temperature, gravity: [gx, gy], freq }. About 30 ms once warm.
++// spec: { spring: a name from springs.js, bend: {at, mm}|null, index_deg, pinGap_mm, pinningShift_deg (turns the place where the wire leaves the collet, wire recut to the beat), lean_mm (where the wire rests between the pins), temperature, gravity: [gx, gy], freq }. About 30 ms once warm.
+ const springs = new Map();
+ export function buildSpring(params, spec) {
+   const { gravity = [0, 0], ...shape } = spec, key = JSON.stringify([shape, params.hairspring, params.balance?.inertia, params.beat]);
+   let s = springs.get(key);
+   if (!s) {
++    const fitted = { ...SPRINGS[shape.spring ?? 'eta'].options }; if (fitted.pinningShift_deg !== undefined) fitted.pinningShift_deg += shape.pinningShift_deg ?? 0;       // the turned pinning point comes on top
+     const P2 = shape.freq ? { ...params, beat: { ...params.beat, beats_per_hour: shape.freq * 7200 } } : params;
+-    s = makeHairspring(P2, { bend: shape.bend ?? undefined, index_deg: shape.index_deg ?? 0, pinGap_mm: shape.pinGap_mm, pin_offset: shape.lean_mm ?? 0, ...(shape.pinningShift_deg === undefined ? {} : { pinningShift_deg: shape.pinningShift_deg, recut: true }), temperature: shape.temperature ?? 20, elements: shape.elements ?? 140 });
++    s = makeHairspring(P2, { bend: shape.bend ?? undefined, index_deg: shape.index_deg ?? 0, pinGap_mm: shape.pinGap_mm, pin_offset: shape.lean_mm ?? 0, ...(shape.pinningShift_deg === undefined ? {} : { pinningShift_deg: shape.pinningShift_deg, recut: true }), temperature: shape.temperature ?? 20, elements: shape.elements ?? 140, ...fitted });
+     springs.set(key, s); if (springs.size > 8) springs.delete(springs.keys().next().value);
+   }
+   return compileSpring(s.table({ thetaMax: 350 * DEG, n: shape.knots ?? 81, gravity: [gravity[0], gravity[1], 0] }), s, spec);
+@@ -95,6 +97,7 @@
+     teeth('third_pinion') / teeth('centre_wheel'), teeth('centre_pinion') / teeth('barrel')];
+   const trainRatio = ratios.reduce((a, b) => a * b, 1);           // barrel turns per escape wheel turn
+   const set = {                                                    // everything sim.set() may change
++    spring: 'eta',                                                 // which hairspring is fitted: a name from springs.js
+     windTurns: null, gravity: [0, 0, G0], temperature: 20, pressure_hPa: 1013.25, pinGap_mm: P('hairspring', 'pin_gap', 0.015), oil: { balance: 0, pallet: 0, train: 0 },
+     trainRipple: true,                                             // the push breathes as train teeth come and go. settle() works on the mean
+     poise: { ug_cm: P('balance', 'poise_error', 0), angle: 0 }, beatErrorDeg: 0, indexDeg: 0, springBend_mm: 0, pinningShift_deg: P('hairspring', 'pinning_shift', 0), pinLean_mm: 0,
+@@ -196,7 +199,7 @@
+     placeStones();
+   }
+ 
+-  const springSpec = () => ({ bend: typeof set.springBend_mm === 'object' ? (set.springBend_mm?.mm ? set.springBend_mm : null) : set.springBend_mm ? { at: 0.93, mm: set.springBend_mm } : null,
++  const springSpec = () => ({ ...(set.spring === 'eta' ? {} : { spring: set.spring }), bend: typeof set.springBend_mm === 'object' ? (set.springBend_mm?.mm ? set.springBend_mm : null) : set.springBend_mm ? { at: 0.93, mm: set.springBend_mm } : null,
+     index_deg: set.indexDeg, pinGap_mm: set.pinGap_mm, pinningShift_deg: set.pinningShift_deg, lean_mm: set.pinLean_mm, temperature: set.temperature, gravity: [set.gravity[0], set.gravity[1]], freq: set.freq });
+   let wanted = '';
+   function askSpring() {                                            // the wire has changed: solve it here, or let the caller's worker do it
+@@ -869,9 +872,10 @@
+         if (k === 'oilYears') continue;
+         if (k === 'windTurns') { wind = set.windTurns = Math.max(0, Math.min(fullTurns, s.windTurns)); if (broken?.kind === 'run_down') broken = null; continue; }
+         if (!(k in set) && k !== 'rateTrim') throw new Error(`engine.set: no such setting '${k}'. There are: ${Object.keys(set).join(', ')}`);
++        if (k === 'spring' && !SPRINGS[s.spring]) throw new Error(`engine.set: no spring called '${s.spring}'. There are: ${Object.keys(SPRINGS).join(', ')}`);
+         set[k] = (typeof s[k] === 'object' && !Array.isArray(s[k]) && s[k] !== null) ? { ...set[k], ...s[k] } : s[k];
+       }
+-      if (['springBend_mm', 'indexDeg', 'pinGap_mm', 'pinningShift_deg', 'pinLean_mm', 'temperature', 'gravity', 'freq'].some(k => k in s)) askSpring();
++      if (['spring', 'springBend_mm', 'indexDeg', 'pinGap_mm', 'pinningShift_deg', 'pinLean_mm', 'temperature', 'gravity', 'freq'].some(k => k in s)) askSpring();
+       refresh(); if ('stoneShift' in s || 'drawShift' in s) { mislocks = 0; if (broken?.kind === 'no_lock') broken = null; reseat(); }
+       return sim;
+     },
+--- a/engine/hairspring.js
++++ b/engine/hairspring.js
+@@ -228,6 +228,7 @@
+ 
+   // fine rest curve, then nodes: one group of arcs from collet to pins, one from pins to stud
+   const rc = restCurve(g), L = rc.L * sL;
++  const lifted = rc.terminal ? rc.L - rc.terminal.l.reduce((a, b) => a + b, 0) : Infinity;   // from here on the wire lies in a plane of its own, over the flat coils
+   const freeSprung = opts.pinGap_mm === null || opts.freeSprung === true || (opts.pinGap_mm === undefined && curve.type !== 'flat');
+   const lerp = (X, Y, q) => { let lo = 0, hi = X.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (X[m] <= q) lo = m; else hi = m; } const t = (q - X[lo]) / (X[hi] - X[lo]); return Y[lo] + t * (Y[hi] - Y[lo]); };
+   const endR = Math.hypot(rc.xs.at(-1), rc.ys.at(-1));
+@@ -403,16 +404,18 @@
+   // Clear space between neighbouring coils, metal to metal, in m; below zero the solved coils overlap, which means that in the watch
+   // they touch. The neighbour is looked for four arcs either way from the place one full turn on in the tangent angle, and the nearest
+   // point there counts: on the outward step of the last coil the tangent swings back, so equal directions alone point at the wrong place.
++  // A lifted curve passes over the flat coils, so a flat coil whose nearest neighbour is lifted does not count; it winds
++  // inward, so its own next turn lies on the inner side.
+   function coilGap() {
+     let j = 0, best = Infinity, bi = 0; const dir = Math.sign(p[N] - p[0]) || 1;
+     for (let h = 0; h < 2 * N; h++) {                                      // every node and the middle of every arc
+       const i = h >> 1, mid = h & 1, pi = mid ? (p[i] + p[i + 1]) / 2 : p[i], bow = mid ? dir * (p[i + 1] - p[i]) * ds[i] / 8 : 0;
+       const want = pi + dir * TAU; if (j < i) j = i; while (j < N && dir * (p[j + 1] - want) < 0) j++; if (j >= N) break;
+-      const nx = Math.sin(pi) * dir, ny = -Math.cos(pi) * dir, qx = (mid ? (X[i] + X[i + 1]) / 2 : X[i]) + bow * nx, qy = (mid ? (Y[i] + Y[i + 1]) / 2 : Y[i]) + bow * ny; let near = Infinity, g = Infinity;
++      const nx = Math.sin(pi) * dir, ny = -Math.cos(pi) * dir, qx = (mid ? (X[i] + X[i + 1]) / 2 : X[i]) + bow * nx, qy = (mid ? (Y[i] + Y[i + 1]) / 2 : Y[i]) + bow * ny; let near = Infinity, g = Infinity; const side = sn[i] < lifted - 1e-9 ? 1 : -1;
+       for (let k = Math.max(i + 6, j - 4); k < Math.min(N, j + 5); k++) {
+         const ax = X[k] - qx, ay = Y[k] - qy, bx = X[k + 1] - X[k], by = Y[k + 1] - Y[k], u = Math.max(0, Math.min(1, -(ax * bx + ay * by) / (bx * bx + by * by))), x = ax + u * bx, y = ay + u * by, d = x * x + y * y;
+         // the chord of a curved arc lies inside it by l^2 u(1-u) curvature / 2
+-        if (d < near) { near = d; g = Math.sign(x * nx + y * ny) * Math.sqrt(d) + dir * (p[k + 1] - p[k]) * ds[k] * u * (1 - u) / 2 - thick; }
++        if (d < near) { near = d; g = side * (Math.sign(x * nx + y * ny) * Math.sqrt(d) + dir * (p[k + 1] - p[k]) * ds[k] * u * (1 - u) / 2) - thick; if (side > 0 && sn[k + 1] > lifted + 1e-9) g = Infinity; }
+       }
+       if (g < best) { best = g; bi = i; }
+     }

@@ -1,0 +1,28 @@
+{
+  "main_plate": [
+    {"q": "does", "say": "I weigh eleven grams. So do the four bridges and the full barrel, all together.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 8"},
+    {"q": "shape", "say": "Under the barrel less than half a millimetre of me is left.", "tag": "measured", "src": "movement.yaml, stack.barrel_floor, from ETA CT 6497-1 2016 p12"},
+    {"q": "fails", "say": "Undo my screws once too often and they turn without biting. Never hammer the hole smaller; cut it clean.", "tag": "published", "src": "Schultz 1924, section 159, p74"},
+    {"q": "fails", "say": "A short pivot can wear me oval from below. From above the hole looks round, but black dirt gives it away.", "tag": "published", "src": "Schultz 1924, section 564, p230"},
+    {"q": "learned", "say": "In 1924 a master reckoned a third of fine watches in for repair were magnetised. I am brass. Blame the steel.", "tag": "published", "src": "Schultz 1924, sections 25 and 1092, p448"}
+  ],
+  "plate_ink": [
+    {"q": "made", "say": "My words are ours, not the factory's: lacquer in letters cut four hundredths of a millimetre deep.", "tag": "calculated", "src": "crew/parts/plate.py"}
+  ],
+  "minute_wheel_post": [
+    {"q": "does", "say": "I get a drop of thick oil. The teeth that turn round me get none.", "tag": "published", "src": "ETA CT 6497-1 2016 p10 and p11"}
+  ],
+  "yoke_post": [
+    {"q": "does", "say": "Pull the crown nine tenths of a millimetre and the yoke swings on me. I do not move.", "tag": "published", "src": "ETA IH 6497-1 v10 p6, travel 0.90"}
+  ],
+  "setting_wheel_post_1": [
+    {"q": "does", "say": "The wheel on me and the one on my twin are the same part. ETA prints it: identical.", "tag": "published", "src": "ETA CT 6497-1 2016 p4 and p11, positions 8 and 9"}
+  ],
+  "setting_wheel_post_2": [
+    {"q": "fails", "say": "I am pressed in, not screwed. If I come loose, my wheel leans, and setting the hands feels rough.", "tag": "guess", "src": "crew/parts/plate.py: pressed in, 5 um"}
+  ],
+  "case_screw": [
+    {"q": "does", "say": "Two of us hold the whole movement in its case. Two more screws hold the dial, and that is all.", "tag": "published", "src": "ETA IH 6497-1 v10 p2"},
+    {"q": "shape", "say": "My twin does not stand opposite me: 43.9 degrees on one side, 50.2 on the other.", "tag": "published", "src": "ETA IH 6497-1 v10 p6, validation/FACTORY.md"}
+  ]
+}

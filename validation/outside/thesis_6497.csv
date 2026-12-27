@@ -1,0 +1,20 @@
+# Everything one thesis measured on one new ETA 6497-1, and what it took from elsewhere for its own model. Read 2026-12-24 from the PDF, tables, text and figures.
+# Source: B. Naperkoski, Exploring the dynamics of a mechanical watch lever escapement, Virginia Tech, 2022, https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content
+# how: weighed, timed, filmed = measured on the watch. drawn = worked out from the author's computer drawing, traced from microscope photographs. taken = a number from another source. fitted = chosen so that the author's own model keeps time.
+# Not measured there: hairspring stiffness, mainspring torque, friction, restitution, swing in any other position or at any other hour.
+id,what,value,unit,error,how,page,note
+balance_mass,"balance with staff, roller, jewel and collet, no hairspring",199.0,mg,0.2,weighed,"p60, Table 4",used in movement.yaml since 24 December 2026
+balance_mass_drawn,the same in the author's drawing,178.0,mg,,drawn,"p60, Table 4","10 percent too light, so the inertia below is probably too low as well"
+balance_inertia,"balance, no hairspring",55.6,mg*cm2,,drawn,"p76, Table 5 and p89, Table 16","times 199.0/178.0 gives 62.2; the 1981 Unitas sheet says 63"
+fork_mass,"pallet fork with stones and arbor",14.2,mg,0.2,weighed,"p60, Table 4",the drawing gives 13.6
+fork_inertia,"pallet fork with stones and arbor",0.510,mg*cm2,,drawn,"p89, Table 16",
+wheel_mass,escape wheel with pinion,20.1,mg,0.2,weighed,"p60, Table 4",the drawing gives 20.2
+wheel_inertia,escape wheel with pinion,0.772,mg*cm2,,drawn,"p89, Table 16",drawn as steel throughout
+lift,lift angle,44.93,deg,,drawn,p56,ETA prints 44
+swing,"true swing, fully wound, ten minutes later, in its case",192.36,deg,,filmed,"p45, p48, Figure 13","from two pictures at rest, 240 a second. The angle is taken between two arms of the balance, 24.71 degrees apart, and 360 is added. The balance has three equal arms and the text does not say how the right one was known, so the full travel may be any multiple of 120 degrees, more or less 24.71: a swing of 167.6, 192.4, 227.6, 252.4, 287.6, 312.4 or 347.6"
+rate,"mean of four recordings of about 12 hours",6.17,s/day,0.98,timed,"p47, Table 1",position not stated
+brake,"balance running down alone, lying, dial down, on a levelled plate",,,,timed,"p70 and p78, Table 6",spin_down_6497.csv
+wheel_torque,torque at the escape wheel,3.6509,uN*m,,taken,"p86, p87","20 N mm for pocket watches from a public forum, times 80 percent from a study of gears for space, over 4400"
+friction,"stones on wheel, jewel on fork",0.10,,,taken,"p88, Table 12",
+friction_pins,hairspring on the index pin,0.5,,,taken,"p88, Table 12",
+own_model,swing at which the author's own model settles,2.98,rad,,computed,"p103, Table 20",171 degrees; it was started near the filmed swing and ran 17 seconds

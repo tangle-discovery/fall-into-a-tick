@@ -1,0 +1,113 @@
+{
+ "what": "drag in N m s that loses the same as the air in one swing of 329 deg, half plane over the bridges: rim, bars (arms and heads)",
+ "smooth rim, 7.0 mm, as the engine has it": [
+  2.300154569242421e-10,
+  4.01010259001507e-11
+ ],
+ "drawn rim, 6.5 mm, no heads": [
+  1.807974370339214e-10,
+  3.168883977205066e-11
+ ],
+ "drawn rim with 18 heads": [
+  1.7357444193516312e-10,
+  4.8391783290888585e-11
+ ],
+ "heads, drag number x 0.6": [
+  1.7593395821787222e-10,
+  4.284620742435514e-11
+ ],
+ "heads, drag number x 1.6": [
+  1.708144033754642e-10,
+  5.5008239532519547e-11
+ ],
+ "added": {
+  "low": 6.293888836255282e-12,
+  "heads": 9.47994842007964e-12,
+  "stronger_heads": 1.3336366102011673e-11,
+  "gaps_filled_solid": 4.921801989032069e-11,
+  "each_alone_in_still_air": 1.3492839757637836e-10,
+  "drawn_against_smooth": -4.815025759834112e-11
+ },
+ "engine": {
+  "what": "half a turn down, true swing in degrees, rate in s/day; hanging is the mean of four positions; change is against the smooth rim",
+  "smooth": {
+   "lying_deg": 329.45895651532913,
+   "lying_s_per_day": -3.03052053988786,
+   "hanging_deg": 278.58566133625266,
+   "hanging_s_per_day": -9.405312324362036
+  },
+  "low": {
+   "lying_deg": 326.7651032823126,
+   "lying_s_per_day": -3.3705188959331167,
+   "hanging_deg": 276.65647427630995,
+   "hanging_s_per_day": -9.660004893533713,
+   "change": {
+    "lying_deg": -2.6938532330165117,
+    "lying_s_per_day": -0.33999835604525686,
+    "hanging_deg": -1.9291870599427057,
+    "hanging_s_per_day": -0.25469256917167726
+   }
+  },
+  "heads": {
+   "lying_deg": 325.4268240072969,
+   "lying_s_per_day": -3.53815244399982,
+   "hanging_deg": 275.69577865882997,
+   "hanging_s_per_day": -9.788277893252584,
+   "change": {
+    "lying_deg": -4.032132508032248,
+    "lying_s_per_day": -0.5076319041119604,
+    "hanging_deg": -2.8898826774226904,
+    "hanging_s_per_day": -0.38296556889054756
+   }
+  },
+  "stronger_heads": {
+   "lying_deg": 323.82748293062116,
+   "lying_s_per_day": -3.737357802419794,
+   "hanging_deg": 274.5467669621957,
+   "hanging_s_per_day": -9.94312851324004,
+   "change": {
+    "lying_deg": -5.631473584707976,
+    "lying_s_per_day": -0.7068372625319341,
+    "hanging_deg": -4.038894374056952,
+    "hanging_s_per_day": -0.5378161888780042
+   }
+  },
+  "gaps_filled_solid": {
+   "lying_deg": 309.9867510550456,
+   "lying_s_per_day": -5.420958840752732,
+   "hanging_deg": 264.53850674292346,
+   "hanging_s_per_day": -11.368147892053138,
+   "change": {
+    "lying_deg": -19.472205460283533,
+    "lying_s_per_day": -2.390438300864872,
+    "hanging_deg": -14.047154593329196,
+    "hanging_s_per_day": -1.9628355676911013
+   }
+  },
+  "each_alone_in_still_air": {
+   "lying_deg": 282.94821750165715,
+   "lying_s_per_day": -8.686230463373334,
+   "hanging_deg": 244.6153707226079,
+   "hanging_s_per_day": -14.812810227262396,
+   "change": {
+    "lying_deg": -46.51073901367198,
+    "lying_s_per_day": -5.655709923485475,
+    "hanging_deg": -33.97029061364475,
+    "hanging_s_per_day": -5.40749790290036
+   }
+  },
+  "drawn_against_smooth": {
+   "lying_deg": 342.09575388708015,
+   "lying_s_per_day": 964.5362925361944,
+   "hanging_deg": 294.8999635902479,
+   "hanging_s_per_day": -7.365012064191934,
+   "lying_says": "rebanking",
+   "change": {
+    "lying_deg": 12.636797371751015,
+    "lying_s_per_day": 967.5668130760823,
+    "hanging_deg": 16.314302253995265,
+    "hanging_s_per_day": 2.0403002601701026
+   }
+  }
+ }
+}

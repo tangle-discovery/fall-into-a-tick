@@ -1,0 +1,12 @@
+# Things commonly said about this watch, checked
+
+Written 2026-12-24. Each line: what was said, what the sources say, and how sure we are.
+
+| Said | Verdict | What we found |
+|---|---|---|
+| 21 turns of the crown | True as ETA's minimum, not enough for the full run | ETA prints "number of turns, minimum 21" (manufacturing sheet IH 6497-1 version 10, 25.01.2012, p4, [sheet](http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf)). The winding pinion has 13 teeth and the ratchet wheel 56, counted on ETA's drawing, so 21 turns move the barrel 21 x 13 / 56 = 4.88 turns. The barrel turns once in 88 / 12 = 7.33 hours, so that is 35.8 hours of running. |
+| 46 hours of running | True, but it takes 27 turns | Same sheet, p3: 46 h at least, dial up. 46 / 7.33 x 56 / 13 = 27.0 turns. The two ETA figures do not describe the same winding, and ETA does not say why. |
+| Less than a joule in a day and a half | True, about half a joule | ETA's torque, 19.13 N mm half a turn from full and 15.40 after 24 h (same sheet, p2), taken as a straight line, gives 0.51 J at the barrel over the 21 turns (36 h). That is about 4 millionths of a watt. Computed here; ETA's two figures are a most and a least, so allow 10 percent. |
+| Five beats a second | True | 18000 beats an hour (same sheet, p1). The balance makes two and a half full swings a second. |
+| About 130 parts | Not confirmed; high for the bare movement | No source on file gives a total. ETA's list (CT 6497-1 FDE 482160 10, 08.02.2016, p3; later issue at [ETA](https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/)) comes to 49 pieces as delivered, 13 of them screws, taking two dial fasteners. Taking apart what ETA supplies assembled (10 jewels pressed in, two shock settings of 5 pieces, barrel 4, wheels and pinions, lever 5, balance 7, index and stud holder) gives about 90. That second figure is our own count, and could be off by 10. Case, dial, hands and crown would bring a finished watch nearer 130. |
+| A few hundredths of a millimetre | True for the play at the ends of the arbors and for the hairspring; pivots are finer | Hairspring 0.044 mm thick (measured on ETA's drawing, give or take 0.002). End play drawn 0.04 mm. Between balance pivot (0.11) and its hole (0.12) there is one hundredth ([1981 Unitas sheet](https://myretrowatches.co.uk/wp-content/uploads/2025/06/FHF-6497-6498-Parts-List.pdf), read from its text layer). |

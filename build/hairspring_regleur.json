@@ -1,0 +1,686 @@
+{
+ "about": "node analysis/hairspring_regleur.mjs",
+ "src": "computed",
+ "held": [
+  {
+   "swing": 147.126,
+   "rate": -69.5509,
+   "own": -16.4071,
+   "torque": 4.78054
+  },
+  {
+   "swing": 174.835,
+   "rate": -46.7095,
+   "own": -13.6997,
+   "torque": 6.69296
+  },
+  {
+   "swing": 209.569,
+   "rate": -27.8223,
+   "own": -11.3657,
+   "torque": 9.56232
+  },
+  {
+   "swing": 239.114,
+   "rate": -17.0778,
+   "own": -9.9595,
+   "torque": 12.432
+  },
+  {
+   "swing": 265.262,
+   "rate": -9.94999,
+   "own": -8.98155,
+   "torque": 15.3015
+  },
+  {
+   "swing": 288.88,
+   "rate": -4.56704,
+   "own": -8.26614,
+   "torque": 18.1711
+  },
+  {
+   "swing": 310.589,
+   "rate": 0.00048393,
+   "own": -7.70636,
+   "torque": 21.0406
+  }
+ ],
+ "step1": {
+  "swings": [
+   150,
+   180,
+   210,
+   240,
+   270,
+   300,
+   312,
+   330
+  ],
+  "rows": {
+   "spring, pins closed": [
+    7.94826,
+    7.42736,
+    5.86942,
+    3.7085,
+    1.60662,
+    0.232049,
+    0,
+    0.0466406
+   ],
+   "play 10 um": [
+    -22.1454,
+    -15.1011,
+    -10.0122,
+    -6.16586,
+    -3.17502,
+    -0.808124,
+    0,
+    1.08856
+   ],
+   "play 20 um": [
+    -44.4316,
+    -30.3007,
+    -20.09,
+    -12.3719,
+    -6.3706,
+    -1.62142,
+    0,
+    2.18407
+   ],
+   "play 30 um": [
+    -66.5843,
+    -45.43,
+    -30.1296,
+    -18.5579,
+    -9.55709,
+    -2.43265,
+    0,
+    3.27699
+   ],
+   "escapement": [
+    -8.40713,
+    -5.62295,
+    -3.66969,
+    -2.25019,
+    -1.15532,
+    -0.296616,
+    0,
+    0.404477
+   ],
+   "oil and air": [
+    0.0322042,
+    0.0160355,
+    0.0176447,
+    0.0169633,
+    0.0156167,
+    -0.000135249,
+    0,
+    0.000191592
+   ],
+   "(spring without pins)": [
+    -5.84048,
+    -5.89294,
+    -5.03545,
+    -3.50511,
+    -1.76407,
+    -0.357562,
+    0,
+    0.241855
+   ],
+   "sum at 30 um": [
+    -67.011,
+    -43.6096,
+    -27.9123,
+    -17.0827,
+    -9.09017,
+    -2.49736,
+    0,
+    3.7283
+   ]
+  },
+  "oil_and_air_itself": [
+   -0.139011,
+   -0.15518,
+   -0.15357,
+   -0.154252,
+   -0.155598,
+   -0.17135,
+   -0.171215,
+   -0.171024
+  ]
+ },
+ "step2": {
+  "running": {
+   "0": {
+    "lie": 296.585,
+    "hang": 255.283,
+    "own": 4.19993,
+    "own_lie": -8.00075,
+    "own_hang": -12.2007,
+    "gap_as_run": 12.5095
+   },
+   "24": {
+    "lie": 271.982,
+    "hang": 230.561,
+    "own": 5.14013,
+    "own_lie": -8.69766,
+    "own_hang": -13.8378,
+    "gap_as_run": 15.0713
+   }
+  },
+  "rows": [
+   {
+    "turns": 12.8,
+    "touch_deg": -296.328,
+    "past_whole_coils_at_pins": -131.5,
+    "play_um": 0,
+    "wound": 6.54566,
+    "day": 8.19358,
+    "standing_first_day": -3.51643,
+    "lying_first_day": -1.8685,
+    "thickness_um": 44.4657
+   },
+   {
+    "turns": 12.925,
+    "touch_deg": -293.014,
+    "past_whole_coils_at_pins": -86.5,
+    "play_um": 0,
+    "wound": 1.61333,
+    "day": 2.36729,
+    "standing_first_day": 0.0308758,
+    "lying_first_day": 0.784838,
+    "thickness_um": 44.6124
+   },
+   {
+    "turns": 13.05,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -41.5,
+    "play_um": 0,
+    "wound": -1.65373,
+    "day": -1.69515,
+    "standing_first_day": 2.53892,
+    "lying_first_day": 2.4975,
+    "thickness_um": 44.7575
+   },
+   {
+    "turns": 13.175,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 3.5,
+    "play_um": 0,
+    "wound": -1.39876,
+    "day": -1.66893,
+    "standing_first_day": 2.57022,
+    "lying_first_day": 2.30005,
+    "thickness_um": 44.9006
+   },
+   {
+    "turns": 13.3,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 48.5,
+    "play_um": 0,
+    "wound": 1.99258,
+    "day": 2.25495,
+    "standing_first_day": 0.193024,
+    "lying_first_day": 0.455394,
+    "thickness_um": 45.0416
+   },
+   {
+    "turns": 13.425,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 93.5,
+    "play_um": 0,
+    "wound": 6.44764,
+    "day": 7.65815,
+    "standing_first_day": -3.12429,
+    "lying_first_day": -1.91378,
+    "thickness_um": 45.1813
+   },
+   {
+    "turns": 13.55,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 138.5,
+    "play_um": 0,
+    "wound": 9.44097,
+    "day": 11.371,
+    "standing_first_day": -5.41522,
+    "lying_first_day": -3.4852,
+    "thickness_um": 45.3205
+   },
+   {
+    "turns": 13.675,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -176.5,
+    "play_um": 0,
+    "wound": 9.29898,
+    "day": 11.3206,
+    "standing_first_day": -5.4011,
+    "lying_first_day": -3.37951,
+    "thickness_um": 45.4601
+   },
+   {
+    "turns": 12.8,
+    "touch_deg": -292.808,
+    "past_whole_coils_at_pins": -131.5,
+    "play_um": 10,
+    "wound": 9.9053,
+    "day": 12.2294,
+    "standing_first_day": -6.07642,
+    "lying_first_day": -3.75234,
+    "thickness_um": 44.4657
+   },
+   {
+    "turns": 12.925,
+    "touch_deg": -287.469,
+    "past_whole_coils_at_pins": -86.5,
+    "play_um": 10,
+    "wound": 4.99529,
+    "day": 6.43362,
+    "standing_first_day": -2.54721,
+    "lying_first_day": -1.10888,
+    "thickness_um": 44.6124
+   },
+   {
+    "turns": 13.05,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -41.5,
+    "play_um": 10,
+    "wound": 1.77643,
+    "day": 2.44792,
+    "standing_first_day": -0.0919373,
+    "lying_first_day": 0.579553,
+    "thickness_um": 44.7575
+   },
+   {
+    "turns": 13.175,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 3.5,
+    "play_um": 10,
+    "wound": 2.07449,
+    "day": 2.55097,
+    "standing_first_day": -0.117635,
+    "lying_first_day": 0.358846,
+    "thickness_um": 44.9006
+   },
+   {
+    "turns": 13.3,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 48.5,
+    "play_um": 10,
+    "wound": 5.47776,
+    "day": 6.50467,
+    "standing_first_day": -2.52149,
+    "lying_first_day": -1.49458,
+    "thickness_um": 45.0416
+   },
+   {
+    "turns": 13.425,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 93.5,
+    "play_um": 10,
+    "wound": 9.91092,
+    "day": 11.8761,
+    "standing_first_day": -5.81966,
+    "lying_first_day": -3.85451,
+    "thickness_um": 45.1813
+   },
+   {
+    "turns": 13.55,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 138.5,
+    "play_um": 10,
+    "wound": 12.8549,
+    "day": 15.5086,
+    "standing_first_day": -8.05738,
+    "lying_first_day": -5.40376,
+    "thickness_um": 45.3205
+   },
+   {
+    "turns": 13.675,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -176.5,
+    "play_um": 10,
+    "wound": 12.6604,
+    "day": 15.3734,
+    "standing_first_day": -7.98716,
+    "lying_first_day": -5.27417,
+    "thickness_um": 45.4601
+   },
+   {
+    "turns": 12.8,
+    "touch_deg": -290.167,
+    "past_whole_coils_at_pins": -131.5,
+    "play_um": 20,
+    "wound": 13.2801,
+    "day": 16.285,
+    "standing_first_day": -8.65462,
+    "lying_first_day": -5.64977,
+    "thickness_um": 44.4657
+   },
+   {
+    "turns": 12.925,
+    "touch_deg": -281.854,
+    "past_whole_coils_at_pins": -86.5,
+    "play_um": 20,
+    "wound": 8.38587,
+    "day": 10.5124,
+    "standing_first_day": -5.1427,
+    "lying_first_day": -3.01613,
+    "thickness_um": 44.6124
+   },
+   {
+    "turns": 13.05,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -41.5,
+    "play_um": 20,
+    "wound": 5.21809,
+    "day": 6.60671,
+    "standing_first_day": -2.74056,
+    "lying_first_day": -1.35193,
+    "thickness_um": 44.7575
+   },
+   {
+    "turns": 13.175,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 3.5,
+    "play_um": 20,
+    "wound": 5.56375,
+    "day": 6.79165,
+    "standing_first_day": -2.82412,
+    "lying_first_day": -1.59622,
+    "thickness_um": 44.9006
+   },
+   {
+    "turns": 13.3,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 48.5,
+    "play_um": 20,
+    "wound": 8.99409,
+    "day": 10.7917,
+    "standing_first_day": -5.25478,
+    "lying_first_day": -3.4572,
+    "thickness_um": 45.0416
+   },
+   {
+    "turns": 13.425,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 93.5,
+    "play_um": 20,
+    "wound": 13.41,
+    "day": 16.1363,
+    "standing_first_day": -8.53377,
+    "lying_first_day": -5.80754,
+    "thickness_um": 45.1813
+   },
+   {
+    "turns": 13.55,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 138.5,
+    "play_um": 20,
+    "wound": 16.3055,
+    "day": 19.6891,
+    "standing_first_day": -10.7181,
+    "lying_first_day": -7.33444,
+    "thickness_um": 45.3205
+   },
+   {
+    "turns": 13.675,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -176.5,
+    "play_um": 20,
+    "wound": 16.0585,
+    "day": 19.4693,
+    "standing_first_day": -10.5916,
+    "lying_first_day": -7.18078,
+    "thickness_um": 45.4601
+   },
+   {
+    "turns": 12.8,
+    "touch_deg": -287.517,
+    "past_whole_coils_at_pins": -131.5,
+    "play_um": 30,
+    "wound": 16.6463,
+    "day": 20.3277,
+    "standing_first_day": -11.2244,
+    "lying_first_day": -7.5429,
+    "thickness_um": 44.4657
+   },
+   {
+    "turns": 12.925,
+    "touch_deg": -276.185,
+    "past_whole_coils_at_pins": -86.5,
+    "play_um": 30,
+    "wound": 11.7757,
+    "day": 14.5871,
+    "standing_first_day": -7.73028,
+    "lying_first_day": -4.91885,
+    "thickness_um": 44.6124
+   },
+   {
+    "turns": 13.05,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -41.5,
+    "play_um": 30,
+    "wound": 8.66243,
+    "day": 10.7649,
+    "standing_first_day": -5.3807,
+    "lying_first_day": -3.27821,
+    "thickness_um": 44.7575
+   },
+   {
+    "turns": 13.175,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 3.5,
+    "play_um": 30,
+    "wound": 9.06818,
+    "day": 11.045,
+    "standing_first_day": -5.52068,
+    "lying_first_day": -3.54385,
+    "thickness_um": 44.9006
+   },
+   {
+    "turns": 13.3,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 48.5,
+    "play_um": 30,
+    "wound": 12.5078,
+    "day": 15.0718,
+    "standing_first_day": -7.97804,
+    "lying_first_day": -5.41406,
+    "thickness_um": 45.0416
+   },
+   {
+    "turns": 13.425,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 93.5,
+    "play_um": 30,
+    "wound": 16.8949,
+    "day": 20.3769,
+    "standing_first_day": -11.238,
+    "lying_first_day": -7.75603,
+    "thickness_um": 45.1813
+   },
+   {
+    "turns": 13.55,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": 138.5,
+    "play_um": 30,
+    "wound": 19.7466,
+    "day": 23.8555,
+    "standing_first_day": -13.3693,
+    "lying_first_day": -9.26046,
+    "thickness_um": 45.3205
+   },
+   {
+    "turns": 13.675,
+    "touch_deg": null,
+    "past_whole_coils_at_pins": -176.5,
+    "play_um": 30,
+    "wound": 19.4504,
+    "day": 23.5545,
+    "standing_first_day": -13.1866,
+    "lying_first_day": -9.08251,
+    "thickness_um": 45.4601
+   }
+  ]
+ },
+ "direct": [
+  {
+   "turns": 13.175,
+   "play_um": 0,
+   "wound": {
+    "gap": -1.4086,
+    "lie_rate": 58.7833,
+    "hang_rate": 60.1919,
+    "lie": 296.354,
+    "hang": 255.165
+   },
+   "day": {
+    "gap": -1.67046,
+    "lie_rate": 61.093,
+    "hang_rate": 62.7635,
+    "lie": 271.722,
+    "hang": 230.449
+   }
+  },
+  {
+   "turns": 13.05,
+   "play_um": 10,
+   "wound": {
+    "gap": 1.76103,
+    "lie_rate": 37.5698,
+    "hang_rate": 35.8088,
+    "lie": 296.401,
+    "hang": 255.231
+   },
+   "day": {
+    "gap": 2.43345,
+    "lie_rate": 38.1516,
+    "hang_rate": 35.7182,
+    "lie": 271.771,
+    "hang": 230.514
+   }
+  },
+  {
+   "turns": 13.05,
+   "play_um": 30,
+   "wound": {
+    "gap": 8.63876,
+    "lie_rate": -5.22781,
+    "hang_rate": -13.8666,
+    "lie": 296.536,
+    "hang": 255.326
+   },
+   "day": {
+    "gap": 10.7282,
+    "lie_rate": -8.51359,
+    "hang_rate": -19.2418,
+    "lie": 271.907,
+    "hang": 230.602
+   }
+  }
+ ],
+ "today": {
+  "play_um": 11,
+  "wound": {
+   "gap": 5.83234,
+   "lie_rate": 37.3934,
+   "hang_rate": 31.5611,
+   "lie": 296.479,
+   "hang": 255.193
+  },
+  "day": {
+   "gap": 6.93035,
+   "lie_rate": 35.697,
+   "hang_rate": 28.7666,
+   "lie": 271.85,
+   "hang": 230.477
+  }
+ },
+ "length": {
+  "by_thickness": -2.4235,
+  "by_length": -1.89854,
+  "outer_radius_mm": 3.82165
+ },
+ "lean": [
+  {
+   "um": -400,
+   "change": -13.6058,
+   "change_day": -15.5837
+  },
+  {
+   "um": -300,
+   "change": -12.644,
+   "change_day": -14.754
+  },
+  {
+   "um": -200,
+   "change": -34.2413,
+   "change_day": -36.1373
+  },
+  {
+   "um": -150,
+   "change": -10.9842,
+   "change_day": -17.3632
+  },
+  {
+   "um": -120,
+   "change": -6.28987,
+   "change_day": -9.25558
+  },
+  {
+   "um": -100,
+   "change": -4.22118,
+   "change_day": -6.04427
+  },
+  {
+   "um": -50,
+   "change": -1.07401,
+   "change_day": -1.44571
+  },
+  {
+   "um": -15,
+   "change": -0.136006,
+   "change_day": -0.161
+  },
+  {
+   "um": 15,
+   "change": -0.00427456,
+   "change_day": -0.0474903
+  },
+  {
+   "um": 50,
+   "change": -0.62776,
+   "change_day": -1.05376
+  },
+  {
+   "um": 100,
+   "change": -3.21081,
+   "change_day": -5.07969
+  },
+  {
+   "um": 120,
+   "change": -4.96845,
+   "change_day": -7.92036
+  },
+  {
+   "um": 150,
+   "change": -9.0168,
+   "change_day": -15.0395
+  },
+  {
+   "um": 200,
+   "change": -29.51,
+   "change_day": -36.267
+  },
+  {
+   "um": 300,
+   "change": -9.20837,
+   "change_day": -11.4622
+  },
+  {
+   "um": 400,
+   "change": -8.91578,
+   "change_day": -11.1076
+  }
+ ]
+}

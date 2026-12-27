@@ -1,0 +1,4 @@
+# A watch that forgives a sloppier shop: the lever may travel 0.75 degrees past the lock before it meets the wall, not 0.5.
+# tolerances/README.md: 6 watches in 1000 stand still before anybody sets the stones, not 17. It costs about 4 degrees of swing.
+about: "more run to the banking"
+escapement.run_to_bank: 0.75

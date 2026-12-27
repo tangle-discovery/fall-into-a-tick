@@ -1,0 +1,36 @@
+# The escapement that remix/print20 prints at twenty times life size, written in watch millimetres like every other number here.
+# remix/print20/shape.py builds it with the same geometry code as the watch and multiplies the lengths by 20 afterwards.
+# Only what a printer, a plastic or the slow beat forces is changed. The rest is movement.yaml, line for line.
+about: "one beat a second, room for a 0.4 mm nozzle, draw for plastic on plastic; the machine itself is in remix/print20"
+
+# One beat a second. Gravity counts against inertia exactly as it does in the watch at 18000/sqrt(20) = 4025 beats an hour.
+beat.beats_per_hour: 3600
+# only so that watch/layout.py closes for a watch at this beat; the printed one has no train, its drum sits on the escape arbor
+train.fourth_wheel: 16
+train.escape_pinion: 8
+
+# Every printed size may be 0.2 mm out. With the watch's lock 1.5 and run 0.5 the worst sum of those errors leaves a tooth that lands on
+# the impulse face (-0.4 mm of lock) and a lever that meets its banking before it lets the tooth go (-0.8 mm). See tolerance.mjs.
+escapement.lock: 2.7
+escapement.run_to_bank: 1.8
+escapement.lever_lift: 9.0
+escapement.drop: 2.0
+# Draw must beat friction. Oiled ruby is safe with 13 degrees, because atan(0.12) = 7. Dry PLA rubs at 0.25 to 0.35, atan = 14 to 19: an earlier
+# shape of this escapement died in its worst prints with the watch's draw. The present one did not, at friction 0.25; at 0.35 that was not run.
+escapement.draw_entry: 22.0
+escapement.draw_exit: 19.0
+
+# impulse pin in notch: 0.60 mm of room at full size, because pin and notch may each be 0.2 mm out. The watch's 0.015 would be 0.3 mm and could jam
+escapement.notch_clearance: 0.030
+escapement.roller_jewel_diameter: 0.473
+# Horns and guard finger, three rules that fight each other at 0.2 mm: the finger must not rub (guard_shake large), a knock must find the
+# finger before the pin finds the horn (horn far away), and the pin must still enter the notch past its mouth (horn near). The watch's
+# D shaped jewel, 2/3 of a round, loses that fight; a half round pin wins it with 0.3 mm left in the worst case.
+escapement.guard_shake: 0.9
+escapement.horn_clearance: 0.100
+escapement_shape.jewel_kept: 0.50
+escapement_shape.horn_flare: 0.080
+# a horn tip a 0.4 mm nozzle can draw: 2.4 mm, where the watch has 0.4 mm at this scale
+escapement_shape.horn_width: 0.12
+# the lever's shank: 6.8 mm of plastic bends a millimetre under the tooth's push, 12 mm bends a fifth of that
+escapement_shape.shank_width: 0.60

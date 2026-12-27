@@ -1,0 +1,5 @@
+// The microphone stand of page/src/stand.js for Blender: node render/stand.mjs > build/stand.json  [{id, finish, v, i}], movement frame, mm.
+import { build } from '../page/node_modules/esbuild/lib/main.js';
+const root = new URL('..', import.meta.url).pathname, r = await build({ stdin: { contents: "export * from './stand.js'; export { Matrix4, Euler } from 'three'; export { FINISHES } from './materials.js';", resolveDir: root + 'page/src' }, bundle: true, write: false, format: 'esm', nodePaths: [root + 'page/node_modules'] });
+const m = await import('data:text/javascript;base64,' + Buffer.from(r.outputFiles[0].text).toString('base64')), R = v => Math.round(v * 1e5) / 1e5;
+console.log(JSON.stringify(m.standShapes().map(p => { const g = p.geometry, M = new m.Matrix4(); if (p.axisX) M.makeRotationFromEuler(new m.Euler(0, Math.PI / 2, 0)); if (p.at) M.setPosition(...p.at); g.applyMatrix4(M); const a = g.attributes.position; return { id: p.id, finish: p.finish, F: m.FINISHES[p.finish] || null, v: Array.from(a.array, R), i: g.index ? Array.from(g.index.array) : Array.from({ length: a.count }, (_, k) => k) }; })));

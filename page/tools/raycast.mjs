@@ -1,0 +1,22 @@
+// Rays against build/movement.glb, on the processor: what fills a picture from any place, without a graphics card. Used by frame_check.mjs.
+import { S } from './solid.mjs';
+export const pose = { balance: 1.2, lever: .1067, escape: .5264 };           // radians: entry stone holding a tooth, balance on its way
+const rot = pose;
+const COL={escape:[.95,.95,1],lever:[.6,.75,1],balance:[.8,.55,.25],stone:[1,.05,.15],main_plate:[.45,.45,.45],train_bridge:[.35,.4,.35],pallet_bridge:[.4,.35,.5],balance_cock:[.3,.35,.4],fourth:[1,.85,.3]};
+
+const TV=[],TP=[]; for(const p of S.parts){ const Q=p.geometry.attributes.position.array,I=p.geometry.index.array,a=rot[p.rotor]||0,c=Math.cos(a),s=Math.sin(a); const meta={id:p.id,col:/stone|jewel/.test(p.id)?COL.stone:COL[p.id]||COL[p.rotor]||[.5,.5,.55]}; for(let t=0;t<I.length;t++){ const i=3*I[t]; TV.push(Q[i]*c-Q[i+1]*s+p.at[0],Q[i]*s+Q[i+1]*c+p.at[1],Q[i+2]+p.at[2]); if(t%3===0)TP.push(meta);} }
+const N=TP.length,T=Float32Array.from(TV),ord=Uint32Array.from({length:N},(_,i)=>i),cen=new Float32Array(3*N); for(let i=0;i<N;i++)for(let j=0;j<3;j++)cen[3*i+j]=(T[9*i+j]+T[9*i+3+j]+T[9*i+6+j])/3;
+const box=[],lr=[]; function make(a,b){ const id=box.length/6; box.push(1e9,1e9,1e9,-1e9,-1e9,-1e9); lr.push(0,0); const cl=[1e9,1e9,1e9],cH=[-1e9,-1e9,-1e9]; for(let k=a;k<b;k++){ const t=ord[k]; for(let v=0;v<3;v++)for(let j=0;j<3;j++){const x=T[9*t+3*v+j]; if(x<box[6*id+j])box[6*id+j]=x; if(x>box[6*id+3+j])box[6*id+3+j]=x;} for(let j=0;j<3;j++){const x=cen[3*t+j]; if(x<cl[j])cl[j]=x; if(x>cH[j])cH[j]=x;} } if(b-a<=6){ lr[2*id]=-(a+1); lr[2*id+1]=b; return id; } let ax=0; for(let j=1;j<3;j++)if(cH[j]-cl[j]>cH[ax]-cl[ax])ax=j; const sub=ord.subarray(a,b); sub.sort((p,q)=>cen[3*p+ax]-cen[3*q+ax]); const m=(a+b)>>1; const l=make(a,m),r=make(m,b); lr[2*id]=l; lr[2*id+1]=r; return id; } make(0,N);
+const st=new Int32Array(128);
+export function cast(o,d,max=1e9){ let best=max,h=-1; const ix=1/d[0],iy=1/d[1],iz=1/d[2]; let sp=0; st[sp++]=0; while(sp){ const n=st[--sp],q=6*n; let a=(box[q]-o[0])*ix,b=(box[q+3]-o[0])*ix,t0=Math.min(a,b),t1=Math.max(a,b); a=(box[q+1]-o[1])*iy;b=(box[q+4]-o[1])*iy; t0=Math.max(t0,Math.min(a,b));t1=Math.min(t1,Math.max(a,b)); a=(box[q+2]-o[2])*iz;b=(box[q+5]-o[2])*iz; t0=Math.max(t0,Math.min(a,b));t1=Math.min(t1,Math.max(a,b)); if(t1<Math.max(t0,0)||t0>best)continue; const l=lr[2*n]; if(l>=0){ st[sp++]=l; st[sp++]=lr[2*n+1]; continue; }
+ for(let k=-l-1;k<lr[2*n+1];k++){ const t=9*ord[k],ux=T[t+3]-T[t],uy=T[t+4]-T[t+1],uz=T[t+5]-T[t+2],vx=T[t+6]-T[t],vy=T[t+7]-T[t+1],vz=T[t+8]-T[t+2],px=d[1]*vz-d[2]*vy,py=d[2]*vx-d[0]*vz,pz=d[0]*vy-d[1]*vx,det=ux*px+uy*py+uz*pz; if(Math.abs(det)<1e-14)continue; const f=1/det,sx=o[0]-T[t],sy=o[1]-T[t+1],sz=o[2]-T[t+2],u=(sx*px+sy*py+sz*pz)*f; if(u<0||u>1)continue; const qx=sy*uz-sz*uy,qy=sz*ux-sx*uz,qz=sx*uy-sy*ux,v=(d[0]*qx+d[1]*qy+d[2]*qz)*f; if(v<0||u+v>1)continue; const tt=(vx*qx+vy*qy+vz*qz)*f; if(tt>1e-5&&tt<best){best=tt;h=ord[k];} } }
+ if(h<0)return null; const t=9*h,ux=T[t+3]-T[t],uy=T[t+4]-T[t+1],uz=T[t+5]-T[t+2],vx=T[t+6]-T[t],vy=T[t+7]-T[t+1],vz=T[t+8]-T[t+2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx,l=Math.hypot(nx,ny,nz); return {id:TP[h].id,col:TP[h].col,n:[nx/l,ny/l,nz/l],t:best}; }
+export function room(o){ let m=1e9; for(let i=0;i<60;i++){ const z=1-2*(i+.5)/60,r=Math.sqrt(1-z*z),a=i*2.399963; const H=cast(o,[r*Math.cos(a),r*Math.sin(a),z],m); if(H)m=H.t; } return m; }
+const nrm = a => { const l = Math.hypot(...a); return a.map(x => x / l); }, crs = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+// how many of w x h rays end on each part; buf: optional rgb picture of width W, drawn at X, Y
+export function view({ eye, target, up, fov }, w, h, buf, X = 0, Y = 0, W = w) {
+  const f = nrm(target.map((x, i) => x - eye[i])), r = nrm(crs(f, up)), u = crs(r, f), k = Math.tan(fov * Math.PI / 360) / Math.max(w, h) * 2, n = {};
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const a = (i + .5 - w / 2) * k, b = (h / 2 - j - .5) * k, d = nrm(f.map((x, q) => x + a * r[q] + b * u[q])), H = cast(eye, d); let c = [.02, .02, .03];
+    if (H) { n[H.id] = (n[H.id] || 0) + 1; const l = .25 + .33 * Math.abs(H.n[2]) + .45 * Math.abs(H.n[0] * d[0] + H.n[1] * d[1] + H.n[2] * d[2]); c = H.col.map(x => x * l); } if (buf) { const q = 3 * ((Y + j) * W + X + i); for (let m = 0; m < 3; m++) buf[q + m] = Math.min(255, 255 * c[m] ** .6); } }
+  return n;
+}

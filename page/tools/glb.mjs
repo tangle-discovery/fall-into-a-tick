@@ -1,0 +1,21 @@
+// Reads build/movement.glb (one node per part, quantised positions and normals) into the same list of parts the stand-ins give.
+import { readFileSync } from 'node:fs';
+const N = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4 }, T = { 5120: ['getInt8', 1, 127], 5121: ['getUint8', 1, 255], 5122: ['getInt16', 2, 32767], 5123: ['getUint16', 2, 65535], 5125: ['getUint32', 4, 1], 5126: ['getFloat32', 4, 1] };
+const ROTOR = { winding: 'ratchet', motion_cannon: 'centre', stem: 'stem', crown_wheel: 'crown_wheel' }, KEEP = new Set(['escape', 'lever', 'centre', 'third', 'fourth', 'barrel', 'balance']);
+const INDEX = /^regulator_(index|pin)/;
+export function readGlb(file, geo) {
+  const f = readFileSync(file), n = f.readUInt32LE(12), j = JSON.parse(f.subarray(20, 20 + n)), d = new DataView(f.buffer, f.byteOffset + 28 + n);
+  const get = i => { const a = j.accessors[i], v = j.bufferViews[a.bufferView], [fn, w, q] = T[a.componentType], c = N[a.type], st = v.byteStride || c * w, out = new Float32Array(a.count * c); let o = (v.byteOffset || 0) + (a.byteOffset || 0); for (let k = 0; k < a.count; k++, o += st) for (let m = 0; m < c; m++) out[k * c + m] = d[fn](o + m * w, true) / (a.normalized ? q : 1); return out; };
+  const parts = [];
+  for (const x of j.nodes) {
+    if (x.mesh === undefined || x.name === 'hairspring') continue; const s = x.scale || [1, 1, 1], P = [], Q = [], I = []; if (x.rotation) throw new Error(`${x.name}: rotated node, not expected`);
+    for (const p of j.meshes[x.mesh].primitives) { const base = P.length / 3, a = get(p.attributes.POSITION), b = get(p.attributes.NORMAL), c = p.indices !== undefined ? get(p.indices) : a.map((_, i) => i).slice(0, a.length / 3); for (let i = 0; i < a.length; i++) { P.push(a[i] * s[i % 3]); Q.push(b[i]); } for (const i of c) I.push(i + base); }
+    const g = x.extras?.group; parts.push({ id: x.name, name: x.extras?.name, at: x.translation || [0, 0, 0], rotor: INDEX.test(x.name) ? 'index' : KEEP.has(g) ? g : ROTOR[g] || null, geometry: { attributes: { position: { array: Float32Array.from(P) }, normal: { array: Float32Array.from(Q) } }, index: { array: Uint32Array.from(I) } } });
+  }
+  const L = geo.layout, box = id => { const p = parts.find(p => p.id === id), a = p.geometry.attributes.position.array; let lo = 1e9, hi = -1e9, r = 0; for (let i = 0; i < a.length; i += 3) { lo = Math.min(lo, a[i + 2]); hi = Math.max(hi, a[i + 2]); r = Math.max(r, Math.hypot(a[i], a[i + 1])); } return { lo: lo + p.at[2], hi: hi + p.at[2], r }; };
+  const W = box('escape_wheel'), S = box('pallet_stone_entry'), B = box('balance_wheel'), C = box('balance_cock'), hs = j.nodes.find(x => x.name === 'hairspring'), H = geo.hairspring || {}, st = geo.escapement.stones;
+  const stone = k => { const s = st[k], o = s.locking_corner, e = s.letoff_corner, l = Math.hypot(e[0] - o[0], e[1] - o[1]); return { o, t: [(e[0] - o[0]) / l, (e[1] - o[1]) / l], n: s.normal_impulse, w: l, slot: s.slot_axis?.direction }; };
+  const ix = parts.find(p => p.id === 'regulator_index')?.geometry.attributes.position.array || []; let tip = 0, far = 0, zi = 0; for (let i = 0; i < ix.length; i += 3) { const r = Math.hypot(ix[i], ix[i + 1]); if (r > far) { far = r; tip = Math.atan2(ix[i + 1], ix[i]); zi = ix[i + 2]; } }
+  return { parts, stones: { entry: stone('entry'), exit: stone('exit') }, layout: { positions: L.arbors, angle: L.escapement_frame.angle_rad, zWheel: (W.lo + W.hi) / 2, halfWheel: (W.hi - W.lo) / 2, zLever: (S.lo + S.hi) / 2, stoneHalf: (S.hi - S.lo) / 2, zRim: (B.lo + B.hi) / 2, halfRim: (B.hi - B.lo) / 2, rimR: B.r, rimIn: B.r - .75, zCock: C.hi, pinAt: (p => p ? [Math.hypot(p[0], p[1]), Math.atan2(p[1], p[0])] : [3.6, 0])((q => q && (a => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (let i = 0; i < a.length; i += 3) { x0 = Math.min(x0, a[i]); x1 = Math.max(x1, a[i]); y0 = Math.min(y0, a[i + 1]); y1 = Math.max(y1, a[i + 1]); } return [(x0 + x1) / 2 + q.at[0] - L.arbors.balance[0], (y0 + y1) / 2 + q.at[1] - L.arbors.balance[1]]; })(q.geometry.attributes.position.array))(parts.find(p => p.id === 'regulator_pin_1'))), indexTip: tip, indexR: far, zIndex: zi + (parts.find(p => p.id === 'regulator_index')?.at[2] || 0),
+    hairspring: { z: hs.translation[2], ri: H.collet_radius ?? .7, ro: 3.7, turns: H.turns ?? 13 } } };
+}

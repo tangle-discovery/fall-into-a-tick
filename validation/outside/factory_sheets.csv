@@ -1,0 +1,143 @@
+# Every number printed on two factory papers, and what the same thing measures on our own solids. Compared by `python validation/factory_sheets.py`, which writes validation/FACTORY.md.
+# A: FHF/Unitas data sheet 6497 6498, 1981, sheet UT 6.1, 2 pages, read on the scan 24.12.2026. http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf
+# B: ETA IH 6497-1 version 10, 25.01.2012. http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf Pages 6, 7 and 9 print the numbers. Page 8 is a section drawn to scale with few numbers: heights measured on its vector lines (34.612 points to the mm, closes on the printed 4.20 and 2.65), +/-0.02.
+# Heights z run from the face of the plate that carries the bridges, bridges up. ours: how to read the same size, functions in validation/factory_sheets.py; empty where the model has no such thing.
+# same: how far apart the two may be and still be called the same, our choice: 0.03 mm for sizes, 0.006 for holes and pivots, 0.05 for outlines.
+sheet,page,part,what,printed,unit,same,ours,note
+A,1,case,casing diameter,36.60,mm,0.05,y('size.casing_diameter'),for information only
+A,1,case,overall diameter,37.20,mm,0.05,od('main_plate'),for information only
+A,1,case,diameter over the bridges,36.50,mm,0.1,"max(od('barrel_bridge'),od('train_bridge'),od('balance_cock'))",for information only
+A,1,case,total height,4.50,mm,0.03,"max(top('shock_block_upper'),top('regulator_index'))-bot('main_plate')",
+A,1,case,height over the bridges,4.20,mm,0.03,top('barrel_bridge')-bot('main_plate'),
+A,1,case,"flange, height h4",0.50,mm,0.03,y('stack.flange_height'),
+A,1,case,"flange, thickness h3",0.50,mm,0.03,y('stack.flange_height'),
+A,1,case,stem axis over the flange,1.35,mm,0.03,-bot('main_plate')+y('stack.stem_axis')-y('stack.flange_height'),
+A,1,stem,body of the stem,1.40,mm,0.03,dy('winding_stem'),
+A,1,stem,"thread, S",1.20,mm,0.03,,the thread is a plain cylinder in ours
+A,1,mainspring,width,1.50,mm,0.006,y('mainspring.width'),input of the model
+A,1,mainspring,thickness,0.165,mm,0.001,y('mainspring.thickness'),input of the model
+A,1,mainspring,length,540,mm,1,y('mainspring.length'),input of the model
+A,1,mainspring,"moment Mo, about 2100 p mm",20.59,N mm,0.5,torque_full(),outside number and no input: validation/REPORT.md
+A,1,plate,holes for the dial feet,1.20,mm,0.03,,no dial in the model
+A,1,hands,seat of the hour hand,2.00,mm,0.03,"od_at('hour_wheel',bot('hour_wheel')+0.15)",
+A,1,hands,seat of the minute hand,1.15,mm,0.03,"od_at('cannon_pinion',bot('cannon_pinion')+0.15)",
+A,1,hands,"seat of the seconds hand, thin end of the cone",0.27,mm,0.01,"od_at('fourth_pinion',bot('fourth_pinion')+0.05)",
+A,1,hands,"seat of the seconds hand, thick end of the cone",0.30,mm,0.01,"od_at('fourth_pinion',bot('main_plate')-0.05)",
+A,1,hands,"A, length of the hour wheel, fitting 1",1.65,mm,0.03,h('hour_wheel'),fittings 2 and 3 print 2.00 and 2.15
+A,1,hands,"B, length of the cannon pinion, fitting 1",2.65,mm,0.03,h('cannon_pinion'),fittings 2 and 3 print 3.00 and 3.15
+A,1,hands,"E, hour wheel out of the plate, fitting 1",1.30,mm,0.03,bot('main_plate')-bot('hour_wheel'),fittings 2 and 3 print 1.65 and 1.80
+A,1,hands,"F, cannon pinion out of the plate, fitting 1",1.80,mm,0.03,bot('main_plate')-bot('cannon_pinion'),fittings 2 and 3 print 2.15 and 2.30
+A,1,hands,"seconds pivot out of the plate, all fittings",0.75,mm,0.03,bot('main_plate')-bot('fourth_pinion'),
+A,2,barrel,inside diameter,14.65,mm,0.03,y('mainspring.barrel_bore'),input of the model
+A,2,barrel,core of the arbor,4.30,mm,0.03,od('barrel_arbor'),
+A,2,barrel,height for the spring,1.65,mm,0.03,"gap('barrel','barrel_cover',5.0)",
+A,2,balance,diameter,14.00,mm,0.03,od('balance_wheel'),"ETA's smooth rim is 14.00 across, and so is the plain model measured here, build/movement.glb. The whole machine in crew/ is not the same: its rim is 13.00, with timing screws out to 14.0, our finish"
+A,2,balance,hole for the staff,1.10,mm,0.03,bore('balance_wheel'),
+A,2,balance,height of the rim,0.68,mm,0.03,h('balance_wheel'),
+A,2,balance,thickness of the arms,0.30,mm,0.03,"thin('balance_wheel',4.0)",
+A,2,balance,inertia,63,mg cm2,0.5,mass('balance'),"the width of our rim is worked out from it, so it is no check"
+A,2,hairspring,CGS number,7.3,,,,what the number means is not on file
+A,2,escapement,lift angle,44,deg,0.5,y('lift_angle'),input of the model
+A,2,escapement,wheel to pallets,3.62,mm,0.006,"dist('escape_wheel','pallet_arbor')",
+A,2,escapement,pallets to balance,4.95,mm,0.006,"dist('pallet_arbor','balance_staff')",
+A,2,escape wheel,diameter,6.30,mm,0.03,od('escape_wheel'),
+A,2,escape wheel,hole,0.65,mm,0.03,bore('escape_wheel'),
+A,2,roller,height,1.00,mm,0.03,h('roller_table'),
+A,2,roller,hole,0.48,mm,0.01,bore('roller_table'),
+A,2,roller,"distance of the jewel (distance de cheville)",1.15,mm,0.03,"far('impulse_jewel')","outermost point of our jewel from the staff; the sheet does not say which point it means"
+A,2,collet,diameter,1.40,mm,0.03,od('collet'),
+A,2,collet,hole,0.68,mm,0.01,bore('collet'),
+A,2,collet,height,0.60,mm,0.03,h('collet'),
+A,2,collet,height under the spring,0.30,mm,0.03,bot('hairspring')-bot('collet'),
+A,2,stud,diameter,0.70,mm,0.03,dx('hairspring_stud'),for a movable stud holder
+A,2,stud,length,1.80,mm,0.03,h('hairspring_stud'),for a movable stud holder
+A,2,staff,pivots,0.11,mm,0.006,"od_at('balance_staff',bot('balance_staff')+0.08)",
+A,2,staff,length,3.57,mm,0.01,h('balance_staff'),
+A,2,staff,thin parts behind the pivots (tigerons),0.34,mm,0.03,"od_at('balance_staff',top('balance_staff')-0.5)","ours at the upper end; below, ours goes straight to the roller seat, 0.48"
+A,2,escape pinion,diameter over the leaves,0.985,mm,0.03,od('escape_pinion'),
+A,2,escape pinion,pivots,0.13,mm,0.006,"od_at('escape_pinion',bot('escape_pinion')+0.08)",
+A,2,escape pinion,between the shoulders,2.95,mm,0.03,bot('jewel_escape_upper')-top('jewel_escape_lower')-y('fits.endshake_train'),
+A,2,pallet arbor,pivots,0.13,mm,0.006,"od_at('pallet_arbor',bot('pallet_arbor')+0.08)",
+A,2,pallet arbor,between the shoulders,1.20,mm,0.03,bot('jewel_pallet_upper')-top('jewel_pallet_lower')-y('fits.endshake_pallet'),
+A,2,jewels,"balance, hole",0.12,mm,0.006,bore('jewel_balance_hole_lower'),
+A,2,jewels,"balance, block driven in the plate",2.50,mm,0.03,od('shock_block_lower'),
+A,2,jewels,"pallet, hole",0.14,mm,0.006,bore('jewel_pallet_lower'),both jewels alike
+A,2,jewels,"pallet, outside, plate",1.00,mm,0.03,od('jewel_pallet_lower'),
+A,2,jewels,"pallet, outside, bridge",1.00,mm,0.03,od('jewel_pallet_upper'),
+A,2,jewels,"pallet, thick, plate",0.25,mm,0.03,h('jewel_pallet_lower'),
+A,2,jewels,"pallet, thick, bridge",0.25,mm,0.03,h('jewel_pallet_upper'),
+A,2,jewels,"escape, hole",0.14,mm,0.006,bore('jewel_escape_lower'),both jewels alike
+A,2,jewels,"escape, outside, bridge",1.80,mm,0.03,od('jewel_escape_upper'),
+A,2,jewels,"escape, thick, bridge",0.36,mm,0.03,h('jewel_escape_upper'),
+A,2,jewels,"escape, outside, plate",1.00,mm,0.03,od('jewel_escape_lower'),
+A,2,jewels,"escape, thick, plate",0.25,mm,0.03,h('jewel_escape_lower'),
+A,2,jewels,"fourth, hole, bridge",0.26,mm,0.006,bore('jewel_fourth_upper'),
+A,2,jewels,"fourth, outside, bridge",2.00,mm,0.03,od('jewel_fourth_upper'),
+A,2,jewels,"fourth, thick, bridge",0.36,mm,0.03,h('jewel_fourth_upper'),
+A,2,jewels,"fourth, hole, plate",0.31,mm,0.006,bore('jewel_fourth_lower'),
+A,2,jewels,"fourth, outside, plate",1.20,mm,0.03,od('jewel_fourth_lower'),
+A,2,jewels,"fourth, thick, plate",0.30,mm,0.03,h('jewel_fourth_lower'),
+A,2,jewels,"third, hole, both",0.26,mm,0.006,bore('jewel_third_upper'),
+A,2,jewels,"third, outside, bridge",2.00,mm,0.03,od('jewel_third_upper'),
+A,2,jewels,"third, thick, bridge",0.36,mm,0.03,h('jewel_third_upper'),
+A,2,jewels,"third, outside, plate",1.20,mm,0.03,od('jewel_third_lower'),
+A,2,jewels,"third, thick, plate",0.30,mm,0.03,h('jewel_third_lower'),
+A,2,jewels,"centre, hole, bridge",0.66,mm,0.006,bore('jewel_centre_upper'),
+A,2,jewels,"centre, outside, bridge",2.20,mm,0.03,od('jewel_centre_upper'),
+A,2,jewels,"centre, thick, bridge",0.45,mm,0.03,h('jewel_centre_upper'),
+A,2,jewels,"centre, hole, plate",1.01,mm,0.006,bore('jewel_centre_lower'),
+A,2,jewels,"centre, outside, plate",2.00,mm,0.03,od('jewel_centre_lower'),
+A,2,jewels,"centre, thick, plate",0.45,mm,0.03,h('jewel_centre_lower'),
+B,6,case,"total height, +0.1 and 0",4.50,mm,0.03,"max(top('shock_block_upper'),top('regulator_index'))-bot('main_plate')",
+B,6,case,plate,2.25,mm,0.03,h('main_plate'),
+B,6,case,bridges,1.95,mm,0.03,h('barrel_bridge'),
+B,6,case,shock setting over the bridges,0.30,mm,0.03,"max(top('shock_block_upper'),top('regulator_index'))-top('barrel_bridge')",
+B,6,case,flange,0.50,mm,0.03,y('stack.flange_height'),
+B,6,case,"diameters 37.2, 36.6 and 36.3: the smallest",36.3,mm,0.1,,not looked up in ours
+B,6,stem,"axis over the dial face, +/-0.03",1.85,mm,0.03,-bot('main_plate')+y('stack.stem_axis'),
+B,6,stem,"travel, winding to setting",0.90,mm,0.03,,the travel in ours is set by the page and not a row
+B,6,stem,"end of the stem from the centre, pushed in",16.15,mm,0.05,,where on the stem the sheet measures is not certain
+B,6,case screws,thread S,1.1,mm,0.03,,the model has no case screws
+B,6,case screws,head across,2.5,mm,0.03,,the model has no case screws
+B,6,case screws,head thick,0.5,mm,0.03,,the model has no case screws
+B,6,case screws,length,2.75,mm,0.03,,the model has no case screws
+B,6,case screws,"first, from the centre (at 43 deg 54 min 31 s)",17.447,mm,0.05,,the model has no case screws
+B,6,case screws,"second, from the centre (at 50 deg 12 min 10 s, other side)",17.467,mm,0.05,,the model has no case screws
+B,7,dial,thickness,0.4,mm,0.03,,no dial in the model
+B,7,dial,"feet across, 0 and -0.014",1.15,mm,0.03,,no dial in the model
+B,7,dial,"feet long, 0 and -0.1",2,mm,0.03,,no dial in the model
+B,7,dial,"first foot from the centre (9.73, 12.3)",15.683,mm,0.05,,no dial in the model
+B,7,dial,"second foot from the centre (11.62, 10.25)",15.495,mm,0.05,,no dial in the model
+B,7,dial,centre to small seconds,10.25,mm,0.03,"dist('centre_pinion','fourth_pinion')",
+B,7,dial,centre hole,2.6,mm,0.03,,no dial in the model
+B,7,dial,seconds hole,1.0,mm,0.03,,no dial in the model
+B,8,heights,top of the lower train jewels,-1.65,mm,0.03,top('jewel_third_lower'),
+B,8,heights,underside of the upper train jewels,1.35,mm,0.03,bot('jewel_third_upper'),
+B,8,heights,"fourth arbor, endshake as drawn",0.05,mm,0.02,y('fits.endshake_train'),
+B,8,heights,"centre jewel in the plate, underside",-1.15,mm,0.03,bot('jewel_centre_lower'),
+B,8,heights,"centre jewel in the plate, top",-0.70,mm,0.03,top('jewel_centre_lower'),
+B,8,heights,"centre jewel in the bridge, underside",1.30,mm,0.03,bot('jewel_centre_upper'),
+B,8,heights,"centre jewel in the bridge, top",1.75,mm,0.03,top('jewel_centre_upper'),
+B,8,heights,"centre arbor, endshake as drawn",0.10,mm,0.02,y('fits.endshake_centre'),
+B,8,heights,"plate round the centre jewel, underside",-1.15,mm,0.05,"zs('main_plate',0,1.25)[0]",
+B,8,heights,"plate round the centre jewel, top",-0.67,mm,0.05,"zs('main_plate',0,1.25)[1]",
+B,8,heights,"floor of the plate round the fourth jewel",-1.64,mm,0.05,"zs('main_plate',-10.249,0.9)[1]",
+B,8,heights,"barrel bridge round the centre jewel, underside",1.28,mm,0.05,"zs('barrel_bridge',0.0,1.3)[0]",
+B,8,heights,"train bridge round the fourth jewel, underside",1.30,mm,0.05,"zs('train_bridge',-10.249,1.2)[0]",
+B,8,heights,"centre pinion, leaves from",-0.50,mm,0.05,"beyond('centre_pinion',1.1)[0]",
+B,8,heights,"centre pinion, leaves to",0.90,mm,0.05,"beyond('centre_pinion',1.1)[1]",
+B,8,heights,"centre wheel, from",0.90,mm,0.03,bot('centre_wheel'),
+B,8,heights,"centre wheel, to",1.14,mm,0.03,top('centre_wheel'),
+B,8,heights,"fourth wheel, from",-0.15,mm,0.03,bot('fourth_wheel'),
+B,8,heights,"fourth wheel, to",0.15,mm,0.03,top('fourth_wheel'),
+B,8,heights,"fourth pinion, leaves from",-1.45,mm,0.05,"beyond('fourth_pinion',0.5)[0]",
+B,8,heights,"fourth pinion, leaves to",-0.15,mm,0.05,"beyond('fourth_pinion',0.5)[1]",
+B,8,heights,cannon pinion from,-4.05,mm,0.03,bot('cannon_pinion'),
+B,8,heights,cannon pinion to,-1.40,mm,0.03,top('cannon_pinion'),
+B,8,heights,"cannon pinion, leaves from",-1.90,mm,0.03,"beyond('cannon_pinion',1.3)[0]",
+B,8,heights,hour wheel pipe from,-3.55,mm,0.03,bot('hour_wheel'),
+B,8,heights,"hour wheel, plate from",-2.20,mm,0.03,"beyond('hour_wheel',3.5)[0]",
+B,8,heights,"hour wheel, plate to",-1.90,mm,0.03,"beyond('hour_wheel',3.5)[1]",
+B,8,heights,tip of the seconds pivot,-3.00,mm,0.03,bot('fourth_pinion'),
+B,9,stem,whole length of a raw stem,27.97,mm,0.1,,cut to the case; ours is cut already
+B,9,stem,"gap between crown and case, 0.02 to",0.10,mm,0.03,,no case in the model

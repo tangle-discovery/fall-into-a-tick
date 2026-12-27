@@ -1,0 +1,23 @@
+# Limits a watch must meet: ETA's own for the 6497-1, and the chronometer limits of ISO 3159 for movements over 20 mm. Read 2026-12-24.
+# ETA: 95 percent of a delivery must pass; "0 h" means 1 to 3 hours after full winding; wait 20 s, measure 40 s. Letters as in ETA's list for wristwatches: CH dial up, 6H 6 o'clock up = crown left, 9H = crown down, 3H = crown up.
+# ISO: from a magazine, not from the standard, which is sold. A 6497-1 at 18000 beats is not built to pass it.
+who,what,low,high,unit,source
+ETA Standard,"mean rate, CH and 6H, 0 h",0,30,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA Elabore,"mean rate, CH 6H 9H, 0 h",0,24,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA Standard,"largest difference between positions, 0 h",,40,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA Elabore,"largest difference between positions, 0 h",,30,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA Standard,rate CH 0 h less CH 24 h,-30,30,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA Elabore,rate CH 0 h less CH 24 h,-20,20,s/d,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA,"amplitude CH 0 h, most",,320,deg,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA,"amplitude 6H 24 h, least",180,,deg,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA,beat error CH 0 h,,0.8,ms,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ETA,"running time CH, least",46,,h,"ETA IH 6497-1 version 10, 25.01.2012, p3 and p4, http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+ISO 3159,mean daily rate,-4,6,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,mean variation in rate,,2,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,greatest variation,,5,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,flat less hanging,-6,8,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,largest departure from the mean,,10,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,"change with temperature, 8 to 38 C",-0.6,0.6,s/d per C,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 3159,return to the first rate,-5,5,s/d,https://www.watchtime.com/wristwatch-industry-news/industry/who-tested-your-watch-a-guide-to-the-watch-industrys-quality-marks/
+ISO 764,rate left changed after 4800 A/m,,30,s/d,"https://www.kompaswatches.com/blog/anti-magnetic-watches-iso-764 , second hand"
+Sinn,"change with temperature, Nivarox 1 and Glucydur",,0.5,s/d per C,"https://definewatches.com.au/info/watch-technology-glossary/ , second hand; the 6497-1 has Nivarox 2 and a brass balance, for which no figure is on file"

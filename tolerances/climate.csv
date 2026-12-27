@@ -1,0 +1,12 @@
+# computed by tolerances/climate.mjs with the live engine, fully wound less half a turn, regulated at 20 C and 1013 hPa
+watch,temperature_C,pressure_hPa,rate_s_per_day,swing_deg
+lying,8,1013.25,-3.168,328.97
+lying,23,1013.25,-3.056,329.16
+lying,38,1013.25,-3.339,326.67
+lying,23,900,-1.535,330.06
+lying,23,1050,-3.548,328.87
+hanging,8,1013.25,-8.597,278.33
+hanging,23,1013.25,-8.504,278.36
+hanging,38,1013.25,-8.755,276.56
+hanging,23,900,-7.010,278.93
+hanging,23,1050,-8.988,278.17

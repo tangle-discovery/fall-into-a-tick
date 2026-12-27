@@ -1,0 +1,120 @@
+{
+ "about": "knock at the handover from stone slope to tooth slope against the rise of the tooth, computed by the live engine; heights are square roots of energy ratios, not microphone readings",
+ "held_against": "recording W02 is quiet from 6.2 to 9.3 ms after the first noise, validation/REPORT.md",
+ "rows": [
+  {
+   "tooth_rise_mm": 0.08,
+   "true_swing_deg": 301.8,
+   "machine_deg": 277.8,
+   "exit": {
+    "handover_ms": 8.47,
+    "handover_nJ": 60.0,
+    "landing_ms": 10.04,
+    "landing_nJ": 140.6,
+    "handover_height_of_landing": 0.65
+   },
+   "entry": {
+    "handover_ms": 7.76,
+    "handover_nJ": 39.1,
+    "landing_ms": 10.12,
+    "landing_nJ": 129.4,
+    "handover_height_of_landing": 0.55
+   }
+  },
+  {
+   "tooth_rise_mm": 0.09,
+   "true_swing_deg": 308.1,
+   "machine_deg": 282.5,
+   "exit": {
+    "handover_ms": 7.93,
+    "handover_nJ": 41.6,
+    "landing_ms": 9.88,
+    "landing_nJ": 135.6,
+    "handover_height_of_landing": 0.55
+   },
+   "entry": {
+    "handover_ms": 7.17,
+    "handover_nJ": 25.7,
+    "landing_ms": 9.96,
+    "landing_nJ": 126.3,
+    "handover_height_of_landing": 0.45
+   }
+  },
+  {
+   "tooth_rise_mm": 0.0996,
+   "true_swing_deg": 312.5,
+   "machine_deg": 285.4,
+   "entry": {
+    "handover_ms": 6.65,
+    "handover_nJ": 16.3,
+    "landing_ms": 9.85,
+    "landing_nJ": 124.0,
+    "handover_height_of_landing": 0.36
+   },
+   "exit": {
+    "handover_ms": 7.48,
+    "handover_nJ": 28.3,
+    "landing_ms": 9.78,
+    "landing_nJ": 131.7,
+    "handover_height_of_landing": 0.46
+   }
+  },
+  {
+   "tooth_rise_mm": 0.11,
+   "true_swing_deg": 315.6,
+   "machine_deg": 287.3,
+   "entry": {
+    "handover_ms": 6.15,
+    "handover_nJ": 9.0,
+    "landing_ms": 9.79,
+    "landing_nJ": 121.9,
+    "handover_height_of_landing": 0.27
+   },
+   "exit": {
+    "handover_ms": 7.05,
+    "handover_nJ": 18.0,
+    "landing_ms": 9.71,
+    "landing_nJ": 128.2,
+    "handover_height_of_landing": 0.37
+   }
+  },
+  {
+   "tooth_rise_mm": 0.12,
+   "true_swing_deg": 317.5,
+   "machine_deg": 288.3,
+   "entry": {
+    "handover_ms": 5.69,
+    "handover_nJ": 4.1,
+    "landing_ms": 9.75,
+    "landing_nJ": 120.4,
+    "handover_height_of_landing": 0.18
+   },
+   "exit": {
+    "handover_ms": 6.6,
+    "handover_nJ": 8.1,
+    "landing_ms": 9.68,
+    "landing_nJ": 125.6,
+    "handover_height_of_landing": 0.25
+   }
+  },
+  {
+   "tooth_rise_mm": 0.13,
+   "true_swing_deg": 317.7,
+   "machine_deg": 288.1,
+   "entry": {
+    "handover_ms": 5.27,
+    "handover_nJ": 0.8,
+    "landing_ms": 9.77,
+    "landing_nJ": 119.0,
+    "handover_height_of_landing": 0.08
+   },
+   "exit": {
+    "handover_ms": 6.16,
+    "handover_nJ": 0.0,
+    "landing_ms": 9.68,
+    "landing_nJ": 125.4,
+    "handover_height_of_landing": 0.0
+   }
+  }
+ ]
+}

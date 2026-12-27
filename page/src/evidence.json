@@ -1,0 +1,200 @@
+{
+ "total": {
+  "hits": 6,
+  "narrow_hits": 0,
+  "misses": 7,
+  "narrow_misses": 5,
+  "not_fair": 15,
+  "narrow_percent": 20
+ },
+ "rows": [
+  {
+   "id": "swing_lying",
+   "title": "Swing lying flat, fully wound",
+   "unit": "deg",
+   "model": 300.2,
+   "measured": [
+    271,
+    316.5
+   ],
+   "error": 3,
+   "verdict": "not a fair test",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": true,
+   "text": "It passes under one reading of ETA's 44 degrees and fails under the other. ETA does not say which it means.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "tick_middle",
+   "title": "Middle noise of the tick",
+   "unit": "ms",
+   "model": 2.6,
+   "measured": 3.9,
+   "error": 0.3,
+   "verdict": "miss",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": true,
+   "text": "Our wheel pushes the stone too early. A heavier wheel and fork, as a thesis has them, would mend part of it.",
+   "source": "watchrepairtalk.com topic 34934, scope screen, watch W02, 2.12.2025",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "lying_to_hanging",
+   "title": "Swing lost when stood on edge",
+   "unit": "deg",
+   "model": 44.2,
+   "measured": [
+    15,
+    67.5
+   ],
+   "error": 3,
+   "verdict": "hit",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": false,
+   "text": "On edge the pivots rub at their sides, not their tips. The friction is a handbook value, not set to these watches.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "free_quality",
+   "title": "How freely the bare balance turns",
+   "unit": "Q",
+   "model": 349,
+   "measured": 331,
+   "error": 17,
+   "verdict": "miss",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": true,
+   "text": "A real balance spun with no spring. Ours slows as it should when fast and too little when slow: too little rubbing at the pivots.",
+   "source": "B. Naperkoski, thesis, Virginia Tech, 2022, PDF p70 and p78, Table 6",
+   "link": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content"
+  },
+  {
+   "id": "rate_drift",
+   "title": "Rate change over the first day",
+   "unit": "s/day",
+   "model": -2.3,
+   "measured": 9.3,
+   "error": 1.5,
+   "verdict": "miss",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": false,
+   "text": "The real watch gains as it runs down, ours loses. One watch only, its pin gap unknown. We do not know why.",
+   "source": "watchrepairtalk.com topic 34934, watch W01, 25 and 26 January 2024",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "oil_thick",
+   "title": "Loss on edge over flat, thick oil",
+   "unit": "times",
+   "model": [
+    1.02,
+    1.16
+   ],
+   "measured": 1.21,
+   "error": 0.01,
+   "verdict": "miss",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": true,
+   "text": "In our model thick oil lifts the pivot off the jewel. In ten real watches it goes on rubbing.",
+   "source": "Rolex SA, US 11392091 B2, description of figures 3 to 8",
+   "link": "https://patents.google.com/patent/US11392091B2/en"
+  },
+  {
+   "id": "thesis_swing",
+   "title": "Swing of one new ETA watch, filmed",
+   "unit": "deg",
+   "model": 329.5,
+   "measured": 192,
+   "error": null,
+   "verdict": "not a fair test",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": false,
+   "text": "Read off two pictures of a balance with three equal arms: 192, 252 and 312 all fit. We first called it a miss.",
+   "source": "B. Naperkoski, thesis, Virginia Tech, 2022, PDF p45 to p48",
+   "link": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content"
+  },
+  {
+   "id": "wire",
+   "title": "Thickness of the hairspring",
+   "unit": "um",
+   "model": [
+    44.3,
+    47.2
+   ],
+   "measured": 44,
+   "error": 2,
+   "verdict": "not a fair test",
+   "kind": "measured",
+   "tuned": false,
+   "narrow": true,
+   "text": "The beat and the balance fix how thick the wire must be. ETA draws 44. How stiff the alloy is nobody prints, so it proves little.",
+   "source": "ETA CT 6497-1, 08.02.2016, p1, p6 and p16, vector drawing",
+   "link": "https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/"
+  },
+  {
+   "id": "lift",
+   "title": "Lift angle from ETA's drawn stones",
+   "unit": "deg",
+   "model": [
+    42.2,
+    45.1
+   ],
+   "measured": 44,
+   "error": 0.5,
+   "verdict": "not a fair test",
+   "kind": "published",
+   "tuned": false,
+   "narrow": true,
+   "text": "Read off ETA's drawing of stones, fork and staff. ETA prints 44, but the answer hangs on a lock that nobody has measured.",
+   "source": "ETA IH 6497-1, 2012, p2; stones from ETA CT 6497-1, 2016, p6",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "torque_day",
+   "title": "Mainspring torque after 24 h",
+   "unit": "N mm",
+   "model": [
+    15.33,
+    16.06
+   ],
+   "measured": 15.4,
+   "limit": "at least",
+   "error": null,
+   "verdict": "not a fair test",
+   "kind": "published",
+   "tuned": true,
+   "narrow": false,
+   "text": "Counted from full wind it passes, from half a turn down it fails by 0.07. Our first spring failed both, so we looked its size up again.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "torque_1981",
+   "title": "Mainspring torque, 1981 sheet",
+   "unit": "N mm",
+   "model": 19.65,
+   "measured": 20.59,
+   "error": 0.49,
+   "verdict": "not a fair test",
+   "kind": "published",
+   "tuned": false,
+   "narrow": true,
+   "text": "Factory papers print about 20.59 (1981), 21.08 (2010) and 19.13 (2012, a correction). Ours is set to the last, half a turn down.",
+   "source": "FHF/Unitas data sheet 6497 6498, 1981, sheet UT 6.1, page 1",
+   "link": "http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"
+  }
+ ],
+ "prediction": {
+  "text": "Take the stud part away and the crossing falls at 164 degrees, give or take 3, and again near 331. An outer curve that meets Phillips's condition takes the constant part down by at least five times, and then all directions cross between 160 and 168.",
+  "result": "The first came out, at 163.8 degrees; the second failed the wrong way round, the curve makes that part bigger; of the other three points two were half right and one is not run."
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "about": "node validation/filmed_watch.mjs. src: computed; thesis numbers: B. Naperkoski, Virginia Tech, 2022",
+ "said": 192.36,
+ "hours": 0.16666666666666666,
+ "thesis": {
+  "guess": {
+   "v": 155,
+   "unit": "mg",
+   "how": "not theirs",
+   "what": "balance, our guess until their weighed 199.0 mg went into movement.yaml"
+  },
+  "mass": {
+   "v": 199,
+   "unit": "mg",
+   "how": "weighed",
+   "page": "p60, Table 4",
+   "what": "balance with staff, roller, jewel and collet, no hairspring"
+  },
+  "inertia": {
+   "v": 55.6,
+   "unit": "mg*cm2",
+   "how": "drawn",
+   "page": "p76, Table 5 and p89, Table 16",
+   "what": "balance, no hairspring"
+  },
+  "scaled": {
+   "v": 62.15955056179775,
+   "unit": "mg*cm2",
+   "how": "drawn and weighed",
+   "page": "p76, Table 5 and p89, Table 16",
+   "what": "the same, scaled up to the weighed balance"
+  },
+  "fork": {
+   "v": 0.51,
+   "unit": "mg*cm2",
+   "how": "drawn",
+   "page": "p89, Table 16",
+   "what": "pallet fork with stones and arbor"
+  },
+  "wheel": {
+   "v": 0.772,
+   "unit": "mg*cm2",
+   "how": "drawn",
+   "page": "p89, Table 16",
+   "what": "escape wheel with pinion"
+  },
+  "lift": {
+   "v": 44.93,
+   "unit": "deg",
+   "how": "drawn",
+   "page": "p56",
+   "what": "lift angle"
+  },
+  "brake": {
+   "v": 0,
+   "unit": "",
+   "how": "timed",
+   "page": "p70 and p78, Table 6",
+   "what": "balance running down alone, lying, dial down, on a levelled plate"
+  },
+  "friction": {
+   "v": 0.1,
+   "unit": "",
+   "how": "taken",
+   "page": "p88, Table 12",
+   "what": "stones on wheel, jewel on fork"
+  },
+  "torque": {
+   "v": 3.6509,
+   "unit": "uN*m",
+   "how": "taken",
+   "page": "p86, p87",
+   "what": "torque at the escape wheel"
+  }
+ },
+ "runs": {
+  "ours": {
+   "swing": 333.7421296774008,
+   "machine": 304.06822232975946,
+   "knocks": null,
+   "escape_torque_uNm": 3.051836938258827,
+   "lift": 43.99999563735604
+  },
+  "before the scale": {
+   "swing": 335.8569281356055,
+   "machine": 305.89711568026195,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369369708536,
+   "lift": 43.99999482262662
+  },
+  "inertia": {
+   "swing": 334.8501775689564,
+   "machine": 304.965153556896,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369376003873,
+   "lift": 43.999995165860824
+  },
+  "scaled": {
+   "swing": 333.86736968263295,
+   "machine": 304.17029765418823,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369381842754,
+   "lift": 43.99999558611363
+  },
+  "fork": {
+   "swing": 332.6735802090192,
+   "machine": 303.1366241407799,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369389131546,
+   "lift": 43.99999603683528
+  },
+  "wheel": {
+   "swing": 322.84193879994274,
+   "machine": 290.0563600589313,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369276159936,
+   "lift": 43.999995090382576
+  },
+  "lift": {
+   "swing": 334.79589538414393,
+   "machine": 298.9777792474123,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369416424806,
+   "lift": 44.92999600936342
+  },
+  "brake": {
+   "swing": 337.3961556615584,
+   "machine": 307.2277217378821,
+   "knocks": null,
+   "escape_torque_uNm": 3.051836936030702,
+   "lift": 43.999995461882385,
+   "fit": {
+    "rim_gap": 0.4939589611734391,
+    "end_flat_radius": 0.021295656558427252,
+    "off_at": {
+     "15": -1.5931700403370996e-13,
+     "45": -0.01885229501706831,
+     "75": 9.169602854797176e-10,
+     "100": 0.020753106580472913
+    }
+   }
+  },
+  "all it measured": {
+   "swing": 328.2679079708984,
+   "machine": 288.8607150730388,
+   "knocks": null,
+   "escape_torque_uNm": 3.0518369278537016,
+   "lift": 44.92999548749944,
+   "fit": {
+    "rim_gap": 0.5061325783073245,
+    "end_flat_radius": 0.021039253767462462,
+    "off_at": {
+     "15": -4.461986335968504e-13,
+     "45": -0.019060035238395834,
+     "75": 9.023319869072566e-10,
+     "100": 0.020999333168790324
+    }
+   }
+  },
+  "friction": {
+   "swing": 342.12821628433255,
+   "machine": 311.32578587602285,
+   "knocks": "rebanking",
+   "escape_torque_uNm": 3.0518369331006983,
+   "lift": 43.99999632610385
+  },
+  "torque": {
+   "swing": 342.0957538838206,
+   "machine": 312.99455684434434,
+   "knocks": "rebanking",
+   "escape_torque_uNm": 3.6508808452388624,
+   "lift": 43.9999967109659
+  },
+  "all it used": {
+   "swing": 341.91462046629846,
+   "machine": 302.0300160052381,
+   "knocks": "rebanking",
+   "escape_torque_uNm": 3.6508808423713086,
+   "lift": 44.929994696322126,
+   "fit": {
+    "rim_gap": 0.6256888383186834,
+    "end_flat_radius": 0.01903807797354147,
+    "off_at": {
+     "15": -4.846123502488808e-13,
+     "45": -0.02089720309581844,
+     "75": 7.839016102906271e-10,
+     "100": 0.02317685842349193
+    }
+   }
+  },
+  "x0.3": {
+   "swing": 0,
+   "machine": null,
+   "knocks": "stopped",
+   "escape_torque_uNm": 0.9155525035359735,
+   "lift": null
+  },
+  "x0.4": {
+   "swing": 83.42668669275785,
+   "machine": 76.90716534134116,
+   "knocks": null,
+   "escape_torque_uNm": 1.2207347775140427,
+   "lift": 44.00000231722343
+  },
+  "x0.5": {
+   "swing": 169.39723372812063,
+   "machine": 156.18924189462155,
+   "knocks": null,
+   "escape_torque_uNm": 1.5259184706257527,
+   "lift": 44.000001208024635
+  }
+ },
+ "torque_share_for_192": 0.5305737020438313,
+ "could_also_be": [
+  {
+   "swing": 167.645,
+   "lever_passes": 0.10636985520987025
+  },
+  {
+   "swing": 192.355,
+   "lever_passes": 0.13615326901885416
+  },
+  {
+   "swing": 227.645,
+   "lever_passes": 0.18490427735090922
+  },
+  {
+   "swing": 252.355,
+   "lever_passes": 0.22338757607065765
+  },
+  {
+   "swing": 287.645,
+   "lever_passes": 0.284555760564381
+  },
+  {
+   "swing": 312.355,
+   "lever_passes": 0.3317199410223863
+  },
+  {
+   "swing": 347.645,
+   "lever_passes": 0.4052727194408601
+  }
+ ]
+}

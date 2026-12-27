@@ -1,0 +1,212 @@
+kind,group,material,triangles,volume_mm3,open_edges
+balance_wheel,balance,glucydur (beryllium bronze),9794,17.29591,0
+mean_time_screw_1,balance,gold 18 ct,402,0.12644,0
+timing_screw_1,balance,gold 18 ct,360,0.12433,0
+timing_screw_2,balance,gold 18 ct,390,0.12774,0
+mean_time_screw_2,balance,gold 18 ct,402,0.12568,0
+timing_screw_3,balance,gold 18 ct,364,0.12509,0
+timing_screw_4,balance,gold 18 ct,356,0.12517,0
+mean_time_screw_3,balance,gold 18 ct,386,0.12472,0
+timing_screw_5,balance,gold 18 ct,400,0.12824,0
+timing_screw_6,balance,gold 18 ct,368,0.12521,0
+timing_washer,balance,gold 18 ct,86,0.00373,0
+balance_staff,balance,"steel 20AP, 700 HV",780,0.8181,0
+roller_table,balance,steel,846,2.07485,0
+impulse_jewel,balance,ruby,56,0.10832,0
+impulse_shellac,balance,shellac,288,0.00988,0
+barrel,barrel,"brass, gilt",14416,123.83742,0
+barrel_cover,barrel,"brass, gilt",3526,36.59027,0
+barrel_arbor,barrel,hardened steel,2448,27.5225,0
+mainspring,barrel,spring alloy,22260,125.40619,0
+bridle,barrel,spring steel strip,478,1.09533,0
+bridle_rivet_1,barrel,soft steel,90,0.02942,0
+bridle_rivet_2,barrel,soft steel,92,0.02948,0
+grease_floor,barrel,grease,222,1.67898,0
+grease_lid,barrel,grease,194,1.36053,0
+oil_lower,barrel,Moebius HP-1300,302,0.04124,0
+oil_upper,barrel,Moebius HP-1300,616,0.12836,0
+barrel_bridge,barrel_bridge,nickel silver,17122,593.88285,0
+bridge_ink,barrel_bridge,black engraver's lacquer,3350,0.18997,0
+escape_wheel,escapement,hardened carbon steel,2812,0.96178,0
+escape_pinion,escapement,"20AP steel, hardened",1884,0.65608,0
+pallet_fork,escapement,nickel plated brass,1074,1.00413,0
+pallet_stone_entry,escapement,synthetic ruby,18,0.13744,0
+pallet_stone_exit,escapement,synthetic ruby,18,0.14034,0
+shellac_entry,escapement,shellac,250,0.01972,0
+shellac_exit,escapement,shellac,222,0.01959,0
+guard_pin,escapement,brass,90,0.02359,0
+pallet_arbor,escapement,"20AP steel, hardened",528,0.12999,0
+oil_entry_locking,escapement,"oil, Moebius 9415",20,0.00005,0
+oil_entry_impulse,escapement,"oil, Moebius 9415",12,0.00007,0
+oil_exit_locking,escapement,"oil, Moebius 9415",12,0.00003,0
+oil_exit_impulse,escapement,"oil, Moebius 9415",12,0.00006,0
+oil_tooth,escapement,"oil, Moebius 9415",12,0.00002,0
+screw_barrel_bridge_1,fixings,"carbon steel, hardened, blued",1424,3.99869,0
+screw_barrel_bridge_2,fixings,"carbon steel, hardened, blued",1466,3.9958,0
+screw_barrel_bridge_3,fixings,"carbon steel, hardened, blued",1394,3.99763,0
+screw_train_bridge_1,fixings,"carbon steel, hardened, blued",1460,3.99928,0
+screw_train_bridge_2,fixings,"carbon steel, hardened, blued",1436,3.99957,0
+screw_balance_cock,fixings,"carbon steel, hardened, blued",1410,3.99138,0
+screw_pallet_bridge_1,fixings,"carbon steel, hardened, blued",880,1.28475,0
+screw_pallet_bridge_2,fixings,"carbon steel, hardened, blued",814,1.28594,0
+screw_crown_wheel,fixings,"carbon steel, hardened, blued",860,3.10072,0
+screw_ratchet_wheel,fixings,"carbon steel, hardened, blued",1270,3.61678,0
+screw_click,fixings,"carbon steel, hardened, blued",1196,1.36685,0
+screw_dial_1,fixings,"carbon steel, hardened, blued",650,0.55472,0
+screw_dial_2,fixings,"carbon steel, hardened, blued",698,0.55616,0
+screw_setting_lever,fixings,"carbon steel, hardened, blued",1480,3.95537,0
+screw_jumper,fixings,"carbon steel, hardened, blued",1148,1.22003,0
+pin_pallet_bridge_1,fixings,"carbon steel, hardened",404,1.12844,0
+pin_pallet_bridge_2,fixings,"carbon steel, hardened",404,1.12844,0
+pin_barrel_bridge_1,fixings,"carbon steel, hardened",1118,1.50496,0
+pin_barrel_bridge_2,fixings,"carbon steel, hardened",1118,1.50496,0
+pin_train_bridge_1,fixings,"carbon steel, hardened",1118,1.50496,0
+pin_train_bridge_2,fixings,"carbon steel, hardened",1118,1.50496,0
+pin_balance_cock_1,fixings,"carbon steel, hardened",1118,1.50496,0
+pin_balance_cock_2,fixings,"carbon steel, hardened",1118,1.50496,0
+hairspring,hairspring,"Nivarox, blued tone from the heat setting",9496,1.70361,10788
+collet,hairspring,Nivatronic alloy,378,0.22991,0
+collet_weld,hairspring,melted Nivarox and collet metal,18,0.0001,0
+hairspring_stud,hairspring,steel,408,0.23719,0
+stud_glue,hairspring,shellac,106,0.00849,0
+stud_holder,hairspring,steel,1358,1.14165,0
+regulator_pin_holder,hairspring,steel,1280,1.18095,0
+regulator_index,hairspring,steel,2990,1.34465,157
+regulator_key,hairspring,"brass, gilt",300,0.16789,0
+regulator_pin_1,hairspring,"brass, gilt",42,0.01666,0
+regulator_pin_2,hairspring,"brass, gilt",42,0.01666,0
+jewel_centre_lower,jewels,"synthetic ruby, corundum",416,0.94815,0
+oil_centre_lower,jewels,Moebius HP-1300,254,0.02804,0
+jewel_centre_upper,jewels,"synthetic ruby, corundum",316,1.41995,0
+oil_centre_upper,jewels,Moebius HP-1300,196,0.03534,0
+jewel_third_lower,jewels,"synthetic ruby, corundum",242,0.28398,0
+oil_third_lower,jewels,Moebius HP-1300,120,0.00931,0
+jewel_third_upper,jewels,"synthetic ruby, corundum",294,0.99501,0
+oil_third_upper,jewels,Moebius HP-1300,126,0.0287,0
+jewel_fourth_lower,jewels,"synthetic ruby, corundum",248,0.27796,0
+oil_fourth_lower,jewels,Moebius 9010,132,0.0095,0
+jewel_fourth_upper,jewels,"synthetic ruby, corundum",280,0.99112,0
+oil_fourth_upper,jewels,Moebius 9010,126,0.0301,0
+jewel_escape_lower,jewels,"synthetic ruby, corundum",210,0.16472,0
+oil_escape_lower,jewels,Moebius 9010,86,0.00254,0
+jewel_escape_upper,jewels,"synthetic ruby, corundum",286,0.76371,0
+oil_escape_upper,jewels,Moebius 9010,84,0.00255,0
+jewel_pallet_lower,jewels,"synthetic ruby, corundum",224,0.16558,0
+jewel_pallet_upper,jewels,"synthetic ruby, corundum",226,0.1663,0
+winding_stem,keyless,"Hardened carbon steel, 0.9 % C",3870,11.63913,0
+winding_pinion,keyless,Hardened carbon steel,2970,4.16474,0
+sliding_pinion,keyless,Hardened carbon steel,2832,4.82662,0
+setting_lever,keyless,Hardened spring steel,1158,5.49717,0
+setting_lever_pin,keyless,Hardened steel,208,0.31976,0
+setting_lever_click_pin,keyless,Hardened steel,204,0.15642,0
+yoke,keyless,Hardened steel,1298,5.64499,0
+yoke_spring,keyless,"Spring steel wire, rolled flat",548,0.94395,0
+setting_lever_jumper,keyless,"Hardened spring steel sheet, 0.19 mm",2686,15.04808,0
+setting_wheel_1,keyless,Hardened carbon steel,1838,2.73863,0
+setting_wheel_2,keyless,Hardened carbon steel,1916,2.74193,0
+crown,keyless,Stainless steel 1.4435,8532,57.20384,0
+crown_core,keyless,Brass CuZn39Pb3,2238,5.88708,0
+crown_gasket,keyless,"Nitrile rubber, 70 Shore A",1018,1.14676,0
+crown_tube,keyless,Stainless steel 1.4435,2100,8.84654,0
+grease_stem_groove,keyless,"Watch grease, thick, for sliding steel",138,0.03628,0
+grease_ratchet_teeth,keyless,"Watch grease, thick, for sliding steel",256,0.00001,0
+grease_yoke_groove,keyless,"Watch grease, thick, for sliding steel",72,0.0253,0
+grease_jumper_notch,keyless,"Watch grease, thick, for sliding steel",76,0.00213,0
+cannon_pinion,motion,steel,2050,3.96386,0
+cannon_grease,motion,"grease, Moebius 9501",202,0.00773,0
+minute_wheel,motion,"brass, gilt",3944,13.16236,0
+minute_pinion,motion,steel,1052,1.28882,0
+hour_wheel,motion,"brass, gilt",3600,13.6633,0
+hour_wheel_tube,motion,brass,1502,3.06169,0
+dial_enamel,motion,white enamel on copper,3910,284.65302,0
+dial_copper,motion,copper,3494,215.59329,0
+dial_back_enamel,motion,white enamel,3668,72.34087,0
+seconds_dial_copper,motion,copper,830,9.63839,0
+seconds_dial_enamel,motion,white enamel on copper,1098,8.06257,0
+seconds_dial_solder,motion,tin solder,822,0.53123,0
+dial_foot,motion,copper,968,2.15613,0
+dial_foot_solder,motion,silver solder,132,0.01424,0
+dial_figure_12,motion,black enamel,348,0.03916,0
+dial_figure_1,motion,black enamel,148,0.00853,0
+dial_figure_2,motion,black enamel,254,0.02396,0
+dial_figure_3,motion,black enamel,278,0.0364,0
+dial_figure_4,motion,black enamel,346,0.04587,0
+dial_figure_5,motion,black enamel,152,0.01217,0
+dial_figure_6,motion,black enamel,234,0.02399,0
+dial_figure_7,motion,black enamel,376,0.0324,0
+dial_figure_8,motion,black enamel,532,0.04524,0
+dial_figure_10,motion,black enamel,162,0.01289,0
+dial_figure_11,motion,black enamel,200,0.02432,0
+dial_minute_track,motion,black enamel,4040,0.02482,0
+dial_minute_dot,motion,black enamel,28,0.00057,0
+seconds_track,motion,black enamel,1828,0.00508,0
+seconds_figure_6,motion,black enamel,92,0.00146,0
+seconds_figure_0,motion,black enamel,88,0.00165,0
+seconds_figure_1,motion,black enamel,30,0.00087,0
+seconds_figure_5,motion,black enamel,96,0.00159,0
+seconds_figure_3,motion,black enamel,108,0.00134,0
+seconds_figure_4,motion,black enamel,64,0.00154,0
+dial_washer,motion,"brass foil, 0.03",710,0.77603,0
+hour_hand,motion,steel,1378,1.39767,0
+minute_hand,motion,steel,1216,0.82358,0
+seconds_hand,motion,steel,622,0.07529,0
+hour_hand_bush,motion,brass,990,1.06413,0
+minute_hand_bush,motion,brass,706,0.4887,0
+seconds_hand_tube,motion,steel,492,0.08326,0
+main_plate,plate,"brass, nickel plated",47439,1296.90275,3
+plate_ink_back,plate,black lacquer,1144,0.0589,0
+plate_ink_dial,plate,black lacquer,1740,0.13415,0
+minute_wheel_post,plate,hardened steel,436,0.72251,0
+yoke_post,plate,hardened steel,916,2.53917,0
+setting_wheel_post_1,plate,hardened steel,840,3.01072,0
+setting_wheel_post_2,plate,hardened steel,816,3.06316,0
+case_clamp_1,plate,spring steel,788,1.76929,0
+case_clamp_2,plate,spring steel,694,1.68284,0
+case_screw,plate,"steel, blued",1326,2.30646,0
+shock_block_upper,shock,"free cutting steel, hardened, polished",2682,19.0737,0
+shock_setting_upper,shock,"brass, gilt",726,0.36428,0
+jewel_balance_hole_upper,shock,synthetic ruby,150,0.06799,0
+oil_capillary_upper,shock,Moebius 9010 oil,88,0.01143,0
+jewel_balance_cap_upper,shock,synthetic ruby,162,0.25976,0
+incabloc_spring_upper,shock,"spring bronze, gilt",334,0.04526,0
+shock_block_lower,shock,"free cutting steel, hardened, polished",1466,1.46454,0
+shock_setting_lower,shock,"brass, gilt",610,0.36712,0
+jewel_balance_hole_lower,shock,synthetic ruby,158,0.06831,0
+oil_capillary_lower,shock,Moebius 9010 oil,84,0.01148,0
+jewel_balance_cap_lower,shock,synthetic ruby,154,0.25927,0
+incabloc_spring_lower,shock,"spring bronze, gilt",324,0.04598,0
+centre_wheel,train,brass,9608,11.32376,0
+third_wheel,train,brass,6400,8.45269,0
+fourth_wheel,train,brass,6956,8.27155,0
+centre_pinion,train,hardened steel,3448,6.7943,0
+third_pinion,train,hardened steel,2386,1.83302,0
+fourth_pinion,train,hardened steel,2070,1.15357,0
+train_bridge_ink,train_bridges,engraving lacquer,120,0.00841,0
+train_bridge_ink_2,train_bridges,engraving lacquer,96,0.00654,0
+train_bridge_ink_3,train_bridges,engraving lacquer,102,0.00683,0
+train_bridge_ink_4,train_bridges,engraving lacquer,112,0.00806,0
+train_bridge_ink_5,train_bridges,engraving lacquer,106,0.0068,0
+train_bridge_ink_6,train_bridges,engraving lacquer,90,0.00611,0
+train_bridge_ink_7,train_bridges,engraving lacquer,98,0.00694,0
+train_bridge_ink_8,train_bridges,engraving lacquer,68,0.00453,0
+train_bridge_ink_9,train_bridges,engraving lacquer,86,0.00367,0
+train_bridge_ink_10,train_bridges,engraving lacquer,72,0.00157,0
+train_bridge_ink_11,train_bridges,engraving lacquer,20,0.00061,0
+train_bridge_ink_12,train_bridges,engraving lacquer,36,0.00158,0
+train_bridge,train_bridges,nickel plated brass,8074,260.65205,0
+cock_ink,train_bridges,engraving lacquer,12,0.00027,0
+cock_ink_lines_2,train_bridges,engraving lacquer,16,0.00044,0
+cock_ink_lines_3,train_bridges,engraving lacquer,12,0.00057,0
+cock_ink_plus,train_bridges,engraving lacquer,60,0.00167,0
+cock_ink_A,train_bridges,engraving lacquer,70,0.00274,0
+cock_ink_minus,train_bridges,engraving lacquer,22,0.00086,0
+cock_ink_R,train_bridges,engraving lacquer,88,0.0032,0
+balance_cock,train_bridges,nickel plated brass,5260,129.14635,0
+pallet_bridge,train_bridges,nickel plated brass,3770,40.78298,0
+ratchet_wheel,winding,"tool steel, hardened, polished",8348,63.40351,0
+crown_wheel,winding,"tool steel, hardened, polished",5760,45.21852,0
+crown_wheel_core,winding,"tool steel, hardened, polished",796,1.22948,0
+click,winding,"tool steel, hardened, polished",1038,4.94342,0
+click_spring,winding,spring steel wire,1074,0.37433,0
+crown_wheel_oil,winding,Moebius HP-1300,486,0.11454,0
+click_post_oil,winding,Moebius HP-1300,248,0.01676,0

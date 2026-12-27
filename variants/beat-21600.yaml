@@ -1,0 +1,7 @@
+# Six beats a second, as in the real 6497-2, which has 120 teeth on 10 where the 6497-1 has 70 on 7
+# (count from horology-student.org, see validation/outside). The hairspring is made stiffer to match: its solver
+# does that from the inertia and the beat, you do not type it.
+about: "6 beats a second"
+beat.beats_per_hour: 21600
+train.fourth_wheel: 120
+train.escape_pinion: 10

@@ -1,0 +1,37 @@
+[
+ {
+  "train_efficiency": 0.3,
+  "amplitude_deg": 123.43008585241004,
+  "rate_escapement_alone": -95.05553801805213,
+  "rate_real_spring": -123.12492337610124,
+  "rate_spring_alone": -28.069385358049104
+ },
+ {
+  "train_efficiency": 0.38,
+  "amplitude_deg": 196.2759138523481,
+  "rate_escapement_alone": -22.896628310408218,
+  "rate_real_spring": -28.400084961804595,
+  "rate_spring_alone": -5.503456651396377
+ },
+ {
+  "train_efficiency": 0.47,
+  "amplitude_deg": 247.73091949724162,
+  "rate_escapement_alone": -11.77015237637029,
+  "rate_real_spring": -12.987712347308289,
+  "rate_spring_alone": -1.217559970937998
+ },
+ {
+  "train_efficiency": 0.58,
+  "amplitude_deg": 294.3624766254051,
+  "rate_escapement_alone": -7.579732848962806,
+  "rate_real_spring": -6.877691430376842,
+  "rate_spring_alone": 0.7020414185859636
+ },
+ {
+  "train_efficiency": 0.72,
+  "amplitude_deg": 341.5501058657801,
+  "rate_escapement_alone": 425.6925171377525,
+  "rate_real_spring": -1.522900784077308,
+  "rate_spring_alone": -427.2154179218298
+ }
+]

@@ -1,0 +1,21 @@
+# Thickness of the oils ETA names for the 6497-1, against temperature and age. Read 2026-12-24 as text from each page.
+# Kinematic viscosity in cSt (1 cSt = 1 mm2/s). Multiply by density for mPa s. Makers call these indicative values; expect 5 to 10 percent between lots, and one source prints 120 where the maker prints 150 for 9010.
+# A straight line in log log against log absolute temperature (Walther) goes through the three points of each oil.
+oil,use_in_6497,property,condition,value,unit,kind,source,note
+9010,"balance, escape and fourth pivots",viscosity,0 C,625,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9010_en_1.pdf,
+9010,,viscosity,20 C,150,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9010_en_1.pdf,Rolex patent US 11392091 prints 1.2 St = 120 cSt
+9010,,viscosity,40 C,52,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9010_en_1.pdf,
+9010,,density,20 C,0.907,g/ml,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9010_en_1.pdf,
+9020,not named by ETA; used in watch W01,viscosity,0 C,1450,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9020_en_1.pdf,
+9020,,viscosity,20 C,270,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9020_en_1.pdf,
+9020,,viscosity,40 C,78,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9020_en_1.pdf,
+HP1300 (9104),slow train pivots,viscosity,0 C,5900,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9104_en_1.pdf,
+HP1300 (9104),,viscosity,20 C,1250,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9104_en_1.pdf,
+HP1300 (9104),,viscosity,40 C,380,cSt,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9104_en_1.pdf,an older table in watchrepairtalk.com/topic/3421 has 307
+HP1300 (9104),,density,20 C,0.925,g/ml,published,https://www.moebius-lubricants.ch/sites/default/files/security_sheet/tinf_9104_en_1.pdf,
+9415,pallet stones,base oil viscosity,40 C,110,cSt,published,https://boley.de/en/shop/3770.moebius-9415/581557.ancre-grease,"a grease that thins when moved: no single viscosity at rest, and none on file at 0 or 20 C"
+9415,,drop point,,70,C,published,https://boley.de/en/shop/3770.moebius-9415/581557.ancre-grease,
+HP1300 (probably),,thickening,"Baader test, 50 days",7,percent,reported,https://www.watchrepairtalk.com/topic/3421-watch-oil/,"table typed by a member without column names; oven test, not years in a watch"
+"a PAO watch oil, not named",,thickening,32 days at 120 C on brass and steel,250,percent,reported,https://www.rio-uhren.de/en/blog/2026/10/02/schmierstoffe-in-uhren/,"quotes Tillwich training notes of 14 October 2020, p14"
+watch oils in general,,weight lost,several days at 100 C,under 1,percent,reported,https://www.rio-uhren.de/en/blog/2026/10/02/schmierstoffe-in-uhren/,"so a dry watch lost its oil by creep, not by drying"
+"9010, HP1300, 9415",,thickness after years in a watch,,not on file,,,,settled by: measuring oil taken from a watch of known service date

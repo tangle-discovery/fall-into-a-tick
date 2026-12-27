@@ -1,0 +1,2674 @@
+{
+ "about": "From the bare main plate to a cased, timed watch, one row a step. Every kind of part of parts.csv goes in once; the bench and its tools are not in it. Checked by tests/build_order.py (fields, reasons, no loop, no part under another) and by crew/order.py, which takes the whole watch apart backwards and cuts every piece on its way out against all that is still in place.",
+ "how_to_read": {
+  "parts": "ids from parts.csv, in the order they go in; an id that stands for several pieces (parts.csv, count) means all of them",
+  "moves": "what goes on what, and from which side; @name is something put together before, in an earlier step or an earlier line of this one",
+  "waits_for": "the steps that must be done before, each with its reason; the order printed is one of several that keep them",
+  "how_long_min": "minutes at the bench; null where no source gives any. time_from says published, assumed or not on file",
+  "what_goes_wrong": "where no page is named in who_says these lines are trade knowledge, no page on file",
+  "hand_alone": "true where a steady hand does it with tweezers, screwdriver, pegwood and oiler; false where it cannot be done without the tool named",
+  "room": "what the tool needs. Sizes from our own drawing and movement.yaml",
+  "oil": "what goes on in this step"
+ },
+ "sources": {
+  "ETA CT": {
+   "title": "ETA SA, Technical communication 6497-1, FDE 482160 10, 08.02.2016. The order of assembly, the oils and the loosening torques",
+   "link": "https://patrimoine.bourgognefranchecomte.fr/documents/ETA_6497-1.pdf"
+  },
+  "ETA IH": {
+   "title": "ETA SA, Manufacturing information 6497-1, FDE 482121 10, 25.01.2012",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  "1981 sheet": {
+   "title": "FHF/Unitas data sheet 6497 6498, 1981, sheet UT 6.1",
+   "link": "http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"
+  },
+  "TM": {
+   "title": "US War Department, TM 9-1575, Ordnance maintenance: wrist watches, pocket watches, stop watches and clocks, 1945. Printed page numbers. Its pocket watch is a Hamilton 992B, not ours",
+   "link": "https://archive.org/stream/TM9-1575/TM9-1575_djvu.txt"
+  },
+  "Incabloc": {
+   "title": "Incabloc SA, Shock absorbers, sections Lubrication and Dosage",
+   "link": "https://www.incabloc.ch/en/shock-absorbers/"
+  },
+  "OSEO": {
+   "title": "OSEO Neuchatel, EcoVal, entry test in watchmaking, sheet A, 18.10.2016, exercise 3",
+   "link": "https://oseo-ne.ch/wp-content/uploads/2018/05/Test-dentr%C3%A9e-en-horlogerie_Fiche-de-test-A.pdf"
+  },
+  "ZV": {
+   "title": "Working times for repairs, table of the Zentralverband der Uhrmacher, undated, reprinted 10.09.2023. For prices, whole jobs, averages",
+   "link": "https://uhrenliteraturshop.de/blog/allgemein/kalkulation-einer-uhrenreparatur/"
+  },
+  "BHI 2026": {
+   "title": "British Horological Institute, Check lists for the servicing tests, watch pathway, 2026, unit D15",
+   "link": "https://bhi.co.uk/wp-content/uploads/2026/01/Checklist-Assessment-of-Servicing-Tests-Watch-Pathway-2026.pdf"
+  },
+  "BHI handbook": {
+   "title": "British Horological Institute, Part 1 exam handbook, V006.00, November 2025",
+   "link": "https://bhi.co.uk/wp-content/uploads/2025/11/BHI-Part-1-Exam-Handbook-V006.00-Rev-181125.pdf"
+  }
+ },
+ "time_budgets": [
+  {
+   "what": "take a 6497 apart and put it back, no oiling or timing asked",
+   "minutes": 90,
+   "who_says": "OSEO",
+   "split_over": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    35,
+    36,
+    37
+   ],
+   "minutes_split": 60,
+   "how_split": "assumed: a third for taking apart, two thirds for putting together, shared out by us over these steps"
+  },
+  {
+   "what": "service a cased 6498 with four faults put in",
+   "minutes": 420,
+   "who_says": "BHI handbook, unit D15"
+  },
+  {
+   "what": "overhaul a pocket watch with 7 to 15 jewels: take apart, clean, put together, time",
+   "minutes": 270,
+   "who_says": "ZV"
+  },
+  {
+   "what": "set practice jewels and arbors, two rounds of 40 minutes",
+   "minutes": 80,
+   "who_says": "OSEO, exercise 1"
+  }
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "stage": "before you start",
+   "do": "Let the mainspring all the way down before you touch anything else.",
+   "parts": [],
+   "tool": "crown, and a small screwdriver on the click",
+   "waits_for": [],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p169 (release unused power: hold the crown, free the click, let the crown turn slowly between the fingers).",
+   "what_goes_wrong": "Lift the fork out of a wound watch and the train lets go at once: a short whirr, and a pivot or a tooth is gone. Let the crown slip and it burns the fingertips and can break the click.",
+   "check": "The crown turns back a few turns, then hangs loose. The wheels no longer push against a tip of pegwood. A bare plate has no spring in it; then this step is already done.",
+   "hand_alone": true,
+   "room": "The click lies open on top of the barrel bridge; the screwdriver needs 2 mm beside it.",
+   "moves": []
+  },
+  {
+   "n": 2,
+   "stage": "before you start",
+   "do": "Clean every part, dry it, and give the plate, bridges, stem and winding pinions their epilame.",
+   "parts": [],
+   "tool": "cleaning machine or jars, warm air, epilame bath (Fixodrop ES/BS 8981)",
+   "waits_for": [
+    {
+     "step": 1,
+     "why": "a wound barrel must not go into a bath, and nothing comes apart safely under power"
+    }
+   ],
+   "how_long_min": 9,
+   "time_from": "published: TM p40, three jars of 2 minutes, 20 to 30 seconds of spinning after each, 2 minutes over the drying coils; for one basket",
+   "who_says": "TM p40 and p41 for the baths. ETA CT p9, p13 and p15 for the epilame, asked for when parts are not new. The closed barrel is not washed (CT p14).",
+   "what_goes_wrong": "A finger mark left on a bridge comes back as a stain after the bath. Oil left in a jewel hole looks clean and drags. A hairspring caught in the basket comes out as a tangle.",
+   "check": "Under the loupe every jewel hole is a clean ring of light. Pegwood turned in a hole comes out white.",
+   "hand_alone": false,
+   "room": "Nothing special.",
+   "moves": []
+  },
+  {
+   "n": 3,
+   "stage": "bench",
+   "do": "Press the five hole jewels into the main plate: centre, third, fourth, escape and pallet.",
+   "parts": [
+    "main_plate",
+    "plate_ink",
+    "jewel_centre_lower",
+    "jewel_third_lower",
+    "jewel_fourth_lower",
+    "jewel_escape_lower",
+    "jewel_pallet_lower"
+   ],
+   "tool": "jewelling press with a micrometer stop, flat pushers, reamers",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "a chip under a jewel tilts it and changes the endshake"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file for five in a row. For scale: half an hour for one jewel in an existing setting (ZV)",
+   "who_says": "TM p49 (friction jewelling: hole a little smaller than the jewel, flat side up, depth by the micrometer). Sizes: the 1981 sheet, page 2.",
+   "what_goes_wrong": "Push it crooked and it cracks with a tick you feel more than hear; the crack shows as a white line. Push it too deep and the wheel has no play at all, and going back loosens the fit.",
+   "check": "The face stands at the height in movement.yaml, read on the micrometer. A clean arbor falls through the hole by its own weight and stands upright.",
+   "hand_alone": false,
+   "room": "The arm of the press must reach 18.6 mm, half the width of the plate, to get to the centre.",
+   "moves": [
+    {
+     "put": [
+      "main_plate"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "plate_ink"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_centre_lower",
+      "jewel_third_lower",
+      "jewel_fourth_lower",
+      "jewel_escape_lower",
+      "jewel_pallet_lower"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "stage": "bench",
+   "do": "Press in the four posts of the winding work from the dial side and the two pins of the pallet bridge from the other.",
+   "parts": [
+    "minute_wheel_post",
+    "yoke_post",
+    "setting_wheel_post_1",
+    "setting_wheel_post_2",
+    "pin_pallet_bridge_1",
+    "pin_pallet_bridge_2"
+   ],
+   "tool": "jewelling press or staking tool",
+   "waits_for": [
+    {
+     "step": 3,
+     "why": "the bare plate comes to the press in that step; everything that is pressed goes in before anything that is oiled"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "Order: ours. On ETA's plate they are there already (CT p8).",
+   "what_goes_wrong": "A post that leans makes its wheel bind on one side only: the crown goes stiff once in every turn.",
+   "check": "Each wheel, tried on its post, drops to the shoulder and spins when you blow on it.",
+   "hand_alone": false,
+   "room": "Free ground of 2 mm round each post for the pusher; the setting posts stand 3.4 mm apart.",
+   "moves": [
+    {
+     "put": [
+      "minute_wheel_post",
+      "yoke_post",
+      "setting_wheel_post_1",
+      "setting_wheel_post_2"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "pin_pallet_bridge_1",
+      "pin_pallet_bridge_2"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "stage": "bench",
+   "do": "Build the lower shock setting: block into the plate, one drop of 9010 on the flat of the cap stone, jewel in its setting over it, both in together, lyre spring closed.",
+   "parts": [
+    "shock_block_lower",
+    "shock_setting_lower",
+    "jewel_balance_hole_lower",
+    "oil_capillary_lower",
+    "jewel_balance_cap_lower",
+    "incabloc_spring_lower"
+   ],
+   "tool": "jewelling press for the block; fine oiler, tweezers and pegwood for the rest",
+   "waits_for": [
+    {
+     "step": 3,
+     "why": "pressing next to a finished setting can shake the stone out"
+    },
+    {
+     "step": 2,
+     "why": "the drop runs along any trace of old oil"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "Incabloc, page \"Shock absorbers\", oiling outside the watch: drop on the flat of the end stone, cover with the bushing, insert together, close the spring; the drop no wider than two thirds of the pierced jewel. ETA CT p16 for the oil.",
+   "what_goes_wrong": "The lyre spring jumps out of its hinge and is gone; you hear nothing. Too much oil and the drop touches the wall, and in a week the stone is dry. The setting put in upside down sits high and the staff has no play.",
+   "check": "Through the loupe the drop stands as a clear round ring in the middle and does not reach the edge. Press the stone with pegwood: it goes down and comes back to the middle by itself.",
+   "hand_alone": false,
+   "room": "The block is 2.5 mm across and the lyre spring opens 1.7 mm wide on the dial side: keep 3 mm free round it.",
+   "oil": "Moebius 9010, one drop",
+   "moves": [
+    {
+     "put": [
+      "shock_block_lower"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "shock_setting_lower"
+     ],
+     "onto": "shock_lower_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "jewel_balance_hole_lower"
+     ],
+     "onto": "shock_lower_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "oil_capillary_lower"
+     ],
+     "onto": "shock_lower_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "jewel_balance_cap_lower"
+     ],
+     "onto": "shock_lower_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@shock_lower_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "incabloc_spring_lower"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "stage": "bench",
+   "do": "Press the upper centre jewel and the two steady pins into the barrel bridge.",
+   "parts": [
+    "barrel_bridge",
+    "bridge_ink",
+    "jewel_centre_upper",
+    "pin_barrel_bridge_1",
+    "pin_barrel_bridge_2"
+   ],
+   "tool": "jewelling press",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "as for the plate"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p49. ETA supplies the bridge with its jewel in (CT p14).",
+   "what_goes_wrong": "A pin that leans holds the bridge a hair off its seat, and you feel the screw pull it down like a spring.",
+   "check": "The bridge drops on the plate by its own weight and does not rock.",
+   "hand_alone": false,
+   "room": "The jewels sit near the edge of the bridge, so a short arm on the press will do.",
+   "moves": [
+    {
+     "put": [
+      "barrel_bridge"
+     ],
+     "onto": "barrel_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "bridge_ink"
+     ],
+     "onto": "barrel_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_centre_upper"
+     ],
+     "onto": "barrel_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "pin_barrel_bridge_1",
+      "pin_barrel_bridge_2"
+     ],
+     "onto": "barrel_bridge_set",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "stage": "bench",
+   "do": "Press the three upper jewels, third, fourth and escape, and the two steady pins into the train bridge.",
+   "parts": [
+    "train_bridge",
+    "train_bridge_ink",
+    "train_bridge_ink_2",
+    "train_bridge_ink_3",
+    "train_bridge_ink_4",
+    "train_bridge_ink_5",
+    "train_bridge_ink_6",
+    "train_bridge_ink_7",
+    "train_bridge_ink_8",
+    "train_bridge_ink_9",
+    "train_bridge_ink_10",
+    "train_bridge_ink_11",
+    "train_bridge_ink_12",
+    "jewel_third_upper",
+    "jewel_fourth_upper",
+    "jewel_escape_upper",
+    "pin_train_bridge_1",
+    "pin_train_bridge_2"
+   ],
+   "tool": "jewelling press with a micrometer stop",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "as for the plate"
+    },
+    {
+     "step": 3,
+     "why": "the depth of these three sets the endshake against the three in the plate, so those must be in"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p49. ETA supplies the bridge with its jewels in (CT p12).",
+   "what_goes_wrong": "Three jewels at three depths: one wheel is tight and another rattles, and you find it only when the bridge is screwed down.",
+   "check": "All three faces at one height, within 0.01 mm on the micrometer.",
+   "hand_alone": false,
+   "room": "The jewels sit near the edge of the bridge, so a short arm on the press will do.",
+   "moves": [
+    {
+     "put": [
+      "train_bridge"
+     ],
+     "onto": "train_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "train_bridge_ink",
+      "train_bridge_ink_2",
+      "train_bridge_ink_3",
+      "train_bridge_ink_4",
+      "train_bridge_ink_5",
+      "train_bridge_ink_6",
+      "train_bridge_ink_7",
+      "train_bridge_ink_8",
+      "train_bridge_ink_9",
+      "train_bridge_ink_10",
+      "train_bridge_ink_11",
+      "train_bridge_ink_12"
+     ],
+     "onto": "train_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_third_upper",
+      "jewel_fourth_upper",
+      "jewel_escape_upper"
+     ],
+     "onto": "train_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "pin_train_bridge_1",
+      "pin_train_bridge_2"
+     ],
+     "onto": "train_bridge_set",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "stage": "bench",
+   "do": "Press the upper pallet jewel into the pallet bridge.",
+   "parts": [
+    "pallet_bridge",
+    "jewel_pallet_upper"
+   ],
+   "tool": "jewelling press, small pusher",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "as for the plate"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p49. ETA supplies the bridge with its jewel in (CT p16).",
+   "what_goes_wrong": "The nose of the bridge is thin where it carries the jewel. Without a stump right under it, it bends, and the fork binds.",
+   "check": "A straight edge laid along the bridge shows no light.",
+   "hand_alone": false,
+   "room": "The nose is 2.5 mm across at the jewel and the bridge is thinnest there; the stump goes right under it.",
+   "moves": [
+    {
+     "put": [
+      "pallet_bridge"
+     ],
+     "onto": "pallet_bridge_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_pallet_upper"
+     ],
+     "onto": "pallet_bridge_set",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "stage": "bench",
+   "do": "Dress the balance cock: pins, stud holder, index with its two pins, then press the shock block down through them, oil the cap stone and close the lyre spring.",
+   "parts": [
+    "balance_cock",
+    "cock_ink",
+    "cock_ink_lines_2",
+    "cock_ink_lines_3",
+    "cock_ink_plus",
+    "cock_ink_A",
+    "cock_ink_minus",
+    "cock_ink_R",
+    "pin_balance_cock_1",
+    "pin_balance_cock_2",
+    "stud_holder",
+    "regulator_pin_holder",
+    "regulator_index",
+    "regulator_key",
+    "regulator_pin_1",
+    "regulator_pin_2",
+    "shock_block_upper",
+    "shock_setting_upper",
+    "jewel_balance_hole_upper",
+    "oil_capillary_upper",
+    "jewel_balance_cap_upper",
+    "incabloc_spring_upper"
+   ],
+   "tool": "jewelling press with a hollow stump; fine oiler, tweezers",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "as for the plate"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "ETA CT p16, parts 28-1 to 28-5: the rings go on the cock and the block last, because it is what holds them. Oil: Incabloc, as for the lower setting.",
+   "what_goes_wrong": "Press with the rings not lying flat and the block pinches one: the index then moves in jerks, and the rate jumps with it.",
+   "check": "The index and the stud holder turn with an even drag and stay where you leave them.",
+   "hand_alone": false,
+   "room": "The stump must be hollow, wider than the shock setting (1.8 mm) and narrower than the block.",
+   "oil": "Moebius 9010, one drop",
+   "moves": [
+    {
+     "put": [
+      "balance_cock"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "cock_ink",
+      "cock_ink_lines_2",
+      "cock_ink_lines_3",
+      "cock_ink_plus",
+      "cock_ink_A",
+      "cock_ink_minus",
+      "cock_ink_R"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "pin_balance_cock_1",
+      "pin_balance_cock_2"
+     ],
+     "onto": "cock_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "stud_holder"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "regulator_pin_holder"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "regulator_index"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "regulator_key",
+      "regulator_pin_1",
+      "regulator_pin_2"
+     ],
+     "onto": "cock_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "shock_block_upper"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "shock_setting_upper"
+     ],
+     "onto": "shock_upper_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_balance_hole_upper"
+     ],
+     "onto": "shock_upper_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "oil_capillary_upper"
+     ],
+     "onto": "shock_upper_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "jewel_balance_cap_upper"
+     ],
+     "onto": "shock_upper_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@shock_upper_set"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "incabloc_spring_upper"
+     ],
+     "onto": "cock_set",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "stage": "bench",
+   "do": "Rivet the four wheels on their pinions: centre, third, fourth and escape.",
+   "parts": [
+    "centre_pinion",
+    "centre_wheel",
+    "third_pinion",
+    "third_wheel",
+    "fourth_pinion",
+    "fourth_wheel",
+    "escape_pinion",
+    "escape_wheel"
+   ],
+   "tool": "staking tool with round and flat punches; truing callipers",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "a wheel riveted on grease comes loose"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "The way of riveting: TM p48, given there for a balance staff. ETA supplies the four finished (CT p12). Third wheel from the dial side: read off our drawing, its leaves stand above the wheel.",
+   "what_goes_wrong": "Hit too hard and the wheel rises like a saucer; it then brushes its neighbour once a turn, and you hear a faint tick in the train.",
+   "check": "Spun between the callipers, the rim runs flat and round against the pointer.",
+   "hand_alone": false,
+   "room": "A hole in the staking plate that takes the pinion up to its shoulder; the longest arbor below the wheel is the centre one, a little over 4 mm.",
+   "moves": [
+    {
+     "put": [
+      "centre_pinion"
+     ],
+     "onto": "centre_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "centre_wheel"
+     ],
+     "onto": "centre_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "third_pinion"
+     ],
+     "onto": "third_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "third_wheel"
+     ],
+     "onto": "third_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "fourth_pinion"
+     ],
+     "onto": "fourth_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "fourth_wheel"
+     ],
+     "onto": "fourth_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "escape_pinion"
+     ],
+     "onto": "escape_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "escape_wheel"
+     ],
+     "onto": "escape_set",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "stage": "bench",
+   "do": "Wind the mainspring into the barrel with a winder, hook in the arbor, and snap the cover on.",
+   "parts": [
+    "mainspring",
+    "bridle",
+    "bridle_rivet_1",
+    "bridle_rivet_2",
+    "barrel",
+    "grease_floor",
+    "barrel_arbor",
+    "grease_lid",
+    "barrel_cover"
+   ],
+   "tool": "mainspring winder for a drum of 14.65 mm; cover press or a flat piece of wood; finger cots",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "grit between the coils eats power"
+    }
+   ],
+   "how_long_min": 60,
+   "time_from": "published: 1 hour for a new mainspring on its own, half an hour as part of an overhaul (ZV)",
+   "who_says": "TM p96 (winder, transfer, arbor, cover). Size of the drum: the 1981 sheet, page 2. ETA supplies the barrel closed and says not to wash it (CT p14).",
+   "what_goes_wrong": "Wound in by hand the spring leaves the flat: it scrapes on the cover for the rest of its life and the watch loses swing. Let it slip and 540 mm of steel strip lash out across the bench. The hook on the wrong side and the arbor turns without ever catching.",
+   "check": "Turn the arbor with a key: it catches, pulls and comes back. The cover sits flush all the way round. The arbor has a little play up and down.",
+   "hand_alone": false,
+   "room": "The winder must go into a drum 14.65 mm wide and 1.65 mm deep.",
+   "moves": [
+    {
+     "put": [
+      "mainspring"
+     ],
+     "onto": "mainspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "bridle"
+     ],
+     "onto": "mainspring_set",
+     "from": "the end of the spring"
+    },
+    {
+     "put": [
+      "bridle_rivet_1",
+      "bridle_rivet_2"
+     ],
+     "onto": "mainspring_set",
+     "from": "the end of the spring"
+    },
+    {
+     "put": [
+      "barrel"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "grease_floor"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@mainspring_set"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "barrel_arbor"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "grease_lid"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "barrel_cover"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "stage": "bench",
+   "do": "Put the fork together: arbor pressed in, two pallet stones shellacked in their slots, guard pin pressed in.",
+   "parts": [
+    "pallet_fork",
+    "pallet_arbor",
+    "pallet_stone_entry",
+    "pallet_stone_exit",
+    "shellac_entry",
+    "shellac_exit",
+    "guard_pin"
+   ],
+   "tool": "hot plate or pallet warmer, shellac, stone setting tool; press with a hollow stump",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "shellac does not hold on oil"
+    }
+   ],
+   "how_long_min": 120,
+   "time_from": "published: 2 hours for one new pallet stone or impulse jewel, the whole job (ZV)",
+   "who_says": "TM p65 and p66 for how deep the stones go: lock at most a quarter of the width of the stone's impulse face. ETA supplies the fork finished (CT p16).",
+   "what_goes_wrong": "Too hot and the shellac boils and lets the stone go; too cold and it cracks off at the first tick. A stone 0.05 mm too far out locks a degree deeper, and the swing drops as if the watch were dirty.",
+   "check": "Under the microscope the stones stand parallel, their faces clean, no shellac on the steel side. The arbor stands square to the fork.",
+   "hand_alone": false,
+   "room": "The slots are 0.32 mm wide; the stones are moved by hundredths, so the tool needs a screw and not a hand.",
+   "moves": [
+    {
+     "put": [
+      "pallet_fork"
+     ],
+     "onto": "fork_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "pallet_arbor"
+     ],
+     "onto": "fork_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "pallet_stone_entry",
+      "pallet_stone_exit"
+     ],
+     "onto": "fork_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "shellac_entry",
+      "shellac_exit"
+     ],
+     "onto": "fork_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "guard_pin"
+     ],
+     "onto": "fork_set",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "stage": "bench",
+   "do": "Rivet the balance on its staff, then press on the roller with its jewel.",
+   "parts": [
+    "balance_staff",
+    "balance_wheel",
+    "roller_table",
+    "impulse_jewel",
+    "impulse_shellac"
+   ],
+   "tool": "staking tool, round and flat punch; roller press; shellac for the jewel",
+   "waits_for": [
+    {
+     "step": 2,
+     "why": "as for the wheels"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file for a finished staff. For scale: 4 to 5 hours to make and fit a new one (ZV)",
+   "who_says": "TM p48: staff in the hole of the staking plate, balance over it, spread with the round punch, finish with the flat one, roller after truing and poising. ETA supplies it finished (CT p16).",
+   "what_goes_wrong": "One blow off the middle and a pivot 0.11 mm thick is bent; you see it only when the balance wobbles. The roller pushed on a few degrees off puts the whole watch out of beat.",
+   "check": "The balance does not turn on the staff when you hold both. The impulse jewel stands square to the roller and does not move under pegwood.",
+   "hand_alone": false,
+   "room": "A hole in the staking plate that clears the roller seat and the lower pivot.",
+   "moves": [
+    {
+     "put": [
+      "balance_staff"
+     ],
+     "onto": "balance_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "balance_wheel"
+     ],
+     "onto": "balance_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "roller_table"
+     ],
+     "onto": "roller_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "impulse_jewel"
+     ],
+     "onto": "roller_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "impulse_shellac"
+     ],
+     "onto": "roller_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@roller_set"
+     ],
+     "onto": "balance_set",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "stage": "bench",
+   "do": "True the balance flat and round, turn the timing screws into the rim, then poise it with washers until it stays where you put it.",
+   "parts": [
+    "timing_washer",
+    "timing_screw_1",
+    "timing_screw_2",
+    "timing_screw_3",
+    "timing_screw_4",
+    "timing_screw_5",
+    "timing_screw_6",
+    "mean_time_screw_1",
+    "mean_time_screw_2",
+    "mean_time_screw_3"
+   ],
+   "tool": "truing callipers; poising tool with ruby or steel jaws; tiny drills or a file",
+   "waits_for": [
+    {
+     "step": 13,
+     "why": "riveting pushes the rim out of true, and the roller and its jewel weigh, so they must be on"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p57 to p60 (truing), p60 to p62 (poising: at rest at every quarter). The screws and washers are ours: the 6497-1 of today has a smooth rim, older ones carried screws.",
+   "what_goes_wrong": "Take metal off the wrong side and the error doubles. A heavy spot does not show lying flat: the watch keeps time on the table and gains or loses on the wrist.",
+   "check": "On level jaws it stays still in four positions a quarter turn apart. For scale: the ordinary error left in three other watches was 5 to 10 ug cm (Rolex patent, movement.yaml, balance.poise_error).",
+   "hand_alone": false,
+   "room": "Jaws level and set a hair wider than the staff is long to the shoulders, 3.57 mm over all.",
+   "moves": [
+    {
+     "put": [
+      "timing_washer",
+      "timing_screw_1",
+      "timing_screw_2",
+      "timing_screw_3",
+      "timing_screw_4",
+      "timing_screw_5",
+      "timing_screw_6"
+     ],
+     "onto": "balance_set",
+     "from": "the rim"
+    },
+    {
+     "put": [
+      "mean_time_screw_1",
+      "mean_time_screw_2",
+      "mean_time_screw_3"
+     ],
+     "onto": "balance_set",
+     "from": "the rim"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "stage": "bench",
+   "do": "Press the collet with the hairspring and its stud on the staff, the stud over the place the drawing gives it.",
+   "parts": [
+    "collet",
+    "hairspring",
+    "collet_weld",
+    "hairspring_stud",
+    "stud_glue"
+   ],
+   "tool": "collet pusher with a slot; tweezers for hairsprings",
+   "waits_for": [
+    {
+     "step": 14,
+     "why": "truing and poising with the spring on ruins the spring, and its weight spoils the poise"
+    }
+   ],
+   "how_long_min": 180,
+   "time_from": "published: 3 hours for a new flat hairspring, cut to the beat and pinned (ZV)",
+   "who_says": "TM p48 (collet after truing and poising) and p62 to p65 (hairspring flat and centred). Pinning: movement.yaml, group hairspring.",
+   "what_goes_wrong": "Touch a coil with the point of the tweezers and it has a kink you can feel but hardly see; the coils then open to one side and rub.",
+   "check": "The coils lie flat and evenly spaced and the spring breathes round its middle when the balance is turned by hand.",
+   "hand_alone": false,
+   "room": "The outer coil is 8.0 mm across; the pusher must stay inside 1.4 mm so as not to touch the second coil.",
+   "moves": [
+    {
+     "put": [
+      "collet"
+     ],
+     "onto": "hairspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "hairspring"
+     ],
+     "onto": "hairspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "collet_weld"
+     ],
+     "onto": "hairspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "hairspring_stud"
+     ],
+     "onto": "hairspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "stud_glue"
+     ],
+     "onto": "hairspring_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@hairspring_set"
+     ],
+     "onto": "balance_set",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "stage": "dial side and winding",
+   "do": "Start the two dial screws from the bridge side, well backed out.",
+   "parts": [
+    "screw_dial_1",
+    "screw_dial_2"
+   ],
+   "tool": "screwdriver, blade no wider than 1.1 mm",
+   "waits_for": [
+    {
+     "step": 4,
+     "why": "the plate is turned over for the last time before the wheels go in, so pressing must be done"
+    }
+   ],
+   "how_long_min": 1,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p8, parts 1-2. Backed out before the dial goes on: TM p102, three turns.",
+   "what_goes_wrong": "Forgotten, they cannot be reached: the barrel bridge and the balance cock are on top, and the dial has nothing to hold it.",
+   "check": "Their heads do not stand into the holes for the dial feet.",
+   "hand_alone": true,
+   "room": "The heads are 1.2 mm across and lie in sinks.",
+   "moves": [
+    {
+     "put": [
+      "screw_dial_1",
+      "screw_dial_2"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "stage": "dial side and winding",
+   "do": "Lay the setting lever in its place on the dial side, turn the plate over and start its screw from above, only a few turns.",
+   "parts": [
+    "setting_lever",
+    "setting_lever_pin",
+    "setting_lever_click_pin",
+    "screw_setting_lever"
+   ],
+   "tool": "screwdriver, blade no wider than 1.5 mm; a finger under the lever",
+   "waits_for": [
+    {
+     "step": 4,
+     "why": "the lever swings beside them"
+    },
+    {
+     "step": 2,
+     "why": "the foot of the lever slides on the plate"
+    }
+   ],
+   "how_long_min": 4,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p8 and p9, parts 2 and 900: HP-1300 on the foot of the lever and in the screw hole; do not screw it home until the stem is in. Never back it out by more than 2 turns (CT p20).",
+   "what_goes_wrong": "Screwed home now, the stem will not go in, and forcing it scratches the groove. Backed out too far, the lever falls off its screw inside the finished watch, and the whole dial side has to come apart.",
+   "check": "The lever lifts and drops by the play of the screw and does not fall off when you turn the plate over.",
+   "hand_alone": true,
+   "room": "The screw goes in from the bridge side, the lever lies on the other: one hand holds, one turns.",
+   "oil": "Moebius HP-1300, two places",
+   "moves": [
+    {
+     "put": [
+      "setting_lever"
+     ],
+     "onto": "setting_lever_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "setting_lever_pin"
+     ],
+     "onto": "setting_lever_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "setting_lever_click_pin"
+     ],
+     "onto": "setting_lever_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@setting_lever_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "screw_setting_lever"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "stage": "dial side and winding",
+   "do": "Set the winding pinion and the sliding pinion in their slot, teeth to teeth, push the stem through both, and tighten the setting lever screw.",
+   "parts": [
+    "sliding_pinion",
+    "grease_ratchet_teeth",
+    "winding_pinion",
+    "winding_stem",
+    "grease_stem_groove"
+   ],
+   "tool": "tweezers; screwdriver for the lever screw",
+   "waits_for": [
+    {
+     "step": 17,
+     "why": "the pin of the lever falls into the groove of the stem and keeps it in"
+    },
+    {
+     "step": 2,
+     "why": "the square of the stem slides in the pinion"
+    }
+   ],
+   "how_long_min": 4,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p8 and p9, parts 3, 4 and 5: grease 9504 on the ratchet teeth of the winding pinion, HP-1300 on the stem in three places and on the sliding pinion. Lever screw: comes loose at no less than 1.0 N cm.",
+   "what_goes_wrong": "Put the sliding pinion in the wrong way round and the crown turns but nothing winds: no click, no pull. Without grease the teeth squeak and wear bright.",
+   "check": "Pull the stem gently: it is held. Turn it back: the ratchet teeth slip with a soft purr. Turn it forward: both pinions go round together.",
+   "hand_alone": true,
+   "room": "The slot goes right through the plate: the two pinions drop in from the bridge side, because the lever lies under it on the dial side; the stem needs the whole length of itself, 28 mm, free beside the plate.",
+   "oil": "Moebius 9504 on the teeth, HP-1300 on stem and pinion",
+   "moves": [
+    {
+     "put": [
+      "sliding_pinion"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "grease_ratchet_teeth"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "winding_pinion"
+     ],
+     "onto": "movement",
+     "from": "bridge side",
+     "slides_under": [
+      {
+       "part": "sliding_pinion",
+       "why": "their teeth interlock: the sliding pinion is pushed back a little until the winding pinion lies in its place"
+      }
+     ]
+    },
+    {
+     "put": [
+      "winding_stem"
+     ],
+     "onto": "movement",
+     "from": "crown side"
+    },
+    {
+     "put": [
+      "grease_stem_groove"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "stage": "dial side and winding",
+   "do": "Hook the yoke into the groove of the sliding pinion and put its spring behind it, with a finger on top.",
+   "parts": [
+    "yoke",
+    "grease_yoke_groove",
+    "yoke_spring"
+   ],
+   "tool": "two tweezers, or tweezers and pegwood; a clear film over the plate",
+   "waits_for": [
+    {
+     "step": 18,
+     "why": "the yoke reaches into the groove of the sliding pinion, so the pinion must stand on its stem"
+    },
+    {
+     "step": 4,
+     "why": "it turns on its post"
+    }
+   ],
+   "how_long_min": 5,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p10 and p11, parts 6 and 7: HP-1300 where the yoke meets the setting lever and in the groove of the sliding pinion. The warning about the spring: TM p94 and p99.",
+   "what_goes_wrong": "This is the spring everybody loses. It leaves with a tick and is found, if at all, under the bench. Keep a finger or a film over it.",
+   "check": "Push the sliding pinion towards the centre with pegwood: it comes back by itself.",
+   "hand_alone": true,
+   "room": "The spring lies in a sink 8 mm long; the second tool needs 1 mm beside it.",
+   "oil": "Moebius HP-1300, two places",
+   "moves": [
+    {
+     "put": [
+      "yoke"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "grease_yoke_groove"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "yoke_spring"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "stage": "dial side and winding",
+   "do": "Lay the two setting wheels and the minute wheel on their posts.",
+   "parts": [
+    "setting_wheel_1",
+    "setting_wheel_2",
+    "minute_pinion",
+    "minute_wheel"
+   ],
+   "tool": "tweezers, oiler",
+   "waits_for": [
+    {
+     "step": 4,
+     "why": "they turn on them"
+    },
+    {
+     "step": 19,
+     "why": "the spring is easier to hold down while the ground beside it is free"
+    }
+   ],
+   "how_long_min": 2,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p10 and p11, parts 8, 9 (both alike) and 10: HP-1300 on the three posts.",
+   "what_goes_wrong": "A wheel lying on the rim of its neighbour looks right from above. The plate that goes over it then bends, and the hands turn stiff.",
+   "check": "All three turn together when you push one with pegwood, and none of them rocks.",
+   "hand_alone": true,
+   "room": "Open ground; nothing above them yet.",
+   "oil": "Moebius HP-1300 on three posts",
+   "moves": [
+    {
+     "put": [
+      "setting_wheel_1"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "setting_wheel_2"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "minute_pinion"
+     ],
+     "onto": "minute_wheel_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "minute_wheel"
+     ],
+     "onto": "minute_wheel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@minute_wheel_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "stage": "dial side and winding",
+   "do": "Lay the setting lever jumper over them, its arm on the pin of the lever, and screw it down.",
+   "parts": [
+    "setting_lever_jumper",
+    "grease_jumper_notch",
+    "screw_jumper"
+   ],
+   "tool": "screwdriver, blade no wider than 1.5 mm",
+   "waits_for": [
+    {
+     "step": 20,
+     "why": "it is the lid over the three wheels"
+    },
+    {
+     "step": 19,
+     "why": "it holds the yoke on its post"
+    },
+    {
+     "step": 17,
+     "why": "its arm rests on the pin of the lever"
+    },
+    {
+     "step": 18,
+     "why": "the lever is only in place once the stem has caught it"
+    }
+   ],
+   "how_long_min": 4,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p10 and p11, parts 11 and 901: HP-1300 where the pin of the lever slides on the arm; the screw comes loose at no less than 1.2 N cm.",
+   "what_goes_wrong": "The arm not lifted over the pin: it bends, and the crown has no click between its two places.",
+   "check": "Pull the crown: one clear click out, one clear click in. Out, the minute wheel turns with the crown; in, it does not.",
+   "hand_alone": true,
+   "room": "The head is 1.6 mm across and lies in the open.",
+   "oil": "Moebius HP-1300, one place",
+   "moves": [
+    {
+     "put": [
+      "setting_lever_jumper"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "grease_jumper_notch"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "screw_jumper"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "stage": "wheels and power",
+   "do": "Stand the escape wheel, the third wheel, the fourth wheel and the centre wheel in their lower jewels, in that order.",
+   "parts": [],
+   "tool": "tweezers with fine points; a movement holder",
+   "waits_for": [
+    {
+     "step": 3,
+     "why": "their lower pivots stand in them"
+    },
+    {
+     "step": 10,
+     "why": "the wheels must be finished"
+    },
+    {
+     "step": 21,
+     "why": "from here on the plate lies bridge side up; the winding side is done"
+    },
+    {
+     "step": 5,
+     "why": "pressing the block in shakes the plate"
+    }
+   ],
+   "how_long_min": 6,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p12, parts 12, 13, 14 and 15, in this order: each wheel reaches over the one before.",
+   "what_goes_wrong": "A wheel dropped from the tweezers lands on its pivot. The fourth wheel has the longest one, for the seconds hand, and it bends first.",
+   "check": "Each arbor stands upright in its jewel and falls back upright when you tip it. Each wheel meshes with the next.",
+   "hand_alone": true,
+   "room": "The escape wheel lies lowest, between plate and fourth wheel; the tweezers come in from the rim.",
+   "moves": [
+    {
+     "put": [
+      "@escape_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@third_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@fourth_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@centre_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "stage": "wheels and power",
+   "do": "Lower the train bridge over the three upper pivots, coax each pivot into its jewel, and screw it down.",
+   "parts": [
+    "screw_train_bridge_1",
+    "screw_train_bridge_2"
+   ],
+   "tool": "tweezers or pegwood for the pivots, one finger on the bridge, screwdriver, blade no wider than 1.8 mm",
+   "waits_for": [
+    {
+     "step": 22,
+     "why": "it is the lid over them"
+    },
+    {
+     "step": 7,
+     "why": "its jewels must be in"
+    }
+   ],
+   "how_long_min": 8,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p12 and p13, part 16 and two screws 902, which come loose at no less than 1.3 N cm. This before the fork: the escape wheel must stand in both its jewels before a pallet stone may touch it.",
+   "what_goes_wrong": "Press before all three pivots are home and one breaks. It feels like a crumb under the bridge, then a small snap. The rule is that the bridge falls the last tenth by itself; no screw may pull it down.",
+   "check": "Lift each wheel with the tweezers: a play you can just see, 0.02 to 0.05 mm. Blow on the escape wheel: the train runs and stops softly.",
+   "hand_alone": true,
+   "room": "The pivots are reached from the side, through the gap under the bridge, about 1.3 mm high while the bridge still floats.",
+   "moves": [
+    {
+     "put": [
+      "@train_bridge_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "screw_train_bridge_1",
+      "screw_train_bridge_2"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "stage": "wheels and power",
+   "do": "Oil the train pivots from both sides: fine oil for the fourth and the escape wheel, thick oil for the third wheel and the lower centre jewel.",
+   "parts": [
+    "oil_third_lower",
+    "oil_fourth_lower",
+    "oil_escape_lower",
+    "oil_centre_lower",
+    "oil_third_upper",
+    "oil_fourth_upper",
+    "oil_escape_upper"
+   ],
+   "tool": "two oilers, fine and thick; loupe",
+   "waits_for": [
+    {
+     "step": 23,
+     "why": "the oil goes into the cup of the jewel with the pivot standing in it, so after the bridge and not before"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "ETA CT p12 and p13: Moebius 9010 at the fourth and the escape, HP-1300 at the third and at the lower centre jewel. How: TM p42 and p43, touch pivot and cup together, lift straight up.",
+   "what_goes_wrong": "Too much and it creeps out along the arbor and into the wheel; the cup is then drier than with too little. A drop drawn across the jewel to the brass empties the cup.",
+   "check": "A ring round the pivot fills about half the cup. The face of the jewel is dry outside it.",
+   "hand_alone": true,
+   "room": "The smallest jewel is 1.0 mm across, its cup smaller still; the oiler must be finer than the cup.",
+   "oil": "Moebius 9010 and HP-1300",
+   "moves": [
+    {
+     "put": [
+      "oil_third_lower",
+      "oil_fourth_lower",
+      "oil_escape_lower",
+      "oil_centre_lower"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "oil_third_upper",
+      "oil_fourth_upper",
+      "oil_escape_upper"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "stage": "wheels and power",
+   "do": "Oil the barrel arbor at both ends, lift the centre wheel a little and slide the barrel under it.",
+   "parts": [
+    "oil_lower",
+    "oil_upper"
+   ],
+   "tool": "tweezers; both hands",
+   "waits_for": [
+    {
+     "step": 11,
+     "why": "it must be closed"
+    },
+    {
+     "step": 23,
+     "why": "ETA puts the bridge over the train first; the other way round the third wheel falls over while you work beside it"
+    },
+    {
+     "step": 21,
+     "why": "the plate must not be turned over again until the barrel bridge is on"
+    }
+   ],
+   "how_long_min": 1,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p14, part 17: HP-1300 at both ends of the arbor, and do not wash the barrel. TM p96 does it the other way round, barrel first, for another watch; our drawing allows that too.",
+   "what_goes_wrong": "Pushed instead of lifted, a tooth of the barrel catches a spoke of the centre wheel and tips it out of its jewel.",
+   "check": "The barrel lies flat, its teeth in the leaves of the centre pinion, and turning it a hair moves the whole train.",
+   "hand_alone": true,
+   "room": "The rim of the barrel passes 0.4 mm under the centre wheel, the cover 0.3.",
+   "oil": "Moebius HP-1300, two places",
+   "moves": [
+    {
+     "put": [
+      "oil_lower"
+     ],
+     "onto": "barrel_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "oil_upper"
+     ],
+     "onto": "barrel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@barrel_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side",
+     "slides_under": [
+      {
+       "part": "centre_wheel",
+       "why": "the centre wheel stands loose until the barrel bridge is on, so it is lifted with the tweezers while the rim of the barrel goes under it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "stage": "wheels and power",
+   "do": "Lower the barrel bridge over the barrel arbor and the centre pivot and screw it down with three screws.",
+   "parts": [
+    "screw_barrel_bridge_1",
+    "screw_barrel_bridge_2",
+    "screw_barrel_bridge_3"
+   ],
+   "tool": "pegwood for the centre pivot, screwdriver, blade no wider than 1.8 mm",
+   "waits_for": [
+    {
+     "step": 25,
+     "why": "it is the lid over the barrel"
+    },
+    {
+     "step": 22,
+     "why": "it carries the upper jewel of the centre wheel"
+    },
+    {
+     "step": 6,
+     "why": "its jewel must be in"
+    },
+    {
+     "step": 17,
+     "why": "the head of the setting lever screw stands under its edge"
+    }
+   ],
+   "how_long_min": 6,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p14 and p15, part 18 and three screws 902 (the drawing shows three, the list says two), loose at no less than 1.3 N cm.",
+   "what_goes_wrong": "The centre pivot is thick and forgives; the arbor of the barrel is not in its hole and the bridge rocks. Pull the screws down on it and the bridge is bent for good.",
+   "check": "The barrel turns freely and has a little play up and down. The centre wheel too. Nothing of the train has become stiff.",
+   "hand_alone": true,
+   "room": "The bridge covers half the watch; the centre pivot is seen only from the side, where the balance will be.",
+   "moves": [
+    {
+     "put": [
+      "@barrel_bridge_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "screw_barrel_bridge_1",
+      "screw_barrel_bridge_2",
+      "screw_barrel_bridge_3"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "stage": "wheels and power",
+   "do": "Lay the ring and the crown wheel on the barrel bridge and fix them with the screw that turns the wrong way.",
+   "parts": [
+    "crown_wheel_core",
+    "crown_wheel_oil",
+    "crown_wheel",
+    "screw_crown_wheel"
+   ],
+   "tool": "screwdriver, blade no wider than 3 mm",
+   "waits_for": [
+    {
+     "step": 26,
+     "why": "they sit on it"
+    },
+    {
+     "step": 18,
+     "why": "the teeth of the winding pinion come up through the bridge to meet them"
+    }
+   ],
+   "how_long_min": 2,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p14 and p15, parts 19, 20 and 903: HP-1300 on the ring; left hand thread, loose at no less than 1.1 N cm.",
+   "what_goes_wrong": "The thread runs left. Turn it the usual way to tighten it and it comes out; turn it the usual way to loosen it and the head snaps off.",
+   "check": "Turn the crown: the crown wheel follows without a hard spot.",
+   "hand_alone": true,
+   "room": "The head is 3.2 mm across and lies open.",
+   "oil": "Moebius HP-1300 on the ring",
+   "moves": [
+    {
+     "put": [
+      "crown_wheel_core"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "crown_wheel_oil"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "crown_wheel"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "screw_crown_wheel"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "stage": "wheels and power",
+   "do": "Put the end of the click spring in its hole, lay the click over it and screw it down.",
+   "parts": [
+    "click_spring",
+    "click_post_oil",
+    "click",
+    "screw_click"
+   ],
+   "tool": "tweezers, pegwood, screwdriver, blade no wider than 2 mm",
+   "waits_for": [
+    {
+     "step": 26,
+     "why": "they sit on it"
+    }
+   ],
+   "how_long_min": 4,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p14 and p15, parts 21, 22 and 904: the end of the spring goes in the hole of the bridge (the red arrow); HP-1300 on the post; loose at no less than 0.8 N cm.",
+   "what_goes_wrong": "The end of the spring not in its hole: the click hangs loose, and when you let go of the crown the whole power runs back through your fingers.",
+   "check": "Push the click aside with pegwood: it comes back with a clear snap.",
+   "hand_alone": true,
+   "room": "The spring lies under the click in a sink 5.3 mm across; hold it down with pegwood while the click goes on.",
+   "oil": "Moebius HP-1300 on the post",
+   "moves": [
+    {
+     "put": [
+      "click_spring"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "click_post_oil"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "click"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "screw_click"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "stage": "wheels and power",
+   "do": "Set the ratchet wheel on the square of the barrel arbor, the click in its teeth, and screw it down.",
+   "parts": [
+    "ratchet_wheel",
+    "screw_ratchet_wheel"
+   ],
+   "tool": "screwdriver, blade no wider than 3 mm",
+   "waits_for": [
+    {
+     "step": 28,
+     "why": "it lies partly over the spring of the click, and the click must be there to hold it"
+    },
+    {
+     "step": 25,
+     "why": "it sits on the square of the arbor"
+    },
+    {
+     "step": 26,
+     "why": "it lies on the bridge"
+    }
+   ],
+   "how_long_min": 1,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p14 and p15, parts 23 and 905, loose at no less than 1.0 N cm.",
+   "what_goes_wrong": "Not down on the square, it rides on the corners: the screw pulls it crooked and it scrapes on the bridge.",
+   "check": "Turn the crown: click, click, click, and the wheel never runs back.",
+   "hand_alone": true,
+   "room": "The head is 3.2 mm across and lies open.",
+   "moves": [
+    {
+     "put": [
+      "ratchet_wheel"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "screw_ratchet_wheel"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "stage": "wheels and power",
+   "do": "Try the train: one full turn of the crown, let it run out, and watch it run back; then oil the click post and the upper centre jewel.",
+   "parts": [
+    "oil_centre_upper"
+   ],
+   "tool": "loupe, ear; oiler",
+   "waits_for": [
+    {
+     "step": 29,
+     "why": "there is no power without it"
+    },
+    {
+     "step": 24,
+     "why": "a dry train tells you nothing about the finished one"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p100: wind one full turn; if the wheels run back at the end the train is free, if they stop short something binds. ETA CT p14 for the oil: HP-1300 at the upper centre jewel.",
+   "what_goes_wrong": "A train that slows and creeps to a stop has a tight pivot, a tooth with dirt in it, or a bridge pulled crooked. Later, with the balance in, the same fault looks like weak swing and costs an evening.",
+   "check": "The escape wheel spins up, stops, and swings back a tooth or two. It does so again after half a turn of the crown.",
+   "hand_alone": true,
+   "room": "Nothing in the way; the escape wheel can be seen from the balance side.",
+   "oil": "Moebius HP-1300 at the upper centre jewel",
+   "moves": [
+    {
+     "put": [
+      "oil_centre_upper"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "stage": "wheels and power",
+   "do": "Turn the watch over, put a trace of grease on the centre arbor and press the cannon pinion on until it snaps.",
+   "parts": [
+    "cannon_grease",
+    "cannon_pinion"
+   ],
+   "tool": "hand press or flat tweezers; a stump under the centre jewel; stick for the grease",
+   "waits_for": [
+    {
+     "step": 26,
+     "why": "the push must be taken by the upper centre jewel and its bridge, not by a loose wheel"
+    },
+    {
+     "step": 21,
+     "why": "its leaves turn the minute wheel"
+    }
+   ],
+   "how_long_min": 1,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p16 and p17, part 24: grease 9501 at two places on the arbor.",
+   "what_goes_wrong": "Too loose and the watch runs while the hands stand still. Too tight and setting the hands drags the whole train and can break a tooth of the third wheel.",
+   "check": "Pull the crown and turn: the cannon pinion turns with an even drag, like a tap that does not drip, and the train stays still.",
+   "hand_alone": true,
+   "room": "The arbor stands 1.1 mm out of the plate, and the pinion 1.8 mm once it is on; the punch must be flat and as wide as the pipe.",
+   "oil": "Moebius 9501, two places",
+   "moves": [
+    {
+     "put": [
+      "cannon_grease"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "cannon_pinion"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "stage": "escapement and balance",
+   "do": "Make sure the power is down, lay the fork in its jewel with its stones at the escape wheel, lower the pallet bridge on it and screw it down.",
+   "parts": [
+    "screw_pallet_bridge_1",
+    "screw_pallet_bridge_2"
+   ],
+   "tool": "fine tweezers, loupe; screwdriver, blade no wider than 1.5 mm",
+   "waits_for": [
+    {
+     "step": 30,
+     "why": "with power on, the escape wheel turns the moment a stone lets go, and a tooth strikes the stone from below. Let the crown run back first"
+    },
+    {
+     "step": 23,
+     "why": "the escape wheel must stand firmly before a stone touches it"
+    },
+    {
+     "step": 12,
+     "why": "the stones must be set"
+    },
+    {
+     "step": 8,
+     "why": "its jewel must be in"
+    },
+    {
+     "step": 3,
+     "why": "the lower pivot stands in it"
+    }
+   ],
+   "how_long_min": 4,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p16 and p17, parts 25, 26 and two screws 906, loose at no less than 1.3 N cm. No oil on the pivots of the fork: ETA draws none.",
+   "what_goes_wrong": "The pivots are 0.13 mm. The bridge pressed down before the upper one is home breaks it, and you feel nothing at all; the fork just will not stand up any more.",
+   "check": "Before the screws are tight the fork tips from side to side by its own weight when you tilt the watch. After, it still does.",
+   "hand_alone": true,
+   "room": "The bridge is 11 mm long and lies 0.2 mm under the plate face, in the sink where the balance will turn.",
+   "moves": [
+    {
+     "put": [
+      "@fork_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@pallet_bridge_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side",
+     "slides_under": [
+      {
+       "part": "centre_wheel",
+       "why": "one ear of the bridge goes under the rim of the centre wheel: it is brought in tilted, that ear first"
+      }
+     ]
+    },
+    {
+     "put": [
+      "screw_pallet_bridge_1",
+      "screw_pallet_bridge_2"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "stage": "escapement and balance",
+   "do": "Wind five or six clicks and flick the fork with pegwood: it must snap from one side to the other by itself.",
+   "parts": [],
+   "tool": "pegwood cut to a point, loupe",
+   "waits_for": [
+    {
+     "step": 32,
+     "why": "this is what is tested"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "TM p101 checks it with two turns of the crown; a few clicks is enough and safer, trade knowledge, no page on file. What to look at: TM p65 and p66, lock on every tooth, at most a quarter of the stone.",
+   "what_goes_wrong": "A lazy fork means dirt, a tight pivot or a stone set too deep. Sticky with old oil it goes over like a door on a slope.",
+   "check": "It snaps over, all fifteen teeth on both stones, and is pulled the last bit to the wall on its own. The fork never stops in the middle.",
+   "hand_alone": true,
+   "room": "Reached from the balance side; the notch of the fork stands free under where the roller will be.",
+   "moves": []
+  },
+  {
+   "n": 34,
+   "stage": "escapement and balance",
+   "do": "Put a little 9415 on the working face of a pallet stone through the holes in the plate, and let the fork go over a few times so that the teeth spread it.",
+   "parts": [
+    "oil_entry_locking",
+    "oil_entry_impulse",
+    "oil_exit_locking",
+    "oil_exit_impulse",
+    "oil_tooth"
+   ],
+   "tool": "fine oiler, loupe",
+   "waits_for": [
+    {
+     "step": 33,
+     "why": "oil hides a fault in the lock; test it dry first"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "ETA CT p16 and p17: special oil 9415 on the stones, through the holes, seen from the dial side. Three teeth of the escape wheel instead of the stones, and the wheel carries it round: TM p43.",
+   "what_goes_wrong": "Oil on the fork or in the notch glues it to the roller, and the watch gallops or stops in the cold. Too much on the stone and it is thrown off within a day.",
+   "check": "A thin bright line on the working face of each stone, nothing on its sides.",
+   "hand_alone": true,
+   "room": "The two holes are about 2.0 and 1.5 mm across, on the dial side: tilt the light into them.",
+   "oil": "Moebius 9415",
+   "moves": [
+    {
+     "put": [
+      "oil_entry_locking",
+      "oil_entry_impulse",
+      "oil_exit_locking",
+      "oil_exit_impulse"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "oil_tooth"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "stage": "escapement and balance",
+   "do": "Lay the cock on its back, clip the stud into its holder and guide the outer coil between the two pins.",
+   "parts": [],
+   "tool": "hairspring tweezers, loupe; a stand for the cock",
+   "waits_for": [
+    {
+     "step": 9,
+     "why": "it must have its holder, its pins and its oiled jewel"
+    },
+    {
+     "step": 15,
+     "why": "the spring must be on the balance"
+    }
+   ],
+   "how_long_min": 3,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p16 (parts 27 and 28; 9010 in the upper balance jewel with the cock turned over). TM p101 hangs the balance on the cock in the same way.",
+   "what_goes_wrong": "Lift the cock with the balance swinging from it and the spring stretches like a yo-yo. It takes that once or twice, not ten times.",
+   "check": "The outer coil stands free between the pins and does not press on either. The spring lies flat, seen from the side.",
+   "hand_alone": true,
+   "room": "Between the pins there is 0.03 mm of play beyond the wire, too little to see: look for light on both sides.",
+   "moves": [
+    {
+     "put": [
+      "@balance_set"
+     ],
+     "onto": "cock_set",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "stage": "escapement and balance",
+   "do": "Turn the cock over, slide the balance under the centre wheel, lead the impulse jewel into the notch, let the lower pivot find its jewel, and only then the screw.",
+   "parts": [
+    "screw_balance_cock"
+   ],
+   "tool": "tweezers for the cock, a finger lightly on it, screwdriver, blade no wider than 1.8 mm",
+   "waits_for": [
+    {
+     "step": 35,
+     "why": "they go in together"
+    },
+    {
+     "step": 33,
+     "why": "a fault in the fork is found without the balance or not at all"
+    },
+    {
+     "step": 34,
+     "why": "the stones are easier to see without the balance above them"
+    },
+    {
+     "step": 5,
+     "why": "the lower pivot stands in it: jewel, cap stone and oil must be there"
+    },
+    {
+     "step": 32,
+     "why": "the impulse jewel goes into the notch of the fork"
+    }
+   ],
+   "how_long_min": 3,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p16 and p17, parts 27, 28 and screw 902, loose at no less than 1.3 N cm. Balance under the centre wheel: TM p101.",
+   "what_goes_wrong": "The screw tightened with the pivot beside its hole: the balance stops dead, and a pivot 0.11 mm thick is bent or gone. The jewel on the wrong side of the fork: the balance swings a little and knocks, as if it hit a wall. That is what it does.",
+   "check": "With the few clicks still in it the balance starts by itself as the cock comes home, before the screw. Lift it by the rim: a play you can just see, about 0.03 mm. It must not stop when the screw is tight.",
+   "hand_alone": true,
+   "room": "The rim, 14 mm across, passes under the centre wheel with less than 0.4 mm to spare.",
+   "moves": [
+    {
+     "put": [
+      "@cock_set"
+     ],
+     "onto": "movement",
+     "from": "bridge side",
+     "slides_under": [
+      {
+       "part": "centre_wheel",
+       "why": "the rim passes under the centre wheel: the balance goes in from the side, rim first, before the cock comes down on its pins"
+      },
+      {
+       "part": "train_bridge",
+       "why": "the rim passes under the edge of the train bridge in the same movement"
+      }
+     ]
+    },
+    {
+     "put": [
+      "screw_balance_cock"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "stage": "escapement and balance",
+   "do": "Turn the watch over and lay the hour wheel on the cannon pinion with the very least of oil.",
+   "parts": [
+    "hour_wheel_tube",
+    "hour_wheel"
+   ],
+   "tool": "tweezers, oiler",
+   "waits_for": [
+    {
+     "step": 31,
+     "why": "it turns on its pipe"
+    },
+    {
+     "step": 20,
+     "why": "its teeth go into the minute wheel"
+    },
+    {
+     "step": 36,
+     "why": "nothing holds it until the dial is on, so it goes on last"
+    }
+   ],
+   "how_long_min": 1,
+   "time_from": "assumed: our share of the 60 minutes we leave for putting together, out of the 90 that OSEO allows for taking a 6497 apart and putting it back; no source gives this step alone",
+   "who_says": "ETA CT p18 and p19, part 29: a very small amount of HP-1300.",
+   "what_goes_wrong": "Too much oil and it climbs up the pipe to the hands and the dial.",
+   "check": "It turns with the minute wheel and has clear play up and down.",
+   "hand_alone": true,
+   "room": "Open ground.",
+   "oil": "Moebius HP-1300, a trace",
+   "moves": [
+    {
+     "put": [
+      "hour_wheel_tube"
+     ],
+     "onto": "hour_wheel_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "hour_wheel"
+     ],
+     "onto": "hour_wheel_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "@hour_wheel_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "stage": "timing",
+   "do": "Wind it full, let it run in, and put it on the timing machine lying down: set the beat with the stud holder, then the rate with the index.",
+   "parts": [],
+   "tool": "timing machine set to 18000 and 44 degrees; pegwood for the index",
+   "waits_for": [
+    {
+     "step": 36,
+     "why": "it must run"
+    },
+    {
+     "step": 37,
+     "why": "ETA times the finished movement"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "published for the reading only: 20 seconds to settle and 40 to measure, 1 to 3 hours after winding (ETA IH p4)",
+   "who_says": "ETA IH p3 and p4: beat error mark 0.8 ms, rate +15 with 15 either way for the plain grade, swing at most 320 degrees when wound. BHI 2026 asks for no more than 0.6 ms and 250 to 325 degrees, dial up.",
+   "what_goes_wrong": "The index pushed by a screwdriver that slips goes through the hairspring. Rate before beat, and you do the rate twice.",
+   "check": "Two lines on the paper lying on one another, near level. Swing dial up 250 to 320 degrees by the machine. What our model says: validation/REPORT.md.",
+   "hand_alone": false,
+   "room": "The index and the stud holder sit one over the other on the cock; move one and hold the other.",
+   "moves": []
+  },
+  {
+   "n": 39,
+   "stage": "timing",
+   "do": "Measure it in all six positions, then again after 24 hours without winding.",
+   "parts": [],
+   "tool": "timing machine with a turning head",
+   "waits_for": [
+    {
+     "step": 38,
+     "why": "the beat must be right first"
+    }
+   ],
+   "how_long_min": 12,
+   "time_from": "published: 1 minute a position (ETA IH p4), six positions twice; then 24 hours of waiting",
+   "who_says": "ETA IH p3: positions no further apart than 40 s a day (30 for the better grade), dial up no more than 30 (20) between wound and 24 h, swing at 24 h at least 180 degrees with 6 up. TM p67 and p68 for the 24 hour runs.",
+   "what_goes_wrong": "A watch that is good lying and bad standing has a heavy spot or a dirty pivot, and no push at the index cures that.",
+   "check": "Best to worst position under 40 s a day; swing after 24 h not under 180. What our model says: validation/REPORT.md.",
+   "hand_alone": false,
+   "room": "Nothing special.",
+   "wait_h": 24,
+   "moves": []
+  },
+  {
+   "n": 40,
+   "stage": "dial, hands and case",
+   "do": "Back the dial screws out, lay the washer on the hour wheel and the dial on with its two feet in their holes and tighten the screws.",
+   "parts": [
+    "dial_copper",
+    "dial_back_enamel",
+    "dial_enamel",
+    "dial_foot",
+    "dial_foot_solder",
+    "seconds_dial_copper",
+    "seconds_dial_enamel",
+    "seconds_track",
+    "seconds_figure_6",
+    "seconds_figure_0",
+    "seconds_figure_1",
+    "seconds_figure_5",
+    "seconds_figure_3",
+    "seconds_figure_4",
+    "seconds_dial_solder",
+    "dial_minute_track",
+    "dial_minute_dot",
+    "dial_figure_12",
+    "dial_figure_1",
+    "dial_figure_2",
+    "dial_figure_3",
+    "dial_figure_4",
+    "dial_figure_5",
+    "dial_figure_6",
+    "dial_figure_7",
+    "dial_figure_8",
+    "dial_figure_10",
+    "dial_figure_11",
+    "dial_washer"
+   ],
+   "tool": "screwdriver, blade no wider than 1.1 mm; dial cushion",
+   "waits_for": [
+    {
+     "step": 37,
+     "why": "the hour wheel lies under it"
+    },
+    {
+     "step": 39,
+     "why": "after this the dial side is shut"
+    },
+    {
+     "step": 16,
+     "why": "they hold the feet"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "ETA IH p7: two feet 1.15 mm thick and 2 mm long, at 9.73 / 12.3 and 11.62 / 10.25 mm from the centre. TM p102: screws back three turns first. Our dial is enamel on copper, with a sunk seconds dial soldered in; it comes to the bench ready made.",
+   "what_goes_wrong": "A foot that does not find its hole snaps off when you press; the dial is then held by nothing but luck.",
+   "check": "The dial lies flat and does not turn. The hour wheel still has play under it.",
+   "hand_alone": true,
+   "room": "The screws are reached from the bridge side, under the edge of the balance cock and beside the barrel bridge.",
+   "moves": [
+    {
+     "put": [
+      "dial_copper"
+     ],
+     "onto": "dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "dial_back_enamel"
+     ],
+     "onto": "dial_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "dial_enamel"
+     ],
+     "onto": "dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "dial_foot"
+     ],
+     "onto": "dial_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "dial_foot_solder"
+     ],
+     "onto": "dial_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "seconds_dial_copper"
+     ],
+     "onto": "seconds_dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "seconds_dial_enamel"
+     ],
+     "onto": "seconds_dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "seconds_track",
+      "seconds_figure_6",
+      "seconds_figure_0",
+      "seconds_figure_1",
+      "seconds_figure_5",
+      "seconds_figure_3",
+      "seconds_figure_4"
+     ],
+     "onto": "seconds_dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "seconds_dial_solder"
+     ],
+     "onto": "seconds_dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@seconds_dial_set"
+     ],
+     "onto": "dial_set",
+     "from": "bridge side"
+    },
+    {
+     "put": [
+      "dial_minute_track",
+      "dial_minute_dot",
+      "dial_figure_12",
+      "dial_figure_1",
+      "dial_figure_2",
+      "dial_figure_3",
+      "dial_figure_4",
+      "dial_figure_5",
+      "dial_figure_6",
+      "dial_figure_7",
+      "dial_figure_8",
+      "dial_figure_10",
+      "dial_figure_11"
+     ],
+     "onto": "dial_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "dial_washer"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@dial_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "stage": "dial, hands and case",
+   "do": "Press on the hour hand, the minute hand and the seconds hand, all at twelve.",
+   "parts": [
+    "hour_hand_bush",
+    "hour_hand",
+    "minute_hand_bush",
+    "minute_hand",
+    "seconds_hand_tube",
+    "seconds_hand"
+   ],
+   "tool": "hand press with hollow plastic tips; a film over the dial; a stand that carries the centre arbor",
+   "waits_for": [
+    {
+     "step": 40,
+     "why": "they go over it"
+    },
+    {
+     "step": 31,
+     "why": "the minute hand sits on it"
+    }
+   ],
+   "how_long_min": 30,
+   "time_from": "published: half an hour to fit new hands (ZV)",
+   "who_says": "Seats 2.00, 1.15 and 0.27 to 0.30 mm: the 1981 sheet, page 1. Hands at twelve and in line within a quarter of a minute: BHI 2026, p3. Order: TM p102 puts the seconds hand first.",
+   "what_goes_wrong": "Hands that touch stop the watch once an hour, or once every twelve. A tip that slips leaves a crescent in the dial, and there is no taking that out.",
+   "check": "Turn the hands through twelve hours: each clears the next and the dial, and at twelve they lie on one line.",
+   "hand_alone": false,
+   "room": "By the 1981 sheet the hour wheel stands 1.3 mm and the cannon pinion 1.8 mm out of the plate, and the dial is 0.4 mm thick (ETA IH p7): that is all the height there is.",
+   "moves": [
+    {
+     "put": [
+      "hour_hand_bush"
+     ],
+     "onto": "hour_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "hour_hand"
+     ],
+     "onto": "hour_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@hour_hand_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "minute_hand_bush"
+     ],
+     "onto": "minute_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "minute_hand"
+     ],
+     "onto": "minute_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@minute_hand_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "seconds_hand_tube"
+     ],
+     "onto": "seconds_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "seconds_hand"
+     ],
+     "onto": "seconds_hand_set",
+     "from": "dial side"
+    },
+    {
+     "put": [
+      "@seconds_hand_set"
+     ],
+     "onto": "movement",
+     "from": "dial side"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "stage": "dial, hands and case",
+   "do": "Try the movement in its case, cut the stem to length and screw the crown on.",
+   "parts": [
+    "crown",
+    "crown_core"
+   ],
+   "tool": "cutting pliers, fine file, pin vice; crown with thread S 1.20",
+   "waits_for": [
+    {
+     "step": 18,
+     "why": "the stem is taken out again for this: crown pulled, lever screw back by two turns at most"
+    },
+    {
+     "step": 41,
+     "why": "the finished height decides how the movement sits"
+    }
+   ],
+   "how_long_min": 90,
+   "time_from": "published: 1.5 hours for a new stem with crown on its own, 1 as part of an overhaul (ZV)",
+   "who_says": "ETA IH p2 and p9: the raw stem is 27.97 mm long; between crown and case 0.02 to 0.10 mm. Taking it out: ETA CT p20. In our model the stem is cut already.",
+   "what_goes_wrong": "Cut once too short and it is a new stem. Leave it long and the crown stands off the case and lets the dirt in.",
+   "check": "Pushed in, the crown just clears the case. It clicks between its two places.",
+   "hand_alone": false,
+   "room": "Out of the case; the case tube decides the length.",
+   "moves": [
+    {
+     "put": [
+      "crown"
+     ],
+     "onto": "crown_set",
+     "from": "crown side"
+    },
+    {
+     "put": [
+      "crown_core"
+     ],
+     "onto": "crown_set",
+     "from": "plate side"
+    },
+    {
+     "put": [
+      "@crown_set"
+     ],
+     "onto": "movement",
+     "from": "crown side"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "stage": "dial, hands and case",
+   "do": "Take the stem out, lower the movement into the case, put the stem back and fix it with the two case screws.",
+   "parts": [
+    "case_screw"
+   ],
+   "tool": "screwdriver, blade no wider than 2.4 mm; case cushion",
+   "waits_for": [
+    {
+     "step": 42,
+     "why": "the stem must be cut"
+    },
+    {
+     "step": 41,
+     "why": "they go in with it"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "not on file: no source gives minutes for this step",
+   "who_says": "ETA IH p2 and p6: two case screws, thread S 1.1, head 2.5 mm across and 0.5 thick, 2.75 long, about 17.45 mm from the centre. TM p102: tilt it in, mind the balance, see that the stem does not bind before tightening. No case in our model, only its two screws.",
+   "what_goes_wrong": "The balance hangs over the edge of the plate and catches on the case. The stem not lined up with the tube binds, and winding feels like sand.",
+   "check": "The movement does not shift when you press beside it. Winding and setting are as easy as on the bench.",
+   "hand_alone": true,
+   "room": "The case must take 36.6 mm for the plate and 37.2 for its flange, 4.5 mm high.",
+   "moves": [
+    {
+     "put": [
+      "case_screw"
+     ],
+     "onto": "movement",
+     "from": "bridge side"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "stage": "dial, hands and case",
+   "do": "Close the case, wind it full, set it to the second and check it again after a day.",
+   "parts": [],
+   "tool": "timing machine; a clock you trust",
+   "waits_for": [
+    {
+     "step": 43,
+     "why": "the case changes the rate a little and can touch a hand"
+    }
+   ],
+   "how_long_min": null,
+   "time_from": "published for the wait only: 24 hour runs (TM p67 and p68)",
+   "who_says": "TM p67 and p68. BHI 2026, p3: no dust under the glass, crown clicks home, hands in line, rate as the mean of dial up, 12 up and crown down, 30 to 90 minutes after winding.",
+   "what_goes_wrong": "It ran on the bench and stops in the case: a hand on the glass, or the stem pushing.",
+   "check": "It has gained or lost what the machine said it would, within a few seconds, and the hands still meet at twelve.",
+   "hand_alone": false,
+   "room": "Nothing special.",
+   "wait_h": 24,
+   "moves": []
+  }
+ ]
+}

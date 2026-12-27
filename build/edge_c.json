@@ -1,0 +1,2810 @@
+{
+ "about": "node analysis/edge_run_c.mjs. direction of gravity in the movement frame: 0 crown down, 90 twelve up, 180 crown up, 270 six up",
+ "src": "computed",
+ "swings": [
+  130,
+  160,
+  190,
+  220,
+  250,
+  280,
+  310
+ ],
+ "rows": [
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 130,
+   "swing": 129.9817,
+   "rate": -40.68474,
+   "beat_ms": 0.1179171,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -10.90156
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 160,
+   "swing": 159.7397,
+   "rate": -28.77479,
+   "beat_ms": 0.09648992,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -6.622736
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 190,
+   "swing": 189.7814,
+   "rate": -20.35551,
+   "beat_ms": 0.07767594,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -2.707011
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 220,
+   "swing": 219.809,
+   "rate": -14.31859,
+   "beat_ms": 0.0649334,
+   "torque": 14.79374,
+   "broken": null,
+   "free": 0.3077389
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 250,
+   "swing": 249.8479,
+   "rate": -10.41801,
+   "beat_ms": 0.06002862,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 2.061689
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 280,
+   "swing": 279.8623,
+   "rate": -8.484385,
+   "beat_ms": 0.06302383,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 2.392041
+  },
+  {
+   "id": "no_pins",
+   "d": 0,
+   "A": 310,
+   "swing": 309.8742,
+   "rate": -8.277235,
+   "beat_ms": 0.0720941,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.365809
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 130,
+   "swing": 129.9444,
+   "rate": -26.33483,
+   "beat_ms": 0.1089944,
+   "torque": 6.35007,
+   "broken": null,
+   "free": 3.747804
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 160,
+   "swing": 159.7108,
+   "rate": -24.10084,
+   "beat_ms": 0.09795588,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -1.824541
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 190,
+   "swing": 189.7559,
+   "rate": -22.94478,
+   "beat_ms": 0.0906608,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -5.247304
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 220,
+   "swing": 219.7857,
+   "rate": -20.68395,
+   "beat_ms": 0.08502581,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -6.037341
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 250,
+   "swing": 249.8242,
+   "rate": -16.96721,
+   "beat_ms": 0.07612706,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -4.476222
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 280,
+   "swing": 279.8332,
+   "rate": -12.30816,
+   "beat_ms": 0.0621221,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -1.422091
+  },
+  {
+   "id": "no_pins",
+   "d": 180,
+   "A": 310,
+   "swing": 309.8318,
+   "rate": -7.671552,
+   "beat_ms": 0.04350554,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.980366
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 130,
+   "swing": 129.9621,
+   "rate": -41.95241,
+   "beat_ms": 0.1566549,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -11.83474
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 160,
+   "swing": 159.7141,
+   "rate": -30.57459,
+   "beat_ms": 0.131699,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -8.231623
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 190,
+   "swing": 189.7522,
+   "rate": -22.55781,
+   "beat_ms": 0.1065625,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -4.788379
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 220,
+   "swing": 219.7785,
+   "rate": -16.69348,
+   "beat_ms": 0.08618978,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -1.985831
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 250,
+   "swing": 249.8182,
+   "rate": -12.73514,
+   "beat_ms": 0.07387701,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -0.1994823
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 280,
+   "swing": 279.8349,
+   "rate": -10.574,
+   "beat_ms": 0.07099982,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 0.3408434
+  },
+  {
+   "id": "no_pins",
+   "d": 45,
+   "A": 310,
+   "swing": 309.8496,
+   "rate": -10.05922,
+   "beat_ms": 0.0765418,
+   "torque": 26.88123,
+   "broken": null,
+   "free": -0.3901472
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 130,
+   "swing": 129.9581,
+   "rate": -25.22,
+   "beat_ms": 0.1479343,
+   "torque": 6.35007,
+   "broken": null,
+   "free": 4.604839
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 160,
+   "swing": 159.7256,
+   "rate": -22.41302,
+   "beat_ms": 0.1322079,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -0.2753029
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 190,
+   "swing": 189.7735,
+   "rate": -20.79622,
+   "beat_ms": 0.1199887,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -3.180471
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 220,
+   "swing": 219.8028,
+   "rate": -18.31682,
+   "beat_ms": 0.1059774,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -3.720818
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 250,
+   "swing": 249.8412,
+   "rate": -14.64161,
+   "beat_ms": 0.08972652,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -2.183875
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 280,
+   "swing": 279.8499,
+   "rate": -10.2202,
+   "beat_ms": 0.06989135,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 0.6427753
+  },
+  {
+   "id": "no_pins",
+   "d": 225,
+   "A": 310,
+   "swing": 309.8488,
+   "rate": -5.909175,
+   "beat_ms": 0.04776396,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 3.725692
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 130,
+   "swing": 129.9899,
+   "rate": -60.1778,
+   "beat_ms": 0.1319717,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -30.33759
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 160,
+   "swing": 159.7451,
+   "rate": -37.41128,
+   "beat_ms": 0.1091281,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -15.23664
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 190,
+   "swing": 189.7841,
+   "rate": -23.17503,
+   "beat_ms": 0.08971884,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -5.508755
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 220,
+   "swing": 219.8096,
+   "rate": -14.97485,
+   "beat_ms": 0.07649946,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.3339437
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 250,
+   "swing": 249.8476,
+   "rate": -11.06945,
+   "beat_ms": 0.07079912,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 1.422298
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 280,
+   "swing": 279.8617,
+   "rate": -9.732946,
+   "beat_ms": 0.07255999,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 1.153123
+  },
+  {
+   "id": "pins",
+   "d": 0,
+   "A": 310,
+   "swing": 309.8743,
+   "rate": -9.341342,
+   "beat_ms": 0.0801271,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 0.3091945
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 130,
+   "swing": 129.9684,
+   "rate": -43.64693,
+   "beat_ms": 0.1220635,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -13.53447
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 160,
+   "swing": 159.7341,
+   "rate": -30.61604,
+   "beat_ms": 0.1072487,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -8.334228
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 190,
+   "swing": 189.7789,
+   "rate": -23.67833,
+   "beat_ms": 0.09719126,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -5.973975
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 220,
+   "swing": 219.8092,
+   "rate": -19.26591,
+   "beat_ms": 0.08968712,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.611554
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 250,
+   "swing": 249.8494,
+   "rate": -15.53075,
+   "beat_ms": 0.0797813,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -3.032396
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 280,
+   "swing": 279.8614,
+   "rate": -11.42864,
+   "beat_ms": 0.0655227,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -0.5370574
+  },
+  {
+   "id": "pins",
+   "d": 180,
+   "A": 310,
+   "swing": 309.8636,
+   "rate": -6.547228,
+   "beat_ms": 0.04718498,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 3.107036
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 130,
+   "swing": 130.0178,
+   "rate": -58.83096,
+   "beat_ms": 0.08174588,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -28.77826
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 160,
+   "swing": 159.7642,
+   "rate": -36.65098,
+   "beat_ms": 0.07198148,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -14.35986
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 190,
+   "swing": 189.7947,
+   "rate": -22.8375,
+   "beat_ms": 0.05772272,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -5.10131
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 220,
+   "swing": 219.8123,
+   "rate": -14.82705,
+   "beat_ms": 0.0452372,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.141951
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 250,
+   "swing": 249.8429,
+   "rate": -10.87974,
+   "beat_ms": 0.03849439,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 1.639724
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 280,
+   "swing": 279.85,
+   "rate": -9.31834,
+   "beat_ms": 0.03935775,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 1.583848
+  },
+  {
+   "id": "pins",
+   "d": 45,
+   "A": 310,
+   "swing": 309.8545,
+   "rate": -8.600829,
+   "beat_ms": 0.04735547,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.057095
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 130,
+   "swing": 129.9513,
+   "rate": -45.03484,
+   "beat_ms": 0.07230608,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -15.07543
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 160,
+   "swing": 159.7152,
+   "rate": -31.39122,
+   "beat_ms": 0.06937703,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -9.217904
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 190,
+   "swing": 189.7603,
+   "rate": -24.01323,
+   "beat_ms": 0.06583855,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -6.367967
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 220,
+   "swing": 219.7877,
+   "rate": -19.38923,
+   "beat_ms": 0.05830251,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.767931
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 250,
+   "swing": 249.8252,
+   "rate": -15.69317,
+   "beat_ms": 0.04740109,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -3.213994
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 280,
+   "swing": 279.8342,
+   "rate": -11.8326,
+   "beat_ms": 0.03228308,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -0.952491
+  },
+  {
+   "id": "pins",
+   "d": 225,
+   "A": 310,
+   "swing": 309.8339,
+   "rate": -7.297413,
+   "beat_ms": 0.01438981,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 2.349673
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 130,
+   "swing": 129.9959,
+   "rate": -67.97813,
+   "beat_ms": 0.1356101,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -38.14878
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 160,
+   "swing": 159.7488,
+   "rate": -42.22838,
+   "beat_ms": 0.1168369,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -20.05838
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 190,
+   "swing": 189.7855,
+   "rate": -25.29136,
+   "beat_ms": 0.09851468,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -7.624035
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 220,
+   "swing": 219.809,
+   "rate": -14.96298,
+   "beat_ms": 0.08430186,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.3184605
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 250,
+   "swing": 249.8457,
+   "rate": -9.652177,
+   "beat_ms": 0.07636608,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 2.844127
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 280,
+   "swing": 279.8592,
+   "rate": -7.659976,
+   "beat_ms": 0.0754168,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 3.230314
+  },
+  {
+   "id": "poise_0",
+   "d": 0,
+   "A": 310,
+   "swing": 309.8719,
+   "rate": -7.271528,
+   "beat_ms": 0.08044072,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 2.382261
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 130,
+   "swing": 129.9625,
+   "rate": -35.86077,
+   "beat_ms": 0.125625,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -5.756714
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 160,
+   "swing": 159.7304,
+   "rate": -25.81557,
+   "beat_ms": 0.1149419,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -3.533843
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 190,
+   "swing": 189.7775,
+   "rate": -21.57488,
+   "beat_ms": 0.1059985,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -3.869019
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 220,
+   "swing": 219.8097,
+   "rate": -19.28439,
+   "beat_ms": 0.09750982,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.628068
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 250,
+   "swing": 249.8513,
+   "rate": -16.94799,
+   "beat_ms": 0.08536507,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -4.448177
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 280,
+   "swing": 279.8639,
+   "rate": -13.49651,
+   "beat_ms": 0.06838753,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -2.604193
+  },
+  {
+   "id": "poise_0",
+   "d": 180,
+   "A": 310,
+   "swing": 309.8659,
+   "rate": -8.609777,
+   "beat_ms": 0.0474983,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.044396
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 130,
+   "swing": 130.0231,
+   "rate": -59.4037,
+   "beat_ms": 0.08716903,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -29.37747
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 160,
+   "swing": 159.7662,
+   "rate": -37.01461,
+   "beat_ms": 0.08352317,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -14.73186
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 190,
+   "swing": 189.794,
+   "rate": -23.00141,
+   "beat_ms": 0.07090517,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -5.264408
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 220,
+   "swing": 219.8097,
+   "rate": -14.83029,
+   "beat_ms": 0.05693608,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.1402576
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 250,
+   "swing": 249.8395,
+   "rate": -10.77644,
+   "beat_ms": 0.04684432,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 1.749211
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 280,
+   "swing": 279.8468,
+   "rate": -9.165156,
+   "beat_ms": 0.04364558,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 1.742757
+  },
+  {
+   "id": "poise_0",
+   "d": 45,
+   "A": 310,
+   "swing": 309.8521,
+   "rate": -8.446813,
+   "beat_ms": 0.04783039,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.215466
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 130,
+   "swing": 129.9463,
+   "rate": -44.39434,
+   "beat_ms": 0.07795259,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -14.50746
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 160,
+   "swing": 159.7132,
+   "rate": -31.03897,
+   "beat_ms": 0.08090889,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -8.868958
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 190,
+   "swing": 189.761,
+   "rate": -23.86125,
+   "beat_ms": 0.07902188,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -6.216228
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 220,
+   "swing": 219.7902,
+   "rate": -19.39243,
+   "beat_ms": 0.07000327,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.769687
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 250,
+   "swing": 249.8286,
+   "rate": -15.79712,
+   "beat_ms": 0.05574996,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -3.315888
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 280,
+   "swing": 279.8374,
+   "rate": -11.98304,
+   "beat_ms": 0.03656807,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -1.100961
+  },
+  {
+   "id": "poise_0",
+   "d": 225,
+   "A": 310,
+   "swing": 309.8362,
+   "rate": -7.447867,
+   "beat_ms": 0.01486318,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 2.200719
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 130,
+   "swing": 129.9887,
+   "rate": -67.15117,
+   "beat_ms": 0.1279552,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -37.28592
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 160,
+   "swing": 159.7459,
+   "rate": -41.70634,
+   "beat_ms": 0.1005178,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -19.52546
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 190,
+   "swing": 189.7865,
+   "rate": -25.05701,
+   "beat_ms": 0.07987199,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -7.390889
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 220,
+   "swing": 219.8126,
+   "rate": -14.9585,
+   "beat_ms": 0.06775769,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.3205725
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 250,
+   "swing": 249.8505,
+   "rate": -9.80032,
+   "beat_ms": 0.06455844,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 2.687788
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 280,
+   "swing": 279.8638,
+   "rate": -7.880356,
+   "beat_ms": 0.06935349,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 3.00238
+  },
+  {
+   "id": "poise_90",
+   "d": 0,
+   "A": 310,
+   "swing": 309.8752,
+   "rate": -7.49393,
+   "beat_ms": 0.07976941,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 2.154132
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 130,
+   "swing": 129.9695,
+   "rate": -36.65752,
+   "beat_ms": 0.1179494,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -6.544716
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 160,
+   "swing": 159.7332,
+   "rate": -26.3059,
+   "beat_ms": 0.09863019,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -4.02045
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 190,
+   "swing": 189.7766,
+   "rate": -21.78718,
+   "beat_ms": 0.08735441,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -4.081027
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 220,
+   "swing": 219.8062,
+   "rate": -19.27988,
+   "beat_ms": 0.08096377,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.625194
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 250,
+   "swing": 249.8466,
+   "rate": -16.803,
+   "beat_ms": 0.07356132,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -4.305501
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 280,
+   "swing": 279.8593,
+   "rate": -13.28752,
+   "beat_ms": 0.06233305,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -2.397409
+  },
+  {
+   "id": "poise_90",
+   "d": 180,
+   "A": 310,
+   "swing": 309.8627,
+   "rate": -8.401671,
+   "beat_ms": 0.04683494,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 1.250829
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 130,
+   "swing": 130.0214,
+   "rate": -69.27483,
+   "beat_ms": 0.08147881,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -39.21205
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 160,
+   "swing": 159.7674,
+   "rate": -43.09069,
+   "beat_ms": 0.07135439,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -20.7995
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 190,
+   "swing": 189.7973,
+   "rate": -25.66218,
+   "beat_ms": 0.0569915,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -7.926395
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 220,
+   "swing": 219.814,
+   "rate": -14.8058,
+   "beat_ms": 0.04458381,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -0.12112
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 250,
+   "swing": 249.8436,
+   "rate": -8.979793,
+   "beat_ms": 0.03802637,
+   "torque": 18.41523,
+   "broken": null,
+   "free": 3.539723
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 280,
+   "swing": 279.8497,
+   "rate": -6.54256,
+   "beat_ms": 0.03911537,
+   "torque": 22.43985,
+   "broken": null,
+   "free": 4.36004
+  },
+  {
+   "id": "poise_90",
+   "d": 45,
+   "A": 310,
+   "swing": 309.8535,
+   "rate": -5.830856,
+   "beat_ms": 0.04732513,
+   "torque": 26.88123,
+   "broken": null,
+   "free": 3.827814
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 130,
+   "swing": 129.948,
+   "rate": -34.52017,
+   "beat_ms": 0.07212519,
+   "torque": 6.35007,
+   "broken": null,
+   "free": -4.632016
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 160,
+   "swing": 159.712,
+   "rate": -24.94549,
+   "beat_ms": 0.06871219,
+   "torque": 8.749596,
+   "broken": null,
+   "free": -2.770725
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 190,
+   "swing": 189.7577,
+   "rate": -21.18535,
+   "beat_ms": 0.06509809,
+   "torque": 11.57675,
+   "broken": null,
+   "free": -3.538618
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 220,
+   "swing": 219.786,
+   "rate": -19.40965,
+   "beat_ms": 0.05765474,
+   "torque": 14.79374,
+   "broken": null,
+   "free": -4.787336
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 250,
+   "swing": 249.8246,
+   "rate": -17.59348,
+   "beat_ms": 0.04694268,
+   "torque": 18.41523,
+   "broken": null,
+   "free": -5.114233
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 280,
+   "swing": 279.8345,
+   "rate": -14.60883,
+   "beat_ms": 0.03204828,
+   "torque": 22.43985,
+   "broken": null,
+   "free": -3.729359
+  },
+  {
+   "id": "poise_90",
+   "d": 225,
+   "A": 310,
+   "swing": 309.8349,
+   "rate": -10.06758,
+   "beat_ms": 0.01436278,
+   "torque": 26.88123,
+   "broken": null,
+   "free": -0.4217324
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 130,
+   "swing": 129.9721,
+   "rate": -38.16563,
+   "beat_ms": 0.1060644,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -7.918073
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 160,
+   "swing": 159.7333,
+   "rate": -29.89583,
+   "beat_ms": 0.08951217,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -7.480845
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 190,
+   "swing": 189.7725,
+   "rate": -24.20872,
+   "beat_ms": 0.06916719,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -6.398265
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 220,
+   "swing": 219.8214,
+   "rate": -19.55429,
+   "beat_ms": 0.0510163,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -4.810869
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 250,
+   "swing": 249.8567,
+   "rate": -15.63388,
+   "beat_ms": 0.03968538,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -3.071029
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 280,
+   "swing": 279.8821,
+   "rate": -12.58076,
+   "beat_ms": 0.03761215,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -1.639443
+  },
+  {
+   "id": "no_pins",
+   "d": 90,
+   "A": 310,
+   "swing": 309.8978,
+   "rate": -10.63713,
+   "beat_ms": 0.04451249,
+   "torque": 26.9172,
+   "broken": null,
+   "free": -0.9437411
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 130,
+   "swing": 130.0042,
+   "rate": -28.85033,
+   "beat_ms": 0.1001492,
+   "torque": 6.364165,
+   "broken": null,
+   "free": 0.6786146
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 160,
+   "swing": 159.7777,
+   "rate": -23.02772,
+   "beat_ms": 0.0895279,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -1.030775
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 190,
+   "swing": 189.8258,
+   "rate": -19.12874,
+   "beat_ms": 0.08160976,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -1.586624
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 220,
+   "swing": 219.8738,
+   "rate": -15.48417,
+   "beat_ms": 0.07063461,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -0.9210414
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 250,
+   "swing": 249.9021,
+   "rate": -11.77661,
+   "beat_ms": 0.05541046,
+   "torque": 18.44349,
+   "broken": null,
+   "free": 0.6606121
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 280,
+   "swing": 279.9135,
+   "rate": -8.249075,
+   "beat_ms": 0.03640546,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 2.602955
+  },
+  {
+   "id": "no_pins",
+   "d": 270,
+   "A": 310,
+   "swing": 309.9208,
+   "rate": -5.366681,
+   "beat_ms": 0.01563153,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 4.264856
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 130,
+   "swing": 129.9427,
+   "rate": -31.60352,
+   "beat_ms": 0.003702945,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -1.441882
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 160,
+   "swing": 159.7228,
+   "rate": -27.1664,
+   "beat_ms": 0.005107598,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -4.81249
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 190,
+   "swing": 189.7757,
+   "rate": -24.35118,
+   "beat_ms": 0.01249341,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -6.586854
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 220,
+   "swing": 219.8464,
+   "rate": -21.21369,
+   "beat_ms": 0.01991565,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -6.496821
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 250,
+   "swing": 249.8849,
+   "rate": -17.39538,
+   "beat_ms": 0.02247233,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -4.849088
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 280,
+   "swing": 279.9066,
+   "rate": -13.30093,
+   "beat_ms": 0.01755773,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -2.368574
+  },
+  {
+   "id": "no_pins",
+   "d": 135,
+   "A": 310,
+   "swing": 309.9099,
+   "rate": -9.643237,
+   "beat_ms": 0.005251814,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 0.04684761
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 130,
+   "swing": 129.9923,
+   "rate": -35.17033,
+   "beat_ms": 0.0128851,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -5.719693
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 160,
+   "swing": 159.7692,
+   "rate": -25.60547,
+   "beat_ms": 0.004837147,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -3.63981
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 190,
+   "swing": 189.8186,
+   "rate": -18.91581,
+   "beat_ms": 0.0002666106,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -1.384724
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 220,
+   "swing": 219.8753,
+   "rate": -13.81886,
+   "beat_ms": 0.00002162722,
+   "torque": 14.82105,
+   "broken": null,
+   "free": 0.742028
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 250,
+   "swing": 249.9137,
+   "rate": -10.03062,
+   "beat_ms": 0.00648168,
+   "torque": 18.44349,
+   "broken": null,
+   "free": 2.409545
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 280,
+   "swing": 279.9354,
+   "rate": -7.535223,
+   "beat_ms": 0.01854201,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 3.321509
+  },
+  {
+   "id": "no_pins",
+   "d": 315,
+   "A": 310,
+   "swing": 309.9566,
+   "rate": -6.349985,
+   "beat_ms": 0.03394394,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 3.286863
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 130,
+   "swing": 130.0727,
+   "rate": -53.30776,
+   "beat_ms": 0.01377064,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -23.14835
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 160,
+   "swing": 159.8315,
+   "rate": -34.28251,
+   "beat_ms": 0.006752784,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -11.93308
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 190,
+   "swing": 189.8661,
+   "rate": -22.82364,
+   "beat_ms": 0.01047824,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -5.055419
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 220,
+   "swing": 219.9093,
+   "rate": -16.03601,
+   "beat_ms": 0.01656838,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.321535
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 250,
+   "swing": 249.9386,
+   "rate": -12.13001,
+   "beat_ms": 0.01914429,
+   "torque": 18.44349,
+   "broken": null,
+   "free": 0.4114027
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 280,
+   "swing": 279.9576,
+   "rate": -9.663268,
+   "beat_ms": 0.01495524,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 1.260884
+  },
+  {
+   "id": "pins",
+   "d": 90,
+   "A": 310,
+   "swing": 309.9662,
+   "rate": -7.485677,
+   "beat_ms": 0.003579992,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 2.192857
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 130,
+   "swing": 130.0005,
+   "rate": -50.23254,
+   "beat_ms": 0.01981896,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -20.57486
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 160,
+   "swing": 159.7723,
+   "rate": -33.64053,
+   "beat_ms": 0.00940899,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -11.56808
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 190,
+   "swing": 189.8201,
+   "rate": -23.98501,
+   "beat_ms": 0.002950127,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -6.385541
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 220,
+   "swing": 219.8692,
+   "rate": -18.19718,
+   "beat_ms": 0.003329331,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.588543
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 250,
+   "swing": 249.9004,
+   "rate": -14.47096,
+   "beat_ms": 0.01007619,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -1.997104
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 280,
+   "swing": 279.916,
+   "rate": -11.51333,
+   "beat_ms": 0.02189612,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -0.6316251
+  },
+  {
+   "id": "pins",
+   "d": 270,
+   "A": 310,
+   "swing": 309.9286,
+   "rate": -8.426117,
+   "beat_ms": 0.03645825,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 1.229472
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 130,
+   "swing": 130.0253,
+   "rate": -46.96796,
+   "beat_ms": 0.09781961,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -16.83463
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 160,
+   "swing": 159.8067,
+   "rate": -31.75268,
+   "beat_ms": 0.08041847,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -9.42841
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 190,
+   "swing": 189.8602,
+   "rate": -23.15924,
+   "beat_ms": 0.07454871,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -5.412435
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 220,
+   "swing": 219.9315,
+   "rate": -17.8792,
+   "beat_ms": 0.07240454,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.173005
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 250,
+   "swing": 249.9714,
+   "rate": -14.05994,
+   "beat_ms": 0.06809958,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -1.52113
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 280,
+   "swing": 279.9956,
+   "rate": -10.53209,
+   "beat_ms": 0.05836974,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 0.3940822
+  },
+  {
+   "id": "pins",
+   "d": 135,
+   "A": 310,
+   "swing": 310.0015,
+   "rate": -6.621798,
+   "beat_ms": 0.04272382,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 3.062214
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 130,
+   "swing": 129.99,
+   "rate": -56.48563,
+   "beat_ms": 0.1075804,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -26.88801
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 160,
+   "swing": 159.7671,
+   "rate": -36.09073,
+   "beat_ms": 0.08304851,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -14.04238
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 190,
+   "swing": 189.8185,
+   "rate": -23.61044,
+   "beat_ms": 0.06690541,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -6.018435
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 220,
+   "swing": 219.8789,
+   "rate": -16.35707,
+   "beat_ms": 0.05903329,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.749217
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 250,
+   "swing": 249.9233,
+   "rate": -12.55548,
+   "beat_ms": 0.0589412,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -0.07854401
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 280,
+   "swing": 279.9527,
+   "rate": -10.64541,
+   "beat_ms": 0.06525724,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 0.2406918
+  },
+  {
+   "id": "pins",
+   "d": 315,
+   "A": 310,
+   "swing": 309.9831,
+   "rate": -9.271887,
+   "beat_ms": 0.07557673,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 0.3892852
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 130,
+   "swing": 130.0739,
+   "rate": -46.32541,
+   "beat_ms": 0.009725611,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -16.18543
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 160,
+   "swing": 159.8307,
+   "rate": -29.9851,
+   "beat_ms": 0.001855515,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -7.639606
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 190,
+   "swing": 189.8638,
+   "rate": -20.94316,
+   "beat_ms": 0.0006466043,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -3.17417
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 220,
+   "swing": 219.9063,
+   "rate": -16.05698,
+   "beat_ms": 0.007847733,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.340037
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 250,
+   "swing": 249.9358,
+   "rate": -13.40456,
+   "beat_ms": 0.01292535,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -0.8603265
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 280,
+   "swing": 279.9555,
+   "rate": -11.52159,
+   "beat_ms": 0.01176778,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -0.5950354
+  },
+  {
+   "id": "poise_0",
+   "d": 90,
+   "A": 310,
+   "swing": 309.9653,
+   "rate": -9.337906,
+   "beat_ms": 0.00323387,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 0.3422258
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 130,
+   "swing": 129.9993,
+   "rate": -57.2045,
+   "beat_ms": 0.01571586,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -27.53956
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 160,
+   "swing": 159.7731,
+   "rate": -37.93962,
+   "beat_ms": 0.000780205,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -15.86644
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 190,
+   "swing": 189.8224,
+   "rate": -25.87034,
+   "beat_ms": 0.006901468,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -8.270404
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 220,
+   "swing": 219.8722,
+   "rate": -18.1809,
+   "beat_ms": 0.005406716,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.571572
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 250,
+   "swing": 249.9033,
+   "rate": -13.20055,
+   "beat_ms": 0.003845483,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -0.7259142
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 280,
+   "swing": 279.9181,
+   "rate": -9.659003,
+   "beat_ms": 0.01869967,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 1.223428
+  },
+  {
+   "id": "poise_0",
+   "d": 270,
+   "A": 310,
+   "swing": 309.9296,
+   "rate": -6.577476,
+   "beat_ms": 0.03610737,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 3.078691
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 130,
+   "swing": 130.022,
+   "rate": -36.52779,
+   "beat_ms": 0.09750641,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -6.400997
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 160,
+   "swing": 159.8035,
+   "rate": -25.31875,
+   "beat_ms": 0.07978036,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -2.993077
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 190,
+   "swing": 189.8576,
+   "rate": -20.34194,
+   "beat_ms": 0.07382821,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -2.59397
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 220,
+   "swing": 219.9298,
+   "rate": -17.91004,
+   "beat_ms": 0.07177114,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.203704
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 250,
+   "swing": 249.9708,
+   "rate": -15.96635,
+   "beat_ms": 0.06765145,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -3.42792
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 280,
+   "swing": 279.9959,
+   "rate": -13.31041,
+   "beat_ms": 0.05814112,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -2.384935
+  },
+  {
+   "id": "poise_0",
+   "d": 135,
+   "A": 310,
+   "swing": 310.0026,
+   "rate": -9.390275,
+   "beat_ms": 0.04269823,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 0.2928168
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 130,
+   "swing": 129.9934,
+   "rate": -66.93366,
+   "beat_ms": 0.107287,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -37.32538
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 160,
+   "swing": 159.7704,
+   "rate": -42.5322,
+   "beat_ms": 0.08239515,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -20.48161
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 190,
+   "swing": 189.8211,
+   "rate": -26.43467,
+   "beat_ms": 0.06615475,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -8.840896
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 220,
+   "swing": 219.8806,
+   "rate": -16.33265,
+   "beat_ms": 0.05836645,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.722986
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 250,
+   "swing": 249.9239,
+   "rate": -10.65324,
+   "beat_ms": 0.05846426,
+   "torque": 18.44349,
+   "broken": null,
+   "free": 1.825233
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 280,
+   "swing": 279.9524,
+   "rate": -7.868841,
+   "beat_ms": 0.06501028,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 3.018271
+  },
+  {
+   "id": "poise_0",
+   "d": 315,
+   "A": 310,
+   "swing": 309.9821,
+   "rate": -6.503253,
+   "beat_ms": 0.07554642,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 3.158287
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 130,
+   "swing": 130.0787,
+   "rate": -61.08268,
+   "beat_ms": 0.01012145,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -30.93073
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 160,
+   "swing": 159.8352,
+   "rate": -39.0803,
+   "beat_ms": 0.0009718129,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -16.73487
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 190,
+   "swing": 189.8675,
+   "rate": -24.92731,
+   "beat_ms": 0.001666624,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -7.158821
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 220,
+   "swing": 219.9087,
+   "rate": -16.0166,
+   "beat_ms": 0.008754349,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.299614
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 250,
+   "swing": 249.9367,
+   "rate": -10.71141,
+   "beat_ms": 0.01357125,
+   "torque": 18.44349,
+   "broken": null,
+   "free": 1.833298
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 280,
+   "swing": 279.9551,
+   "rate": -7.593704,
+   "beat_ms": 0.01209937,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 3.333675
+  },
+  {
+   "id": "poise_90",
+   "d": 90,
+   "A": 310,
+   "swing": 309.9639,
+   "rate": -5.422157,
+   "beat_ms": 0.003272671,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 4.259047
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 130,
+   "swing": 129.9945,
+   "rate": -42.43075,
+   "beat_ms": 0.01624855,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -12.77994
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 160,
+   "swing": 159.7685,
+   "rate": -28.83069,
+   "beat_ms": 0.001722993,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -6.759783
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 190,
+   "swing": 189.8187,
+   "rate": -21.87707,
+   "beat_ms": 0.00584101,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -4.278726
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 220,
+   "swing": 219.8698,
+   "rate": -18.21575,
+   "beat_ms": 0.004474321,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.608091
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 250,
+   "swing": 249.9024,
+   "rate": -15.89072,
+   "beat_ms": 0.004508321,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -3.417666
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 280,
+   "swing": 279.9185,
+   "rate": -13.58576,
+   "beat_ms": 0.01904129,
+   "torque": 22.47244,
+   "broken": null,
+   "free": -2.704681
+  },
+  {
+   "id": "poise_90",
+   "d": 270,
+   "A": 310,
+   "swing": 309.931,
+   "rate": -10.49369,
+   "beat_ms": 0.03614823,
+   "torque": 26.9172,
+   "broken": null,
+   "free": -0.8385848
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 130,
+   "swing": 130.0304,
+   "rate": -47.52398,
+   "beat_ms": 0.09239326,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -17.39582
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 160,
+   "swing": 159.8087,
+   "rate": -32.09982,
+   "beat_ms": 0.06887243,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -9.776601
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 190,
+   "swing": 189.8595,
+   "rate": -23.31181,
+   "beat_ms": 0.06136535,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -5.564559
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 220,
+   "swing": 219.929,
+   "rate": -17.87779,
+   "beat_ms": 0.06071422,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -3.170599
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 250,
+   "swing": 249.9681,
+   "rate": -13.95826,
+   "beat_ms": 0.059766,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -1.418354
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 280,
+   "swing": 279.9924,
+   "rate": -10.38473,
+   "beat_ms": 0.05410262,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 0.5424199
+  },
+  {
+   "id": "poise_90",
+   "d": 135,
+   "A": 310,
+   "swing": 309.9992,
+   "rate": -6.475124,
+   "beat_ms": 0.04226676,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 3.209624
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 130,
+   "swing": 129.9849,
+   "rate": -55.8941,
+   "beat_ms": 0.1021809,
+   "torque": 6.364165,
+   "broken": null,
+   "free": -26.28233
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 160,
+   "swing": 159.7651,
+   "rate": -35.72264,
+   "beat_ms": 0.07151216,
+   "torque": 8.766706,
+   "broken": null,
+   "free": -13.67036
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 190,
+   "swing": 189.8192,
+   "rate": -23.44775,
+   "beat_ms": 0.05372355,
+   "torque": 11.5961,
+   "broken": null,
+   "free": -5.856492
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 220,
+   "swing": 219.8815,
+   "rate": -16.35628,
+   "beat_ms": 0.04733872,
+   "torque": 14.82105,
+   "broken": null,
+   "free": -1.751184
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 250,
+   "swing": 249.9267,
+   "rate": -12.66133,
+   "beat_ms": 0.05059953,
+   "torque": 18.44349,
+   "broken": null,
+   "free": -0.1876963
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 280,
+   "swing": 279.956,
+   "rate": -10.8016,
+   "beat_ms": 0.06098033,
+   "torque": 22.47244,
+   "broken": null,
+   "free": 0.08148676
+  },
+  {
+   "id": "poise_90",
+   "d": 315,
+   "A": 310,
+   "swing": 309.9855,
+   "rate": -9.429312,
+   "beat_ms": 0.07511263,
+   "torque": 26.9172,
+   "broken": null,
+   "free": 0.2295988
+  }
+ ],
+ "cases": {
+  "no_pins": {
+   "name": "poised, no pins",
+   "pairs": [
+    {
+     "pair": [
+      0,
+      180
+     ],
+     "watch": [
+      179.0761,
+      305.7279
+     ],
+     "alone": [
+      179.3697,
+      305.6784
+     ],
+     "shift": [
+      -0.2936473,
+      0.04954891
+     ],
+     "largest_change_of_the_difference": 0.2895609
+    },
+    {
+     "pair": [
+      45,
+      225
+     ],
+     "watch": [
+      205.3618,
+      275.1683
+     ],
+     "alone": [
+      204.1983,
+      275.8908
+     ],
+     "shift": [
+      1.163463,
+      -0.7225353
+     ],
+     "largest_change_of_the_difference": 0.2937374
+    },
+    {
+     "pair": [
+      90,
+      270
+     ],
+     "watch": [],
+     "alone": [],
+     "shift": null,
+     "largest_change_of_the_difference": 0.7102094
+    },
+    {
+     "pair": [
+      135,
+      315
+     ],
+     "watch": [
+      150.7458
+     ],
+     "alone": [
+      153.3336
+     ],
+     "shift": [
+      -2.587734
+     ],
+     "largest_change_of_the_difference": 0.6979162
+    }
+   ],
+   "spread_over_eight": [
+    16.72186,
+    8.100047,
+    5.442732,
+    7.391031,
+    7.356224,
+    5.756879,
+    5.271434
+   ]
+  },
+  "pins": {
+   "name": "poised, pins with 0.011 mm of play",
+   "pairs": [
+    {
+     "pair": [
+      0,
+      180
+     ],
+     "watch": [
+      187.718,
+      291.1921
+     ],
+     "alone": [
+      187.8891,
+      291.1609
+     ],
+     "shift": [
+      -0.1711241,
+      0.03116194
+     ],
+     "largest_change_of_the_difference": 0.2665447
+    },
+    {
+     "pair": [
+      45,
+      225
+     ],
+     "watch": [
+      184.3507,
+      299.588
+     ],
+     "alone": [
+      183.8757,
+      299.7091
+     ],
+     "shift": [
+      0.4749611,
+      -0.121154
+     ],
+     "largest_change_of_the_difference": 0.1249556
+    },
+    {
+     "pair": [
+      90,
+      270
+     ],
+     "watch": [
+      170.815
+     ],
+     "alone": [
+      166.4708
+     ],
+     "shift": [
+      4.344138
+     ],
+     "largest_change_of_the_difference": 0.5206855
+    },
+    {
+     "pair": [
+      135,
+      315
+     ],
+     "watch": [
+      196.5736,
+      277.9435
+     ],
+     "alone": [
+      198.7436,
+      277.1186
+     ],
+     "shift": [
+      -2.170002,
+      0.8249153
+     ],
+     "largest_change_of_the_difference": 0.5448826
+    }
+   ],
+   "spread_over_eight": [
+    16.53699,
+    6.735822,
+    1.193609,
+    4.560728,
+    4.79912,
+    2.492785,
+    2.81467
+   ]
+  },
+  "poise_0": {
+   "name": "8 ug cm at the impulse jewel, pins",
+   "pairs": [
+    {
+     "pair": [
+      0,
+      180
+     ],
+     "watch": [
+      203.6686
+     ],
+     "alone": [
+      203.7645
+     ],
+     "shift": [
+      -0.09594816
+     ],
+     "largest_change_of_the_difference": 0.2658925
+    },
+    {
+     "pair": [
+      45,
+      225
+     ],
+     "watch": [
+      186.054,
+      301.9822
+     ],
+     "alone": [
+      185.6139,
+      302.119
+     ],
+     "shift": [
+      0.4401186,
+      -0.1368062
+     ],
+     "largest_change_of_the_difference": 0.159287
+    },
+    {
+     "pair": [
+      90,
+      270
+     ],
+     "watch": [
+      247.2342
+     ],
+     "alone": [
+      248.1905
+     ],
+     "shift": [
+      -0.956305
+     ],
+     "largest_change_of_the_difference": 0.4945774
+    },
+    {
+     "pair": [
+      135,
+      315
+     ],
+     "watch": [
+      213.684
+     ],
+     "alone": [
+      214.1245
+     ],
+     "shift": [
+      -0.4405035
+     ],
+     "largest_change_of_the_difference": 0.525928
+    }
+   ],
+   "spread_over_eight": [
+    32.12652,
+    17.12299,
+    6.044132,
+    4.562716,
+    7.288958,
+    5.816185,
+    2.888169
+   ]
+  },
+  "poise_90": {
+   "name": "8 ug cm 90 degrees from the jewel, pins",
+   "pairs": [
+    {
+     "pair": [
+      0,
+      180
+     ],
+     "watch": [
+      202.7227
+     ],
+     "alone": [
+      202.8376
+     ],
+     "shift": [
+      -0.1149459
+     ],
+     "largest_change_of_the_difference": 0.2424692
+    },
+    {
+     "pair": [
+      45,
+      225
+     ],
+     "watch": [
+      204.6024
+     ],
+     "alone": [
+      204.3394
+     ],
+     "shift": [
+      0.2629386
+     ],
+     "largest_change_of_the_difference": 0.1936929
+    },
+    {
+     "pair": [
+      90,
+      270
+     ],
+     "watch": [
+      207.3534
+     ],
+     "alone": [
+      206.5485
+     ],
+     "shift": [
+      0.8049234
+     ],
+     "largest_change_of_the_difference": 0.5231815
+    },
+    {
+     "pair": [
+      135,
+      315
+     ],
+     "watch": [
+      192.1506,
+      272.7299
+     ],
+     "alone": [
+      194.8893,
+      271.8172
+     ],
+     "shift": [
+      -2.738634,
+      0.9127295
+     ],
+     "largest_change_of_the_difference": 0.5281836
+    }
+   ],
+   "spread_over_eight": [
+    34.7902,
+    18.04627,
+    4.417854,
+    4.626997,
+    8.608946,
+    8.044788,
+    5.067041
+   ]
+  }
+ },
+ "worst_miss_of_swing_deg": 0.2892323,
+ "seconds": 131.0869
+}

@@ -1,0 +1,174 @@
+{
+ "winding_stem": [
+  {
+   "q": "learned",
+   "say": "ETA says wind me at least 21 turns. We count 36 hours in that, and ETA promises 46.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job turns_21; ETA IH 6497-1, 2012"
+  },
+  {
+   "q": "shape",
+   "say": "My middle is square, so that one pinion can slide along me and still turn with me.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 40"
+  }
+ ],
+ "winding_pinion": [
+  {
+   "q": "shape",
+   "say": "My teeth are steep on one side and sloped on the other. Forward I pull, backward I let go.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 41"
+  }
+ ],
+ "sliding_pinion": [
+  {
+   "q": "does",
+   "say": "One end of me winds, the other sets the hands. Pull the crown and I change my trade.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 40 and 41"
+  },
+  {
+   "q": "does",
+   "say": "One turn of the crown moves the minute hand 55 minutes, because I have eleven teeth and not twelve.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, minutes_a_crown_turn_sets"
+  }
+ ],
+ "setting_lever": [
+  {
+   "q": "does",
+   "say": "That the crown stays in the watch is only my second job. The first is to swing when you pull.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 40"
+  }
+ ],
+ "setting_lever_pin": [
+  {
+   "q": "shape",
+   "say": "I stand in a groove of the stem. It may turn all day, but it cannot leave.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 40"
+  }
+ ],
+ "setting_lever_click_pin": [
+  {
+   "q": "does",
+   "say": "The two clicks you feel in your fingers are me, dropping from one notch into the next.",
+   "tag": "calculated",
+   "src": "build/crew/keyless.json"
+  }
+ ],
+ "yoke": [
+  {
+   "q": "does",
+   "say": "You pull outward, and I push inward. I turn the pull of your fingers round.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 40 and 41"
+  }
+ ],
+ "yoke_spring": [
+  {
+   "q": "does",
+   "say": "Turn the crown backwards: that purr is me, pushing the teeth together again after each slip.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 41"
+  },
+  {
+   "q": "fails",
+   "say": "Let go of me for a moment and I fly. They look for me with a magnet and a torch.",
+   "tag": "published",
+   "src": "Watch Repair Talk, Spring yoke needed, on a movement of this very kind"
+  }
+ ],
+ "setting_lever_jumper": [
+  {
+   "q": "does",
+   "say": "I do three jobs: I hold the lever in its place, keep the little wheels down, and make the click.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 41"
+  },
+  {
+   "q": "fails",
+   "say": "My long arm is the weak point. It bends each time you set the hands, and it breaks at the root.",
+   "tag": "published",
+   "src": "Watch Repair Talk, Setting lever spring broken; Setting lever spring, page 2"
+  }
+ ],
+ "setting_wheel_1": [
+  {
+   "q": "does",
+   "say": "All day I stand still. I work for ten seconds, when you pull the crown.",
+   "tag": "guess",
+   "src": "ours"
+  }
+ ],
+ "setting_wheel_2": [
+  {
+   "q": "shape",
+   "say": "Leave me out, and the hands would turn against your fingers.",
+   "tag": "calculated",
+   "src": "build/crew/keyless.json"
+  }
+ ],
+ "crown": [
+  {
+   "q": "learned",
+   "say": "Before me you carried a key, and lost it. Adrien Philippe showed a watch wound by its own knob in 1844.",
+   "tag": "published",
+   "src": "Every Complication, Keyless works; FHH, Jean-Adrien Philippe"
+  },
+  {
+   "q": "does",
+   "say": "Pull me, and the seconds run on. This movement has no brake for them.",
+   "tag": "calculated",
+   "src": "build/crew/keyless.json: no part reaches the balance"
+  },
+  {
+   "q": "does",
+   "say": "One day of running is fourteen turns of me. That makes five thousand a year.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, crown_turns_a_day"
+  }
+ ],
+ "crown_core": [
+  {
+   "q": "shape",
+   "say": "The outside is steel for your fingers. I am brass, so that the thread wears me and not the stem.",
+   "tag": "guess",
+   "src": "build/crew/keyless.json; the reason is ours"
+  }
+ ],
+ "grease_stem_groove": [
+  {
+   "q": "does",
+   "say": "Steel turns on steel here, fourteen times for every day the watch runs.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, crown_turns_a_day"
+  }
+ ],
+ "grease_ratchet_teeth": [
+  {
+   "q": "does",
+   "say": "Without me the backward turn would sound like a file.",
+   "tag": "guess",
+   "src": "ours"
+  }
+ ],
+ "grease_yoke_groove": [
+  {
+   "q": "does",
+   "say": "The pinion spins, the yoke stands still, and I lie between them.",
+   "tag": "calculated",
+   "src": "build/crew/keyless.json"
+  }
+ ],
+ "grease_jumper_notch": [
+  {
+   "q": "fails",
+   "say": "When I have dried out, the click at the crown turns into a scrape.",
+   "tag": "guess",
+   "src": "ours"
+  }
+ ]
+}

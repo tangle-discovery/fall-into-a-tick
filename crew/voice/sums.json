@@ -1,0 +1,241 @@
+{
+ "about": "python crew/voice/sums.py",
+ "sums": {
+  "beats_a_day": {
+   "value": 432000.0,
+   "how": "18000 an hour x 24"
+  },
+  "beats_a_year": {
+   "value": 157700000.0,
+   "how": "x 365"
+  },
+  "escape_wheel_turns_a_day": {
+   "value": 14400.0,
+   "how": "30 beats a turn: 15 teeth, each lands on both stones"
+  },
+  "landings_of_one_tooth_a_day": {
+   "value": 28800.0,
+   "how": "twice a turn"
+  },
+  "escape_wheel_turns_a_minute": {
+   "value": 10.0,
+   "how": "the escape pinion turns with it"
+  },
+  "rim_path_km_a_day": {
+   "value": 34.78,
+   "how": "two times 329.5 degrees each beat, at the heads of the screws, radius 7.0 mm"
+  },
+  "rim_speed_km_h": {
+   "value": 2.276,
+   "how": "at the middle of the swing, same radius"
+  },
+  "rim_pull_g": {
+   "value": 5.821,
+   "how": "outward pull at the rim there, in units of gravity"
+  },
+  "balance_turns_a_day": {
+   "value": 790700.0,
+   "how": "both ways added"
+  },
+  "first_noise_to_landing_ms": {
+   "value": 9.293,
+   "how": "build/run_tick.json"
+  },
+  "fall_ms": {
+   "value": 0.767,
+   "how": "drop to landing, one tooth free of both stones"
+  },
+  "wheel_moves_share": {
+   "value": 0.03872,
+   "how": "unlocking to landing over a beat of 0.2 s"
+  },
+  "wheel_moves_minutes_a_day": {
+   "value": 55.76,
+   "how": "of 1440"
+  },
+  "touch_share": {
+   "value": 0.04646,
+   "how": "the balance is touched at most this share of the time"
+  },
+  "jewel_touch_a_beat": {
+   "value": 11.0,
+   "how": "contacts of the jewel with the notch in one tick, the small bounces counted"
+  },
+  "landing_bounces": {
+   "value": 5.0,
+   "how": "small bounces of the tooth after it lands"
+  },
+  "landing_nJ": {
+   "value": 133.9,
+   "how": "energy of the landing"
+  },
+  "hairspring_mg": {
+   "value": 13.18,
+   "how": "volume of the part x 8.0"
+  },
+  "hairspring_length_mm": {
+   "value": 189.3,
+   "how": "engine/spring.js, as drawn"
+  },
+  "rate_per_nm": {
+   "value": 2.945,
+   "how": "stiffness goes with the third power of the thickness, rate with its root, s/day for each nm"
+  },
+  "nm_for_10_s": {
+   "value": 3.396,
+   "how": ""
+  },
+  "inner_end_share_of_length_um": {
+   "value": 4.382,
+   "how": "length that is worth a second a day: rate goes with the root of the length, um"
+  },
+  "outer_turn_mm": {
+   "value": 23.44,
+   "how": ""
+  },
+  "one_turn_stuck_hours_a_day": {
+   "value": 1.64,
+   "how": "outer turn laid against the next and no longer bending: spring that much shorter"
+  },
+  "thirty_seconds_of_wire_mm": {
+   "value": 0.1315,
+   "how": "length of wire worth thirty seconds a day"
+  },
+  "hairspring_km_from_kg": {
+   "value": 14.36,
+   "how": "one kilogram of this strip, km"
+  },
+  "timing_screw_mg": {
+   "value": 2.044,
+   "how": "gold, 15.5"
+  },
+  "mean_time_pair_one_turn_s": {
+   "value": 33.07,
+   "how": "a pair screwed out one turn, radius 6.5 mm"
+  },
+  "washer_mg": {
+   "value": 0.07091,
+   "how": ""
+  },
+  "washer_pair_s": {
+   "value": 41.09,
+   "how": "two washers under opposite screws, slows by"
+  },
+  "one_screw_out_ug_cm": {
+   "value": 1328.0,
+   "how": "heavy spot left when one screw is missing"
+  },
+  "quarter_turn_one_screw_ug_cm": {
+   "value": 4.598,
+   "how": "a quarter turn of one screw only"
+  },
+  "staff_force_in_a_fall_g": {
+   "value": 995.0,
+   "how": "5000 g (Incabloc's figure for a fall of a metre) x 199 mg, in grams"
+  },
+  "setting_gives_way_at_g_weight": {
+   "value": 35.0,
+   "how": "Incabloc's figure read as grams on the bearing"
+  },
+  "setting_gives_way_acceleration": {
+   "value": 175.9,
+   "how": "35 grams over 0.199 g, in units of gravity"
+  },
+  "oil_stones_mm3": {
+   "value": 0.000415,
+   "how": "the four films"
+  },
+  "watches_from_a_drop": {
+   "value": 120500.0,
+   "how": "a drop of 50 mm3"
+  },
+  "oil_balance_pivot_mm3": {
+   "value": 0.0104,
+   "how": "one bearing"
+  },
+  "stone_mg": {
+   "value": 0.5558,
+   "how": ""
+  },
+  "shellac_ug": {
+   "value": 24.74,
+   "how": "shellac taken at 1.1 g/cm3"
+  },
+  "hour_wheel_ratio": {
+   "value": 12.0,
+   "how": "36/12 x 40/10"
+  },
+  "minute_hand_mm": {
+   "value": 15.96,
+   "how": "corner of its box, a touch more than the blade"
+  },
+  "minute_hand_m_a_day": {
+   "value": 2.406,
+   "how": "24 turns"
+  },
+  "hour_hand_mm_a_day": {
+   "value": 145.9,
+   "how": "2 turns"
+  },
+  "seconds_hand_m_a_day": {
+   "value": 30.79,
+   "how": "1440 turns"
+  },
+  "hands_meet_a_day": {
+   "value": 22.0,
+   "how": "the minute hand gains 11 turns in 12 hours"
+  },
+  "hands_meet_after_one_min": {
+   "value": 5.455,
+   "how": "minutes past one"
+  },
+  "barrel_turns_a_day": {
+   "value": 3.273,
+   "how": "88/12: one turn in 7 h 20 min"
+  },
+  "crown_turns_a_day": {
+   "value": 14.1,
+   "how": "56/13 for each turn of the barrel"
+  },
+  "crown_turns_a_year": {
+   "value": 5146.0,
+   "how": ""
+  },
+  "minutes_a_crown_turn_sets": {
+   "value": 55.0,
+   "how": "11 setting teeth of the sliding pinion pass 11 leaves of the cannon pinion's 12"
+  },
+  "dead_after_s": {
+   "value": 0.6,
+   "how": "stones 0.05 mm too far in, build/run_failures.json"
+  },
+  "lever_travel_deg": {
+   "value": 12.5,
+   "how": "banking to banking, build/run_tick.json"
+  },
+  "one_screw_out_s": {
+   "value": 1291.0,
+   "how": "heavy spot of one missing screw at a swing of 150, one way hanging"
+  },
+  "one_screw_out_lying_s": {
+   "value": 592.1,
+   "how": "one screw missing, lying flat: gains by the inertia that is gone"
+  },
+  "jewel_mg": {
+   "value": 0.4459,
+   "how": ""
+  },
+  "weld_degree_s": {
+   "value": 2.788,
+   "how": "the inner end welded one degree further round"
+  },
+  "air_over_pivots": {
+   "value": 8.735,
+   "how": "lying"
+  },
+  "hanging_pivots_over_lying": {
+   "value": 4.293,
+   "how": ""
+  }
+ }
+}

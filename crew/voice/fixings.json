@@ -1,0 +1,78 @@
+{
+  "screw_barrel_bridge_1": [
+    {"q": "does", "say": "It is not my thread that keeps me from working loose. It is my head, rubbing on the metal under it.", "tag": "published", "src": "Schultz 1924, section 424, p176"},
+    {"q": "learned", "say": "Before about 1550 no watch had one of us. Pins and wedges held it together.", "tag": "published", "src": "Wikipedia, History of watches; no source named there"}
+  ],
+  "screw_barrel_bridge_2": [
+    {"q": "does", "say": "Tightened as ETA asks, I press the bridge down with about six kilos.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 6; 1.3 Ncm, ETA CT 6497-1 2016 p15"}
+  ],
+  "screw_barrel_bridge_3": [
+    {"q": "fails", "say": "Citizen blued screws in air and kept them warm and damp. Rust within a day. Blue does not protect.", "tag": "published", "src": "Citizen, US 10,793,935 B2"}
+  ],
+  "screw_train_bridge_1": [
+    {"q": "fails", "say": "Do not take me out just to look. Every time wears me, and one day the driver slips.", "tag": "published", "src": "Schultz 1924, section 605, p248"}
+  ],
+  "screw_train_bridge_2": [
+    {"q": "made", "say": "A bridge screw left soft is a gross fault. I was hardened, then let down until tough.", "tag": "published", "src": "Schultz 1924, section 160, p74"}
+  ],
+  "screw_balance_cock": [
+    {"q": "does", "say": "Of all the bridge screws I come out first and go in last. Under me hangs the balance.", "tag": "published", "src": "horlogerie-suisse.com, Unitas 6497 teardown, p2"}
+  ],
+  "screw_pallet_bridge_1": [
+    {"q": "shape", "say": "I weigh a third of what the other bridge screws weigh, and must be just as tight.", "tag": "calculated", "src": "build/crew/fixings.json; ETA CT 6497-1 2016 p16"}
+  ],
+  "screw_pallet_bridge_2": [
+    {"q": "does", "say": "I sit four millimetres from the axis of the balance, inside its rim. Until it is out, nobody turns me.", "tag": "calculated", "src": "build/crew/fixings.json"}
+  ],
+  "screw_crown_wheel": [
+    {"q": "does", "say": "Turn me right to open. I am the only left hand screw in the watch.", "tag": "published", "src": "ETA CT 6497-1 2016 p15"},
+    {"q": "fails", "say": "One teacher of beginners guesses that millions of us were snapped by people who did not know my thread.", "tag": "published", "src": "watch-movements.eu, ST3600, 2 March 2016"},
+    {"q": "learned", "say": "A stub rusted into the plate was boiled out: hours in alum, or under an hour in weak sulphuric acid.", "tag": "published", "src": "Schultz 1924, section 170a, p77"}
+  ],
+  "screw_ratchet_wheel": [
+    {"q": "does", "say": "My thread is the usual one, but look first: in some watches mine is left hand too.", "tag": "published", "src": "watch-movements.eu, ST3600, 2 March 2016"},
+    {"q": "fails", "say": "Drive me home. An old handbook warns that a loose winding screw works itself out and does much damage.", "tag": "published", "src": "Watch Cleaning and Repairing, Cassell, p56"}
+  ],
+  "screw_click": [
+    {"q": "does", "say": "I am tight, and still the click must swing. I press on the post, not on the click.", "tag": "measured", "src": "ETA CT 6497-1 2016 p14"},
+    {"q": "learned", "say": "In 1921 Gruen patented a click that leans on the bridge, so that no push goes through its screw.", "tag": "published", "src": "CH 97098, 1922"}
+  ],
+  "screw_dial_1": [
+    {"q": "does", "say": "I never touch the dial. The edge of my head bites into its foot.", "tag": "calculated", "src": "ETA CT 6497-1 2016 p8, part 1-2; crew/parts/fixings.py"}
+  ],
+  "screw_dial_2": [
+    {"q": "shape", "say": "Two of us hold the dial, and ETA calls us keys.", "tag": "published", "src": "ETA IH 6497-1 v10 p2"}
+  ],
+  "screw_setting_lever": [
+    {"q": "does", "say": "Two turns, no more, and the stem slides out. ETA prints the number.", "tag": "published", "src": "ETA CT 6497-1 2016 p9 and p20"},
+    {"q": "fails", "say": "On a Unitas I sometimes work loose by myself. In 2009 one owner set his watch, and out came crown and stem.", "tag": "published", "src": "forum.watchlounge.com, PAM 111 Krone locker, June 2009"},
+    {"q": "fails", "say": "Undo me all the way, says one teardown of this movement, and the lever will fall off.", "tag": "published", "src": "horlogerie-suisse.com, Unitas 6497 teardown, p7"}
+  ],
+  "screw_jumper": [
+    {"q": "does", "say": "I hold down a spring that the crown pushes against every time you set the hands.", "tag": "measured", "src": "ETA CT 6497-1 2016 p10"}
+  ],
+  "pin_pallet_bridge_1": [
+    {"q": "shape", "say": "My twin is only 6.3 millimetres away. Of all the pairs, we have to fit best.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 7"}
+  ],
+  "pin_pallet_bridge_2": [
+    {"q": "shape", "say": "A hundredth of a millimetre of play between us turns the pallet bridge by a tenth of a degree.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 7"}
+  ],
+  "pin_barrel_bridge_1": [
+    {"q": "shape", "say": "My twin is 31 millimetres away. The farther apart, the less a loose pin can turn the bridge.", "tag": "calculated", "src": "SOURCES_power.md, sum 7"}
+  ],
+  "pin_barrel_bridge_2": [
+    {"q": "shape", "say": "Fold the plate along a slanting line and I fall on my twin.", "tag": "measured", "src": "build/crew/fixings.json"}
+  ],
+  "pin_train_bridge_1": [
+    {"q": "does", "say": "The screws only hold the bridge down. Where it stands is my business.", "tag": "published", "src": "Hasluck, Watch Jobber's Handybook, 1889, p130"}
+  ],
+  "pin_train_bridge_2": [
+    {"q": "fails", "say": "Pull the bridge off crooked and I jam. The notch at the rim is there to lift it straight.", "tag": "guess", "src": "crew/parts/train_bridges.py"}
+  ],
+  "pin_balance_cock_1": [
+    {"q": "fails", "say": "If the cock comes off hard because I stick, look for bent pivots at once.", "tag": "published", "src": "Fritts, The Watch Adjuster's Manual, 1894, p192"}
+  ],
+  "pin_balance_cock_2": [
+    {"q": "does", "say": "Take the cock off a hundred times, and I put the balance back in the same place.", "tag": "guess", "src": "crew/parts/fixings.py"}
+  ]
+}

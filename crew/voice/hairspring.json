@@ -1,0 +1,174 @@
+{
+ "hairspring": [
+  {
+   "q": "does",
+   "say": "Make me 3.4 millionths of a millimetre thicker, and the watch gains ten seconds a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, nm_for_10_s"
+  },
+  {
+   "q": "learned",
+   "say": "Warmth slows every steel spring. In 1897 Paul Perret warmed one of invar, and the watch gained. It made him ill.",
+   "tag": "published",
+   "src": "Guillaume on Perret, 1903, quoted by Grail Watch, 2023"
+  },
+  {
+   "q": "fails",
+   "say": "A magnet makes a watch fast, everyone says. A book of 1920 says the opposite: always slow, never once fast.",
+   "tag": "published",
+   "src": "Kleinlein, Rules and Practice for Adjusting Watches, 1920, p. 94 and 95"
+  },
+  {
+   "q": "shape",
+   "say": "Heat makes me longer and thicker. Thicker counts more, so by size alone I would gain in summer.",
+   "tag": "published",
+   "src": "Guillaume, Nobel lecture 1920, p. 455"
+  },
+  {
+   "q": "made",
+   "say": "I was coiled up with three others. The gaps between my turns are where they lay.",
+   "tag": "published",
+   "src": "Britten, On the Springing and Adjusting of Watches, 1898, p. 100; build/crew/hairspring.json"
+  }
+ ],
+ "collet": [
+  {
+   "q": "learned",
+   "say": "A Swiss book of 1912 turns me so that my worst error falls in the one position most observatories skip.",
+   "tag": "published",
+   "src": "Grossmann, Horlogerie théorique II, 1912, p. 212"
+  },
+  {
+   "q": "learned",
+   "say": "My share of the spring's weight falls silent at one swing. Books print 150, 164, 138 degrees; we get 163.",
+   "tag": "published",
+   "src": "Grossmann 1912; Haag 1930; Komaki 2002; build/frontier_runs.json, job split"
+  },
+  {
+   "q": "shape",
+   "say": "Set my end a quarter turn from the outer one. It costs nothing and beats every fancy curve we computed.",
+   "tag": "calculated",
+   "src": "edge.md, run D; Haag 1930"
+  },
+  {
+   "q": "fails",
+   "say": "Poise the balance perfectly, press me on with the spring, and in 80 of 100 the heavy spot is back.",
+   "tag": "published",
+   "src": "Rolex, WO 2014/001341, on apparent unbalance"
+  }
+ ],
+ "collet_weld": [
+  {
+   "q": "shape",
+   "say": "Set me one degree further round, and the spring is longer by a hair: three seconds a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, weld_degree_s"
+  }
+ ],
+ "hairspring_stud": [
+  {
+   "q": "does",
+   "say": "My share of the spring's weight never lets go: three seconds a day, fast or slow, at every swing.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job split"
+  },
+  {
+   "q": "fails",
+   "say": "Bend the spring beside me, put it right, and the watch may gain for months. Two makers quarrelled over that in 1860.",
+   "tag": "published",
+   "src": "Hammersley and Knudsen, Horological Journal 2, 1860, p. 125 and 126"
+  },
+  {
+   "q": "learned",
+   "say": "We drew a curve that all but silenced me. The watch hung twice as badly for it. I had been helping.",
+   "tag": "calculated",
+   "src": "edge.md, run E: 10.5 against 4.8 s/day"
+  }
+ ],
+ "stud_glue": [
+  {
+   "q": "learned",
+   "say": "In 1833 Edward Dent made a hairspring of glass. Think of clamping that. Twenty years later it was all but forgotten.",
+   "tag": "published",
+   "src": "Bulstrode and Meek, Antiquarian Horology, 2017, on Dent's glass springs"
+  },
+  {
+   "q": "fails",
+   "say": "Hold the spring 0.15 millimetres out of its curve, and the watch is nine seconds a day fast.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job bent_and_back"
+  }
+ ],
+ "stud_holder": [
+  {
+   "q": "does",
+   "say": "Turn me one degree. The time stays the same, but tick and tock part by 0.4 thousandths of a second.",
+   "tag": "calculated",
+   "src": "crew/voice/moments_check.json, turn_the_stud_one_degree"
+  }
+ ],
+ "regulator_pin_holder": [
+  {
+   "q": "shape",
+   "say": "An eighth of a millimetre of wire is worth thirty seconds a day. I deal in such crumbs.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, thirty_seconds_of_wire_mm"
+  },
+  {
+   "q": "does",
+   "say": "One degree of me is worth fourteen seconds a day.",
+   "tag": "calculated",
+   "src": "crew/voice/moments_check.json, turn_the_index_one_degree"
+  }
+ ],
+ "regulator_index": [
+  {
+   "q": "learned",
+   "say": "I am older than the wristwatch by far. Joseph Bosley patented my shape in 1755.",
+   "tag": "published",
+   "src": "Wikipedia, Balance spring, Regulator"
+  },
+  {
+   "q": "does",
+   "say": "Lay a true watch beside me. Divide 288 by the seconds between two meetings of the ticks: minutes a day.",
+   "tag": "published",
+   "src": "Jendritzki, Die Feinstellung einer Unruh-Uhr, 2011; build/frontier_runs.json, job coincidence"
+  },
+  {
+   "q": "shape",
+   "say": "Some of the finest watches leave me out. They set the time with screws, and leave the spring in peace.",
+   "tag": "published",
+   "src": "Wikipedia, Balance spring, Regulator"
+  }
+ ],
+ "regulator_key": [
+  {
+   "q": "does",
+   "say": "I open and close the gap round the spring. From 0.011 to 0.030 millimetres costs up to a minute a day.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job pins, swing 200"
+  }
+ ],
+ "regulator_pin_1": [
+  {
+   "q": "fails",
+   "say": "Balance not swinging freely? Look at me. The hairspring may have jumped over me and be hanging there.",
+   "tag": "published",
+   "src": "Drexler School of Watch Repairing, lesson 11, PDF page 16"
+  },
+  {
+   "q": "learned",
+   "say": "How much do loose pins cost? One worked example was printed with three answers: 160, 86 and 0.2 seconds a day.",
+   "tag": "published",
+   "src": "Grossmann 1912; Keelhoff 1930; Defossez 1952; see frontier.jsonl, loose-pins"
+  }
+ ],
+ "regulator_pin_2": [
+  {
+   "q": "does",
+   "say": "Small swings touch me late. That costs 35 seconds a day at 200 degrees, only 23 at 300.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job pins"
+  }
+ ]
+}

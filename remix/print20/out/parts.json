@@ -1,0 +1,504 @@
+{
+ "about": "Written by remix/print20/build.py",
+ "parts": [
+  {
+   "part": "frame_plate",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    188.0,
+    214.4,
+    22.0
+   ],
+   "grams_each": 121.9,
+   "lies": "back on the bed"
+  },
+  {
+   "part": "escape_wheel",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    124.7,
+    125.3,
+    6.0
+   ],
+   "grams_each": 16.8,
+   "lies": "back on the bed, tooth corners sharp, no elephant's foot"
+  },
+  {
+   "part": "click",
+   "pieces": 1,
+   "material": "PETG",
+   "size_mm": [
+    21.0,
+    32.3,
+    4.0
+   ],
+   "grams_each": 1.1,
+   "lies": "back on the bed"
+  },
+  {
+   "part": "ratchet_cup",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    42.0,
+    42.0,
+    7.0
+   ],
+   "grams_each": 5.3,
+   "lies": "web on the bed, teeth up"
+  },
+  {
+   "part": "drum",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    36.0,
+    36.0,
+    20.0
+   ],
+   "grams_each": 5.9,
+   "lies": "flange on the bed"
+  },
+  {
+   "part": "lever",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    97.7,
+    105.0,
+    8.0
+   ],
+   "grams_each": 15.2,
+   "lies": "front face on the bed, notch and slots sharp"
+  },
+  {
+   "part": "stone_entry",
+   "pieces": 1,
+   "material": "PETG",
+   "size_mm": [
+    9.7,
+    25.2,
+    10.0
+   ],
+   "grams_each": 2.0,
+   "lies": "flat, so the tooth slides along the print lines and never across them"
+  },
+  {
+   "part": "stone_exit",
+   "pieces": 1,
+   "material": "PETG",
+   "size_mm": [
+    22.5,
+    22.6,
+    10.0
+   ],
+   "grams_each": 2.1,
+   "lies": "flat, so the tooth slides along the print lines and never across them"
+  },
+  {
+   "part": "guard_finger",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    9.0,
+    74.2,
+    3.6
+   ],
+   "grams_each": 1.5,
+   "lies": "flat, sunk slots up"
+  },
+  {
+   "part": "roller",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    68.7,
+    68.7,
+    14.0
+   ],
+   "grams_each": 14.9,
+   "lies": "table on the bed, pin and hub standing up"
+  },
+  {
+   "part": "safety_roller",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    28.1,
+    26.3,
+    4.0
+   ],
+   "grams_each": 1.8,
+   "lies": "flat, screw heads up"
+  },
+  {
+   "part": "balance_hub",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    64.0,
+    64.0,
+    10.0
+   ],
+   "grams_each": 15.7,
+   "lies": "wide face on the bed"
+  },
+  {
+   "part": "balance_third",
+   "pieces": 3,
+   "material": "PLA",
+   "size_mm": [
+    139.9,
+    209.8,
+    12.0
+   ],
+   "grams_each": 68.5,
+   "lies": "front face on the bed, nut pockets up"
+  },
+  {
+   "part": "balance_splice",
+   "pieces": 3,
+   "material": "PLA",
+   "size_mm": [
+    86.5,
+    24.0,
+    4.0
+   ],
+   "grams_each": 4.7,
+   "lies": "flat"
+  },
+  {
+   "part": "spring_washer",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    46.0,
+    46.0,
+    2.0
+   ],
+   "grams_each": 2.6,
+   "lies": "flat"
+  },
+  {
+   "part": "hairspring",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    174.5,
+    182.9,
+    14.8
+   ],
+   "grams_each": 86.0,
+   "lies": "flat, seam at the stud, no brim between the coils"
+  },
+  {
+   "part": "pallet_bridge",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    152.0,
+    30.0,
+    25.0
+   ],
+   "grams_each": 20.0,
+   "lies": "front on the bed, legs up"
+  },
+  {
+   "part": "escape_bridge",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    180.0,
+    20.0,
+    8.0
+   ],
+   "grams_each": 23.7,
+   "lies": "front on the bed"
+  },
+  {
+   "part": "pillar_long",
+   "pieces": 2,
+   "material": "PLA",
+   "size_mm": [
+    18.0,
+    18.0,
+    42.0
+   ],
+   "grams_each": 8.4,
+   "lies": "standing"
+  },
+  {
+   "part": "pillar_short",
+   "pieces": 2,
+   "material": "PLA",
+   "size_mm": [
+    18.0,
+    18.0,
+    8.0
+   ],
+   "grams_each": 1.6,
+   "lies": "standing"
+  },
+  {
+   "part": "balance_cock",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    180.0,
+    197.4,
+    8.0
+   ],
+   "grams_each": 58.3,
+   "lies": "front on the bed"
+  },
+  {
+   "part": "spacer_escape_back",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    5.7
+   ],
+   "grams_each": 0.1,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "spacer_escape_front",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    2.2
+   ],
+   "grams_each": 0.0,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "spacer_lever_back",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    4.7
+   ],
+   "grams_each": 0.0,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "spacer_lever_front",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    4.7
+   ],
+   "grams_each": 0.0,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "spacer_staff_front",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    16.7
+   ],
+   "grams_each": 0.1,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "spacer_staff_back",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    4.9,
+    4.9,
+    0.7
+   ],
+   "grams_each": 0.0,
+   "lies": "standing, brim"
+  },
+  {
+   "part": "coupon_bearing",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    70.0,
+    16.0,
+    8.0
+   ],
+   "grams_each": 6.2,
+   "lies": "flat"
+  },
+  {
+   "part": "coupon_spring",
+   "pieces": 1,
+   "material": "PLA",
+   "size_mm": [
+    180.0,
+    14.0,
+    12.0
+   ],
+   "grams_each": 11.2,
+   "lies": "flat, same material, wall and settings as the hairspring"
+  }
+ ],
+ "moving": {
+  "wheel": {
+   "mass_kg": 0.032275120295222795,
+   "inertia_kg_m2": 3.6352488088002165e-05,
+   "com_mm": [
+    -5.471720682986034e-07,
+    -0.005110947258441321
+   ],
+   "parts": {
+    "escape_wheel": [
+     0.016832,
+     3.4e-05
+    ],
+    "click": [
+     0.001136,
+     0.0
+    ],
+    "ratchet_cup": [
+     0.005302,
+     1e-06
+    ],
+    "drum": [
+     0.005939,
+     0.0
+    ],
+    "spacer_escape_back": [
+     5.1e-05,
+     0.0
+    ],
+    "spacer_escape_front": [
+     2e-05,
+     0.0
+    ],
+    "rod": [
+     0.002996,
+     0.0
+    ]
+   }
+  },
+  "lever": {
+   "mass_kg": 0.022608564737199865,
+   "inertia_kg_m2": 3.490234399411442e-05,
+   "com_mm": [
+    3.9515246534002277,
+    15.275340361577857
+   ],
+   "parts": {
+    "lever": [
+     0.015237,
+     2.5e-05
+    ],
+    "stone_entry": [
+     0.002025,
+     2e-06
+    ],
+    "stone_exit": [
+     0.002083,
+     4e-06
+    ],
+    "guard_finger": [
+     0.001515,
+     4e-06
+    ],
+    "spacer_lever_back": [
+     4.2e-05,
+     0.0
+    ],
+    "spacer_lever_front": [
+     4.2e-05,
+     0.0
+    ],
+    "rod": [
+     0.001665,
+     0.0
+    ]
+   }
+  },
+  "balance": {
+   "mass_kg": 0.35681831332487074,
+   "inertia_kg_m2": 0.0045517732136646,
+   "com_mm": [
+    -0.001962204028284315,
+    -0.011849005979670731
+   ],
+   "parts": {
+    "roller": [
+     0.014868,
+     8e-06
+    ],
+    "safety_roller": [
+     0.00184,
+     0.0
+    ],
+    "balance_hub": [
+     0.015702,
+     6e-06
+    ],
+    "balance_third": [
+     0.205601,
+     0.00261
+    ],
+    "balance_splice": [
+     0.014092,
+     0.000243
+    ],
+    "spring_washer": [
+     0.002636,
+     1e-06
+    ],
+    "spacer_staff_front": [
+     0.000149,
+     0.0
+    ],
+    "spacer_staff_back": [
+     6e-06,
+     0.0
+    ],
+    "rod": [
+     0.003884,
+     0.0
+    ],
+    "bolt_m6x16": [
+     0.06844,
+     0.001175
+    ],
+    "nut_m6": [
+     0.0296,
+     0.000508
+    ]
+   }
+  },
+  "hairspring": {
+   "mass_kg": 0.08596623095442524,
+   "inertia_kg_m2": 0.0003749929459311324,
+   "com_mm": [
+    -2.6510229026548213,
+    -5.567700073738166
+   ],
+   "parts": {
+    "hairspring": [
+     0.085966,
+     0.000375
+    ]
+   }
+  }
+ },
+ "clash": {
+  "resting on the entry stone": [],
+  "resting on the exit stone": [],
+  "first touch, entry": []
+ }
+}

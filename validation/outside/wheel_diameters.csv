@@ -1,0 +1,16 @@
+# Face views: teeth and tip diameter of each wheel, beside an independent bench measurement
+# src: measured. Source: ETA Technical Communication CT 6497-1 FDE 482160 10, 08.02.2016, page 6 "Fournitures", vector paths. Same sheet, later issue: https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/
+# Read 2026-12-24 from the paths in the PDF. Scale 0.27786 mm/pt from plate 37.20 mm = 133.88 pt. Check on the scale: thicknesses come out at 0.500, 0.850, 0.800, 1.000 mm and pivots 0.01 to 0.03 under the jewel holes printed on the 1981 Unitas sheet.
+# Error: +/-0.01 mm on size as drawn. ETA's drawing is an illustration made from its CAD: chamfers and fine details may be simplified. Not a tolerance drawing.
+# bench_mm: microscope measurement of a used 6498-1, watchmaking.io, 2022-02-21, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html, CC BY-SA 4.0; its author states agreement within 0.07 mm.
+part,teeth,tip_diameter_mm,bench_mm,note
+barrel,88,17.282,17.3,
+centre_wheel,80,12.376,12.48,
+third_wheel,60,8.538,8.63,
+fourth_wheel,70,8.338,8.42,
+escape_wheel,15,6.298,6.34,"over the club tips; taken from the bore centre, since an odd tooth count puts the box centre off axis"
+ratchet_wheel,56,13.646,,
+crown_wheel,35,8.797,,"taken from the bore centre, since an odd tooth count puts the box centre off axis"
+minute_wheel,36,8.178,,
+setting_wheel,16,3.899,,two alike
+cannon_pinion,12,2.955,,

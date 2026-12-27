@@ -1,0 +1,13 @@
+# Everything `python make.py` and `./check.sh quick` need, besides Node 20 or newer. Python 3.11 to 3.13.
+# Blender (stills), Playwright (photographs of the page) and the finite element tools are extra: setup.sh fetches them.
+numpy>=2.1
+scipy>=1.14
+shapely>=2.0
+pyyaml>=6.0
+build123d==0.13.0
+manifold3d>=4.0,<5
+numba>=0.61
+pymupdf>=1.24
+ezdxf>=1.4
+pillow>=11
+matplotlib>=3.9

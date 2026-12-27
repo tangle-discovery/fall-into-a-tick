@@ -1,0 +1,16 @@
+# Arbor positions of the ETA 6497-1 in the movement frame of CONTRIBUTING.md (origin plate centre, seen from +z the bridge side, crown at +x, 12 o'clock at -y).
+# src: measured. Source: ETA Technical Communication CT 6497-1 FDE 482160 10, 08.02.2016, page 1, both cover views. Same sheet, later issue: https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/
+# Read 2026-12-24 from the vector paths in the PDF (centres of the jewel and screw circles), not from pixels. The scripts that read them are not here.
+# Scale: the plate outline is 225.242 pt wide in the file and is taken as the overall diameter 37.20 mm: 0.16516 mm/pt. ETA drew circles 1.1 percent (dial view) and 1.5 percent (bridge view) flat; the squash is taken out.
+# Error: vector grid 0.002 mm; the two views agree within 0.013 mm on every arbor seen in both. Scale check: at 37.20 mm the same file gives thicknesses of exactly 0.500, 0.850, 0.800 and 1.000 mm, which 36.60 would not.
+# Outside check: microscope centre distances on a 6498-1 (watchmaking.io, 2022, stated +/-0.07): third-centre 6.74 (here 6.72), fourth-third 4.68 (4.62), escape-fourth 4.49 (4.42), balance-escape 8.58 and 8.63 (8.57), balance-pallet 5.09 (4.95), balance-centre 11.23 (10.98), barrel-centre 9.60 (9.49). His run 0.1 to 2.8 percent larger, most where the two jewels sit at different heights under the lens.
+# err_mm is one standard deviation for this drawing. It is a drawing for watchmakers, not a pointing plan: treat as +/-0.05 mm until a real plate is measured.
+arbor,x_mm,y_mm,err_mm,view,note
+centre,0.000,0.000,0.01,both,centre wheel jewel sits on the plate centre within 0.001 mm
+barrel,4.491,8.363,0.03,bridge,ratchet wheel screw head; on the barrel arbor
+crown_wheel,11.142,0.000,0.03,bridge,crown wheel screw head; on the stem axis
+third,-6.286,2.374,0.01,both,
+fourth,-10.249,0.000,0.01,both,small seconds; on the 3-9 line
+escape,-10.679,-4.398,0.01,both,
+pallet,-7.981,-6.812,0.01,both,escape wheel to pallet to balance is one straight line
+balance,-4.290,-10.111,0.01,both,

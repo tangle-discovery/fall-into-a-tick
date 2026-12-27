@@ -1,0 +1,8 @@
+# Lines the solver printed for runs that left no json. Nothing here was typed by hand.
+# balance: stopped at the third mesh by a wrong probe point (mended in modes.py, not run again)
+balance h=0.7 free                   56442 unknowns    39 s  0 0 0 0 0 0 4073 5780 5783 7935 7939 12536 12584 14061
+balance h=0.7 held                   56442 unknowns    64 s  0 0 1374 1376 4073 5321 5324 5808 5810 14061 14415 14425 16124 16691
+balance h=0.7 held, spring x 0.1     56442 unknowns    91 s  0 0 1325 1326 4073 5006 5008 5801 5804 12160 12166 14061 16124 16691
+balance h=0.7 held, spring x 10      56442 unknowns   133 s  0 0 1387 1388 4073 5401 5404 5811 5814 14061 15290 15300 16124 16691
+balance h=0.4 free                   75408 unknowns    63 s  0 0 0 0 0 0 4057 5775 5776 7910 7913 12503 12537 14033
+balance h=0.4 held                   75408 unknowns   110 s  0 0 1370 1370 4057 5300 5302 5803 5803 14033 14323 14336 16106 16668

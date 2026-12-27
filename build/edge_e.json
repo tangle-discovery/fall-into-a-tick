@@ -1,0 +1,1973 @@
+{
+ "about": "node analysis/edge_run_e.mjs. Directions of gravity: 0 crown down, 90 twelve up, 180 crown up, 270 six up",
+ "src": "computed",
+ "runs": [
+  {
+   "id": "eta",
+   "dir": 0,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6112,
+     "rate": -41.36644,
+     "alone": -19.5289,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -5.784664,
+      -5.143043
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9109,
+     "rate": -18.12547,
+     "alone": -3.287986,
+     "torque": 11.08836,
+     "broken": null,
+     "spot": [
+      -1.315908,
+      -1.171717
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9461,
+     "rate": -9.637784,
+     "alone": 1.424788,
+     "torque": 15.9454,
+     "broken": null,
+     "spot": [
+      1.427117,
+      1.269978
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5314,
+     "rate": -8.120803,
+     "alone": 0.5680617,
+     "torque": 21.52639,
+     "broken": null,
+     "spot": [
+      2.137635,
+      1.902877
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.5805,
+     "rate": -8.471914,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 251.1854,
+     "rate": -9.506584,
+     "broken": null
+    }
+   ],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": "lying",
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.7154,
+     "rate": -28.05003,
+     "alone": -14.55068,
+     "torque": 4.078113,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9522,
+     "rate": -14.47761,
+     "alone": -4.351863,
+     "torque": 7.157186,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0083,
+     "rate": -8.825372,
+     "alone": -0.7644447,
+     "torque": 11.07877,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 300.0269,
+     "rate": -5.496041,
+     "alone": 1.210323,
+     "torque": 15.87953,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 329.2806,
+     "rate": -3.080163,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 301.9345,
+     "rate": -5.32595,
+     "broken": null
+    }
+   ],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 45,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6396,
+     "rate": -40.45283,
+     "alone": -18.4594,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -0.4470983,
+      -7.727363
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9769,
+     "rate": -17.9145,
+     "alone": -2.984017,
+     "torque": 11.09996,
+     "broken": null,
+     "spot": [
+      -0.1009627,
+      -1.758727
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0076,
+     "rate": -9.469752,
+     "alone": 1.642981,
+     "torque": 15.9621,
+     "broken": null,
+     "spot": [
+      0.1099734,
+      1.907109
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5884,
+     "rate": -7.508802,
+     "alone": 1.20587,
+     "torque": 21.54893,
+     "broken": null,
+     "spot": [
+      0.1632201,
+      2.857066
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 135,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0882,
+     "rate": -33.80762,
+     "alone": -11.38568,
+     "torque": 7.123092,
+     "broken": null,
+     "spot": [
+      7.726924,
+      -0.4182426
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0839,
+     "rate": -19.48526,
+     "alone": -4.525452,
+     "torque": 11.12514,
+     "broken": null,
+     "spot": [
+      1.75821,
+      -0.09437832
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.1323,
+     "rate": -12.65602,
+     "alone": -1.519541,
+     "torque": 15.98803,
+     "broken": null,
+     "spot": [
+      -1.908082,
+      0.1030397
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.7488,
+     "rate": -6.666183,
+     "alone": 2.07467,
+     "torque": 21.58393,
+     "broken": null,
+     "spot": [
+      -2.857814,
+      0.1523709
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 90,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0842,
+     "rate": -37.49207,
+     "alone": -15.07527,
+     "torque": 7.116089,
+     "broken": null,
+     "spot": [
+      5.158034,
+      -5.769923
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0475,
+     "rate": -18.46118,
+     "alone": -3.501783,
+     "torque": 11.11889,
+     "broken": null,
+     "spot": [
+      1.174435,
+      -1.312413
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0887,
+     "rate": -10.71902,
+     "alone": 0.413674,
+     "torque": 15.98554,
+     "broken": null,
+     "spot": [
+      -1.273577,
+      1.424115
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.696,
+     "rate": -6.908172,
+     "alone": 1.826087,
+     "torque": 21.58057,
+     "broken": null,
+     "spot": [
+      -1.909236,
+      2.131785
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.3367,
+     "rate": -8.51098,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.9513,
+     "rate": -10.59007,
+     "broken": null
+    }
+   ],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 225,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6166,
+     "rate": -32.51409,
+     "alone": -10.68424,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      0.4195078,
+      7.726676
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.968,
+     "rate": -20.61492,
+     "alone": -5.752528,
+     "torque": 11.10608,
+     "broken": null,
+     "spot": [
+      0.0937195,
+      1.758096
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0513,
+     "rate": -14.29981,
+     "alone": -3.203401,
+     "torque": 15.9785,
+     "broken": null,
+     "spot": [
+      -0.1025121,
+      -1.908189
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6425,
+     "rate": -7.564745,
+     "alone": 1.149252,
+     "torque": 21.57107,
+     "broken": null,
+     "spot": [
+      -0.1535099,
+      -2.857765
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 180,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6156,
+     "rate": -31.588,
+     "alone": -9.602273,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      5.755738,
+      5.171833
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0522,
+     "rate": -20.41288,
+     "alone": -5.470726,
+     "torque": 11.11945,
+     "broken": null,
+     "spot": [
+      1.30851,
+      1.177396
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.1168,
+     "rate": -14.15215,
+     "alone": -3.022549,
+     "torque": 15.98899,
+     "broken": null,
+     "spot": [
+      -1.420942,
+      -1.277602
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.7185,
+     "rate": -6.947558,
+     "alone": 1.786034,
+     "torque": 21.58523,
+     "broken": null,
+     "spot": [
+      -2.127304,
+      -1.914156
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.3124,
+     "rate": -10.43437,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.9456,
+     "rate": -13.99735,
+     "broken": null
+    }
+   ],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 315,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.5221,
+     "rate": -39.23644,
+     "alone": -17.6495,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -7.727102,
+      0.4482847
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.8868,
+     "rate": -18.94939,
+     "alone": -4.207378,
+     "torque": 11.09605,
+     "broken": null,
+     "spot": [
+      -1.758607,
+      0.1002903
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9314,
+     "rate": -11.09675,
+     "alone": -0.07654173,
+     "torque": 15.94945,
+     "broken": null,
+     "spot": [
+      1.907222,
+      -0.1094315
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5478,
+     "rate": -8.381323,
+     "alone": 0.2953293,
+     "torque": 21.53185,
+     "broken": null,
+     "spot": [
+      2.857012,
+      -0.1643314
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "eta",
+   "dir": 270,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.5304,
+     "rate": -35.65364,
+     "alone": -14.00623,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -5.156878,
+      5.770488
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9181,
+     "rate": -20.0046,
+     "alone": -5.234235,
+     "torque": 11.10273,
+     "broken": null,
+     "spot": [
+      -1.174676,
+      1.312015
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9744,
+     "rate": -13.03257,
+     "alone": -1.992681,
+     "torque": 15.96562,
+     "broken": null,
+     "spot": [
+      1.274003,
+      -1.423963
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5687,
+     "rate": -8.155,
+     "alone": 0.5280556,
+     "torque": 21.55367,
+     "broken": null,
+     "spot": [
+      1.907815,
+      -2.133166
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.4018,
+     "rate": -10.36916,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 251.0224,
+     "rate": -12.88448,
+     "broken": null
+    }
+   ],
+   "thickness_um": 45.02622,
+   "length_mm": 189.27,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": "lying",
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.7189,
+     "rate": -20.13507,
+     "alone": -6.632062,
+     "torque": 4.079719,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9491,
+     "rate": -7.950768,
+     "alone": 2.179477,
+     "torque": 7.160358,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9987,
+     "rate": -6.843374,
+     "alone": 1.221078,
+     "torque": 11.08326,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 300.017,
+     "rate": -7.82593,
+     "alone": -1.116884,
+     "torque": 15.88453,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 329.2315,
+     "rate": -6.301955,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 301.878,
+     "rate": -7.764741,
+     "broken": null
+    }
+   ],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 45,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6566,
+     "rate": -32.71165,
+     "alone": -10.73155,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -0.4450058,
+      -7.727173
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.982,
+     "rate": -10.93084,
+     "alone": 3.980399,
+     "torque": 11.09779,
+     "broken": null,
+     "spot": [
+      -0.1015858,
+      -1.758576
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.003,
+     "rate": -6.943937,
+     "alone": 4.161426,
+     "torque": 15.95843,
+     "broken": null,
+     "spot": [
+      0.1092753,
+      1.907374
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5777,
+     "rate": -9.65036,
+     "alone": -0.9261622,
+     "torque": 21.54397,
+     "broken": null,
+     "spot": [
+      0.1640932,
+      2.857342
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 0,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.619,
+     "rate": -32.37434,
+     "alone": -10.54791,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -5.782975,
+      -5.143998
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9146,
+     "rate": -13.59211,
+     "alone": 1.230069,
+     "torque": 11.08735,
+     "broken": null,
+     "spot": [
+      -1.316168,
+      -1.170991
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9407,
+     "rate": -10.26523,
+     "alone": 0.7909854,
+     "torque": 15.94144,
+     "broken": null,
+     "spot": [
+      1.42702,
+      1.270666
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5272,
+     "rate": -11.71809,
+     "alone": -3.023526,
+     "torque": 21.52104,
+     "broken": null,
+     "spot": [
+      2.138472,
+      1.902488
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.6231,
+     "rate": -11.24504,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 251.2179,
+     "rate": -10.24388,
+     "broken": null
+    }
+   ],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 135,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0901,
+     "rate": -27.59917,
+     "alone": -5.182878,
+     "torque": 7.119639,
+     "broken": null,
+     "spot": [
+      7.726996,
+      -0.4179735
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0793,
+     "rate": -9.674596,
+     "alone": 5.282977,
+     "torque": 11.12099,
+     "broken": null,
+     "spot": [
+      1.758237,
+      -0.09550213
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.1217,
+     "rate": -6.421549,
+     "alone": 4.71382,
+     "torque": 15.98451,
+     "broken": null,
+     "spot": [
+      -1.908109,
+      0.1031862
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.7302,
+     "rate": -7.019235,
+     "alone": 1.728004,
+     "torque": 21.57917,
+     "broken": null,
+     "spot": [
+      -2.85804,
+      0.1532354
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 90,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0896,
+     "rate": -30.92529,
+     "alone": -8.523652,
+     "torque": 7.113172,
+     "broken": null,
+     "spot": [
+      5.159082,
+      -5.768952
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.049,
+     "rate": -9.294567,
+     "alone": 5.654073,
+     "torque": 11.11546,
+     "broken": null,
+     "spot": [
+      1.173868,
+      -1.312976
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0819,
+     "rate": -5.342524,
+     "alone": 5.787454,
+     "torque": 15.98216,
+     "broken": null,
+     "spot": [
+      -1.273937,
+      1.423898
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6795,
+     "rate": -7.708803,
+     "alone": 1.035977,
+     "torque": 21.57601,
+     "broken": null,
+     "spot": [
+      -1.908788,
+      2.13257
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.3532,
+     "rate": -6.710387,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.9756,
+     "rate": -5.329874,
+     "broken": null
+    }
+   ],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 180,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.632,
+     "rate": -24.70972,
+     "alone": -2.712665,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      5.756137,
+      5.171224
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0427,
+     "rate": -11.87731,
+     "alone": 3.062988,
+     "torque": 11.11568,
+     "broken": null,
+     "spot": [
+      1.309445,
+      1.176349
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.103,
+     "rate": -9.565874,
+     "alone": 1.557677,
+     "torque": 15.98516,
+     "broken": null,
+     "spot": [
+      -1.421451,
+      -1.277215
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.7027,
+     "rate": -8.011645,
+     "alone": 0.7209148,
+     "torque": 21.58006,
+     "broken": null,
+     "spot": [
+      -2.128084,
+      -1.913725
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.3295,
+     "rate": -9.181125,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.9673,
+     "rate": -9.520589,
+     "broken": null
+    }
+   ],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 225,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6236,
+     "rate": -24.36779,
+     "alone": -2.52341,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      0.4204561,
+      7.726196
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9571,
+     "rate": -14.52481,
+     "alone": 0.3354825,
+     "torque": 11.1036,
+     "broken": null,
+     "spot": [
+      0.09518711,
+      1.757839
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0368,
+     "rate": -12.875,
+     "alone": -1.786969,
+     "torque": 15.9747,
+     "broken": null,
+     "spot": [
+      -0.1032784,
+      -1.908429
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.633,
+     "rate": -10.08262,
+     "alone": -1.374345,
+     "torque": 21.56594,
+     "broken": null,
+     "spot": [
+      -0.1543642,
+      -2.858052
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 315,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.5227,
+     "rate": -29.64163,
+     "alone": -8.05512,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -7.72636,
+      0.4474061
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.8853,
+     "rate": -15.6917,
+     "alone": -0.9538881,
+     "torque": 11.0956,
+     "broken": null,
+     "spot": [
+      -1.758174,
+      0.1012625
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9228,
+     "rate": -13.33634,
+     "alone": -2.318736,
+     "torque": 15.94562,
+     "broken": null,
+     "spot": [
+      1.907693,
+      -0.1093614
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5469,
+     "rate": -12.69334,
+     "alone": -4.015528,
+     "torque": 21.52667,
+     "broken": null,
+     "spot": [
+      2.85735,
+      -0.1651922
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "whole_coils",
+   "dir": 270,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.5307,
+     "rate": -26.40789,
+     "alone": -4.750697,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      -5.156158,
+      5.770181
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9106,
+     "rate": -16.10388,
+     "alone": -1.3336,
+     "torque": 11.10173,
+     "broken": null,
+     "spot": [
+      -1.17348,
+      1.312641
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9621,
+     "rate": -14.42713,
+     "alone": -3.391703,
+     "torque": 15.96194,
+     "broken": null,
+     "spot": [
+      1.273949,
+      -1.424579
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5654,
+     "rate": -12.02135,
+     "alone": -3.342327,
+     "torque": 21.54871,
+     "broken": null,
+     "spot": [
+      1.907439,
+      -2.134001
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.4374,
+     "rate": -13.67085,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 251.0452,
+     "rate": -14.36782,
+     "broken": null
+    }
+   ],
+   "thickness_um": 44.87418,
+   "length_mm": 187.3953,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": "lying",
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.6946,
+     "rate": -12.6967,
+     "alone": 0.5337917,
+     "torque": 3.987427,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9502,
+     "rate": -9.611157,
+     "alone": 0.3183037,
+     "torque": 6.999421,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9946,
+     "rate": -7.810595,
+     "alone": 0.09034362,
+     "torque": 10.82826,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 300.0104,
+     "rate": -6.70426,
+     "alone": -0.1321164,
+     "torque": 15.51751,
+     "broken": null,
+     "spot": [
+      0,
+      0
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 333.0792,
+     "rate": -6.217572,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 305.453,
+     "rate": -6.582442,
+     "broken": null
+    }
+   ],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 45,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.1292,
+     "rate": -20.04528,
+     "alone": 2.25033,
+     "torque": 7.130612,
+     "broken": null,
+     "spot": [
+      -0.4331309,
+      -7.719412
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0735,
+     "rate": -17.90362,
+     "alone": -2.992829,
+     "torque": 11.13679,
+     "broken": null,
+     "spot": [
+      -0.09975271,
+      -1.756204
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0873,
+     "rate": -15.32136,
+     "alone": -4.212774,
+     "torque": 16.00137,
+     "broken": null,
+     "spot": [
+      0.1066639,
+      1.906758
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6972,
+     "rate": -10.82182,
+     "alone": -2.098645,
+     "torque": 21.60194,
+     "broken": null,
+     "spot": [
+      0.1597387,
+      2.855544
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 0,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.1127,
+     "rate": -21.27318,
+     "alone": 0.8135281,
+     "torque": 7.128415,
+     "broken": null,
+     "spot": [
+      -5.765168,
+      -5.152098
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0585,
+     "rate": -15.23393,
+     "alone": -0.4094633,
+     "torque": 11.13371,
+     "broken": null,
+     "spot": [
+      -1.312408,
+      -1.171956
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0807,
+     "rate": -11.82931,
+     "alone": -0.7623631,
+     "torque": 15.99993,
+     "broken": null,
+     "spot": [
+      1.423766,
+      1.272677
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6906,
+     "rate": -9.12598,
+     "alone": -0.4251256,
+     "torque": 21.6,
+     "broken": null,
+     "spot": [
+      2.131966,
+      1.906541
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.1895,
+     "rate": -10.31732,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.8086,
+     "rate": -11.74259,
+     "broken": null
+    }
+   ],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 135,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.977,
+     "rate": -20.69331,
+     "alone": 1.765683,
+     "torque": 7.132948,
+     "broken": null,
+     "spot": [
+      7.718711,
+      -0.4309565
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9701,
+     "rate": -17.00966,
+     "alone": -2.031487,
+     "torque": 11.13548,
+     "broken": null,
+     "spot": [
+      1.75591,
+      -0.09915333
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0011,
+     "rate": -14.20781,
+     "alone": -3.063663,
+     "torque": 15.99478,
+     "broken": null,
+     "spot": [
+      -1.907073,
+      0.105492
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.63,
+     "rate": -10.5071,
+     "alone": -1.754202,
+     "torque": 21.59304,
+     "broken": null,
+     "spot": [
+      -2.855725,
+      0.1599117
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 90,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0735,
+     "rate": -19.80719,
+     "alone": 2.625434,
+     "torque": 7.136782,
+     "broken": null,
+     "spot": [
+      5.152395,
+      -5.76383
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 200.0329,
+     "rate": -18.62884,
+     "alone": -3.669871,
+     "torque": 11.14292,
+     "broken": null,
+     "spot": [
+      1.171333,
+      -1.31195
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0581,
+     "rate": -16.29703,
+     "alone": -5.164218,
+     "torque": 16.00756,
+     "broken": null,
+     "spot": [
+      -1.273535,
+      1.423337
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6926,
+     "rate": -11.40174,
+     "alone": -2.655419,
+     "torque": 21.61029,
+     "broken": null,
+     "spot": [
+      -1.906277,
+      2.132196
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.1312,
+     "rate": -13.8384,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.7161,
+     "rate": -16.2017,
+     "broken": null
+    }
+   ],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 225,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.5037,
+     "rate": -23.04635,
+     "alone": -1.224264,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      0.4307849,
+      7.719451
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.8706,
+     "rate": -11.31258,
+     "alone": 3.556859,
+     "torque": 11.10901,
+     "broken": null,
+     "spot": [
+      0.09807885,
+      1.756313
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9436,
+     "rate": -6.789743,
+     "alone": 4.303844,
+     "torque": 15.98034,
+     "broken": null,
+     "spot": [
+      -0.1053874,
+      -1.906689
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.542,
+     "rate": -6.957229,
+     "alone": 1.76234,
+     "torque": 21.57355,
+     "broken": null,
+     "spot": [
+      -0.1593596,
+      -2.855631
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 180,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.4652,
+     "rate": -21.80876,
+     "alone": 0.190379,
+     "torque": 7.037188,
+     "broken": null,
+     "spot": [
+      5.762619,
+      5.153969
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9036,
+     "rate": -13.98882,
+     "alone": 0.9671006,
+     "torque": 11.11864,
+     "broken": null,
+     "spot": [
+      1.311206,
+      1.171879
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9537,
+     "rate": -10.27674,
+     "alone": 0.8563511,
+     "torque": 15.98488,
+     "broken": null,
+     "spot": [
+      -1.422691,
+      -1.273893
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5568,
+     "rate": -8.658159,
+     "alone": 0.08194544,
+     "torque": 21.57968,
+     "broken": null,
+     "spot": [
+      -2.132075,
+      -1.90624
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.2003,
+     "rate": -9.262692,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.8217,
+     "rate": -10.19217,
+     "broken": null
+    }
+   ],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 315,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 150.0335,
+     "rate": -22.75775,
+     "alone": -0.8276634,
+     "torque": 7.132966,
+     "broken": null,
+     "spot": [
+      -7.720157,
+      0.432948
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9987,
+     "rate": -12.17832,
+     "alone": 2.571442,
+     "torque": 11.1379,
+     "broken": null,
+     "spot": [
+      -1.756609,
+      0.09868172
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 250.0339,
+     "rate": -7.866576,
+     "alone": 3.163741,
+     "torque": 16.0016,
+     "broken": null,
+     "spot": [
+      1.906372,
+      -0.1065614
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.6738,
+     "rate": -7.303236,
+     "alone": 1.389667,
+     "torque": 21.60226,
+     "broken": null,
+     "spot": [
+      2.855452,
+      -0.1591839
+     ]
+    }
+   ],
+   "by": [],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  },
+  {
+   "id": "silent_stud",
+   "dir": 270,
+   "rows": [
+    {
+     "A": 150,
+     "swing": 149.9389,
+     "rate": -23.68255,
+     "alone": -1.665255,
+     "torque": 7.119728,
+     "broken": null,
+     "spot": [
+      -5.153638,
+      5.76399
+     ]
+    },
+    {
+     "A": 200,
+     "swing": 199.9315,
+     "rate": -10.56774,
+     "alone": 4.216218,
+     "torque": 11.12625,
+     "broken": null,
+     "spot": [
+      -1.172504,
+      1.311665
+     ]
+    },
+    {
+     "A": 250,
+     "swing": 249.9764,
+     "rate": -5.78115,
+     "alone": 5.261378,
+     "torque": 15.99322,
+     "broken": null,
+     "spot": [
+      1.273035,
+      -1.42312
+     ]
+    },
+    {
+     "A": 300,
+     "swing": 299.5904,
+     "rate": -6.397515,
+     "alone": 2.29776,
+     "torque": 21.59093,
+     "broken": null,
+     "spot": [
+      1.906493,
+      -2.131856
+     ]
+    }
+   ],
+   "by": [
+    {
+     "h": 0,
+     "swing": 278.1413,
+     "rate": -5.737539,
+     "broken": null
+    },
+    {
+     "h": 24,
+     "swing": 250.7663,
+     "rate": -5.713994,
+     "broken": null
+    }
+   ],
+   "thickness_um": 46.82068,
+   "length_mm": 208.377,
+   "touch": null
+  }
+ ],
+ "table": {
+  "eta": [
+   {
+    "A": 150,
+    "lying_against_300": -22.55399,
+    "spring_alone": -15.761,
+    "hanging_less_lying": -8.463857,
+    "worst_pair": 9.778442,
+    "with_spot": [
+     21.31884,
+     23.39278
+    ]
+   },
+   {
+    "A": 200,
+    "lying_against_300": -8.981573,
+    "spring_alone": -5.562186,
+    "hanging_less_lying": -4.768411,
+    "worst_pair": 2.70042,
+    "with_spot": [
+     3.892533,
+     1.081006
+    ]
+   },
+   {
+    "A": 250,
+    "lying_against_300": -3.32933,
+    "spring_alone": -1.974768,
+    "hanging_less_lying": -3.057611,
+    "worst_pair": 4.830058,
+    "with_spot": [
+     7.362427,
+     8.645356
+    ]
+   },
+   {
+    "A": 300,
+    "lying_against_300": 0,
+    "spring_alone": 0,
+    "hanging_less_lying": -2.035532,
+    "worst_pair": 1.71514,
+    "with_spot": [
+     3.999686,
+     5.770775
+    ]
+   }
+  ],
+  "eta_by_itself": [
+   {
+    "h": 0,
+    "lying": 329.2806,
+    "standing": 278.4078,
+    "lying_less_standing": 6.366445,
+    "lying_rate": -3.080163,
+    "standing_rate": -9.446608,
+    "worst_standing": 1.96246
+   },
+   {
+    "h": 24,
+    "lying": 301.9345,
+    "standing": 251.0262,
+    "lying_less_standing": 6.41867,
+    "lying_rate": -5.32595,
+    "standing_rate": -11.74462,
+    "worst_standing": 4.490764
+   }
+  ],
+  "whole_coils": [
+   {
+    "A": 150,
+    "lying_against_300": -12.30914,
+    "spring_alone": -5.515177,
+    "hanging_less_lying": -8.457112,
+    "worst_pair": 8.343863,
+    "with_spot": [
+     19.20373,
+     23.79723
+    ]
+   },
+   {
+    "A": 200,
+    "lying_against_300": -0.1248382,
+    "spring_alone": 3.296361,
+    "hanging_less_lying": -4.760459,
+    "worst_pair": 6.809318,
+    "with_spot": [
+     9.53351,
+     5.820335
+    ]
+   },
+   {
+    "A": 250,
+    "lying_against_300": 0.9825558,
+    "spring_alone": 2.337962,
+    "hanging_less_lying": -3.053824,
+    "worst_pair": 9.084608,
+    "with_spot": [
+     6.536722,
+     11.93308
+    ]
+   },
+   {
+    "A": 300,
+    "lying_against_300": 0,
+    "spring_alone": 0,
+    "hanging_less_lying": -2.037251,
+    "worst_pair": 5.6741,
+    "with_spot": [
+     0.750722,
+     8.579116
+    ]
+   }
+  ],
+  "whole_coils_by_itself": [
+   {
+    "h": 0,
+    "lying": 329.2315,
+    "standing": 278.4358,
+    "lying_less_standing": 3.899895,
+    "lying_rate": -6.301955,
+    "standing_rate": -10.20185,
+    "worst_standing": 6.960462
+   },
+   {
+    "h": 24,
+    "lying": 301.878,
+    "standing": 251.0515,
+    "lying_less_standing": 2.1008,
+    "lying_rate": -7.764741,
+    "standing_rate": -9.865541,
+    "worst_standing": 9.037949
+   }
+  ],
+  "silent_stud": [
+   {
+    "A": 150,
+    "lying_against_300": -5.992437,
+    "spring_alone": 0.6659081,
+    "hanging_less_lying": -8.942601,
+    "worst_pair": 3.875363,
+    "with_spot": [
+     17.50331,
+     12.43779
+    ]
+   },
+   {
+    "A": 200,
+    "lying_against_300": -2.906896,
+    "spring_alone": 0.4504201,
+    "hanging_less_lying": -4.991781,
+    "worst_pair": 8.061094,
+    "with_spot": [
+     6.788876,
+     10.68471
+    ]
+   },
+   {
+    "A": 250,
+    "lying_against_300": -1.106335,
+    "spring_alone": 0.22246,
+    "hanging_less_lying": -3.23562,
+    "worst_pair": 10.51588,
+    "with_spot": [
+     13.06245,
+     7.669427
+    ]
+   },
+   {
+    "A": 300,
+    "lying_against_300": 0,
+    "spring_alone": 0,
+    "hanging_less_lying": -2.192337,
+    "worst_pair": 5.004224,
+    "with_spot": [
+     8.915044,
+     3.344959
+    ]
+   }
+  ],
+  "silent_stud_by_itself": [
+   {
+    "h": 0,
+    "lying": 333.0792,
+    "standing": 278.1656,
+    "lying_less_standing": 3.571415,
+    "lying_rate": -6.217572,
+    "standing_rate": -9.788987,
+    "worst_standing": 8.100863
+   },
+   {
+    "h": 24,
+    "lying": 305.453,
+    "standing": 250.7782,
+    "lying_less_standing": 4.38017,
+    "lying_rate": -6.582442,
+    "standing_rate": -10.96261,
+    "worst_standing": 10.48771
+   }
+  ],
+  "silent_stud_clear_um": {
+   "flat_coils": 126.5399,
+   "lifted_curve": 755.2227
+  }
+ },
+ "worst_miss_of_swing_deg": 0.5347842,
+ "seconds": 294.9988
+}

@@ -1,0 +1,2460 @@
+{
+ "about": "mm, movement frame, z = 0 on the bridge side of the plate, z up out of the back, crown at +x, 12 o'clock at -y",
+ "arbors": {
+  "centre": [
+   0.0,
+   0.0
+  ],
+  "third": [
+   -6.287,
+   2.374
+  ],
+  "fourth": [
+   -10.249,
+   0.0
+  ],
+  "escape": [
+   -10.679,
+   -4.398
+  ],
+  "barrel": [
+   4.493,
+   8.369
+  ],
+  "crown_wheel": [
+   11.15,
+   0.0
+  ],
+  "minute_wheel": [
+   2.474,
+   -4.465
+  ],
+  "setting_wheel_1": [
+   9.982,
+   0.0
+  ],
+  "setting_wheel_2": [
+   7.657,
+   -2.49
+  ],
+  "click": [
+   -2.812,
+   12.308
+  ],
+  "pallet": [
+   -7.980377,
+   -6.810848
+  ],
+  "balance": [
+   -4.290271,
+   -10.110183
+  ]
+ },
+ "heights": {
+  "plate_thickness": 2.25,
+  "flange_height": 0.5,
+  "band_height": 1.25,
+  "bridge_thickness": 1.95,
+  "train_jewel_low": -1.65,
+  "train_jewel_high": 1.35,
+  "centre_jewel_high": 1.3,
+  "centre_jewel_low": -0.7,
+  "ratchet_floor": 1.35,
+  "crown_wheel_floor": 0.91,
+  "barrel_floor": -1.8,
+  "balance_seat": -0.465,
+  "pallet_bridge_seat": -0.916,
+  "pallet_bridge_thickness": 0.7,
+  "pallet_bridge_relief": 0.35,
+  "balance_rim_height": 0.68,
+  "balance_arm_thickness": 0.3,
+  "balance_rim_width": 0.534,
+  "staff_length": 3.57,
+  "collet_height": 0.42,
+  "collet_bore": 0.68,
+  "collet_under_spring": 0.18,
+  "balance_rim_bottom": -0.15,
+  "pallet_low": -1.71,
+  "pallet_arbor_shoulders": 1.2,
+  "pallet_high": -0.48,
+  "roller_floor": -1.36,
+  "shock_lower_r": 1.25,
+  "balance_cap_low": -1.8,
+  "balance_cap_high": 1.8,
+  "cock_ring_top": 1.04,
+  "click_spring_turn": 0.0,
+  "stem_axis": -0.4,
+  "jumper_seat": -1.79,
+  "jumper_thickness": 0.38,
+  "lever_floor": -1.198,
+  "setting_wheel_ring": -1.232,
+  "minute_wheel_ring": -1.35,
+  "yoke_thickness": 0.55,
+  "yoke_spring_height": 0.5
+ },
+ "gears": {
+  "barrel_teeth": {
+   "z": 88,
+   "m": 0.189976,
+   "pitch_r": 8.358944,
+   "tip_r": 8.669182,
+   "root_r": 8.060682
+  },
+  "centre_pinion": {
+   "z": 12,
+   "m": 0.189976,
+   "pitch_r": 1.139856,
+   "tip_r": 1.258591,
+   "root_r": 0.753628
+  },
+  "centre_wheel": {
+   "z": 80,
+   "m": 0.14934,
+   "pitch_r": 5.973588,
+   "tip_r": 6.202657,
+   "root_r": 5.739124
+  },
+  "third_pinion": {
+   "z": 10,
+   "m": 0.14934,
+   "pitch_r": 0.746698,
+   "tip_r": 0.825102,
+   "root_r": 0.457893
+  },
+  "third_wheel": {
+   "z": 60,
+   "m": 0.135847,
+   "pitch_r": 4.075412,
+   "tip_r": 4.267045,
+   "root_r": 3.862132
+  },
+  "fourth_pinion": {
+   "z": 8,
+   "m": 0.135847,
+   "pitch_r": 0.543388,
+   "tip_r": 0.614708,
+   "root_r": 0.297416
+  },
+  "fourth_wheel": {
+   "z": 70,
+   "m": 0.114778,
+   "pitch_r": 4.017246,
+   "tip_r": 4.172456,
+   "root_r": 3.837044
+  },
+  "escape_pinion": {
+   "z": 7,
+   "m": 0.114778,
+   "pitch_r": 0.401725,
+   "tip_r": 0.461983,
+   "root_r": 0.200604
+  },
+  "minute_wheel": {
+   "z": 36,
+   "m": 0.212692,
+   "pitch_r": 3.828447,
+   "tip_r": 4.073042,
+   "root_r": 3.456237
+  },
+  "cannon_pinion": {
+   "z": 12,
+   "m": 0.212692,
+   "pitch_r": 1.276149,
+   "tip_r": 1.429287,
+   "root_r": 0.946477
+  },
+  "hour_wheel": {
+   "z": 40,
+   "m": 0.204184,
+   "pitch_r": 4.083677,
+   "tip_r": 4.318488,
+   "root_r": 3.726355
+  },
+  "minute_pinion": {
+   "z": 10,
+   "m": 0.204184,
+   "pitch_r": 1.020919,
+   "tip_r": 1.225103,
+   "root_r": 0.704434
+  },
+  "crown_wheel": {
+   "z": 35,
+   "m": 0.235027,
+   "pitch_r": 4.112972,
+   "tip_r": 4.399235,
+   "root_r": 3.689219
+  },
+  "ratchet_wheel": {
+   "z": 56,
+   "m": 0.235027,
+   "pitch_r": 6.580755,
+   "tip_r": 6.824243,
+   "root_r": 6.118222
+  },
+  "setting_wheel_1": {
+   "z": 16,
+   "m": 0.21292,
+   "pitch_r": 1.703359,
+   "tip_r": 1.943958,
+   "root_r": 1.394625
+  },
+  "setting_wheel_2": {
+   "z": 16,
+   "m": 0.21292,
+   "pitch_r": 1.703359,
+   "tip_r": 1.943958,
+   "root_r": 1.394625
+  }
+ },
+ "own": {
+  "plate": [
+   "main_plate",
+   "minute_wheel_post",
+   "yoke_post",
+   "setting_wheel_post_1",
+   "setting_wheel_post_2"
+  ],
+  "barrel_bridge": [
+   "barrel_bridge"
+  ],
+  "train_bridges": [
+   "train_bridge",
+   "balance_cock",
+   "pallet_bridge"
+  ],
+  "barrel": [
+   "barrel",
+   "barrel_cover",
+   "barrel_arbor",
+   "mainspring"
+  ],
+  "winding": [
+   "ratchet_wheel",
+   "crown_wheel",
+   "crown_wheel_core",
+   "click",
+   "click_spring"
+  ],
+  "train": [
+   "centre_wheel",
+   "third_wheel",
+   "fourth_wheel",
+   "centre_pinion",
+   "third_pinion",
+   "fourth_pinion"
+  ],
+  "escapement": [
+   "escape_wheel",
+   "escape_pinion",
+   "pallet_fork",
+   "pallet_stone_entry",
+   "pallet_stone_exit",
+   "guard_pin",
+   "pallet_arbor"
+  ],
+  "balance": [
+   "balance_wheel",
+   "balance_staff",
+   "roller_table",
+   "impulse_jewel"
+  ],
+  "hairspring": [
+   "hairspring",
+   "collet",
+   "hairspring_stud",
+   "stud_holder",
+   "regulator_pin_holder",
+   "regulator_index",
+   "regulator_key",
+   "regulator_pin_1",
+   "regulator_pin_2"
+  ],
+  "shock": [
+   "jewel_balance_hole_lower",
+   "jewel_balance_cap_lower",
+   "shock_setting_lower",
+   "shock_block_lower",
+   "incabloc_spring_lower",
+   "jewel_balance_hole_upper",
+   "jewel_balance_cap_upper",
+   "shock_setting_upper",
+   "shock_block_upper",
+   "incabloc_spring_upper"
+  ],
+  "keyless": [
+   "winding_stem",
+   "crown",
+   "winding_pinion",
+   "sliding_pinion",
+   "setting_lever",
+   "yoke",
+   "yoke_spring",
+   "setting_lever_jumper",
+   "setting_wheel_1",
+   "setting_wheel_2"
+  ],
+  "motion": [
+   "cannon_pinion",
+   "minute_wheel",
+   "hour_wheel"
+  ],
+  "jewels": [
+   "jewel_centre_lower",
+   "jewel_centre_upper",
+   "jewel_third_lower",
+   "jewel_third_upper",
+   "jewel_fourth_lower",
+   "jewel_fourth_upper",
+   "jewel_escape_lower",
+   "jewel_escape_upper",
+   "jewel_pallet_lower",
+   "jewel_pallet_upper"
+  ],
+  "fixings": [
+   "screw_barrel_bridge_1",
+   "screw_barrel_bridge_2",
+   "screw_barrel_bridge_3",
+   "screw_train_bridge_1",
+   "screw_train_bridge_2",
+   "screw_balance_cock",
+   "screw_pallet_bridge_1",
+   "screw_pallet_bridge_2",
+   "screw_crown_wheel",
+   "screw_ratchet_wheel",
+   "screw_click",
+   "screw_setting_lever",
+   "screw_jumper",
+   "screw_dial_1",
+   "screw_dial_2",
+   "pin_pallet_bridge_1",
+   "pin_pallet_bridge_2",
+   "pin_barrel_bridge_1",
+   "pin_barrel_bridge_2",
+   "pin_train_bridge_1",
+   "pin_train_bridge_2",
+   "pin_balance_cock_1",
+   "pin_balance_cock_2"
+  ],
+  "bench": []
+ },
+ "blow": {
+  "motion": -26,
+  "keyless": -15,
+  "plate": 0,
+  "escapement": 9,
+  "pallet": 9,
+  "train": 16,
+  "barrel": 16,
+  "balance": 30,
+  "hairspring": 36,
+  "jewels": 5,
+  "train_bridges": 24,
+  "barrel_bridge": 24,
+  "shock": 44,
+  "winding": 33,
+  "fixings": 40,
+  "bench": -60
+ },
+ "parts": {
+  "escape_wheel": {
+   "owner": "escapement",
+   "lo": [
+    -13.8285,
+    -7.5363,
+    -0.9925
+   ],
+   "hi": [
+    -7.5862,
+    -1.2719,
+    -0.8625
+   ],
+   "origin": [
+    -10.679,
+    -4.398,
+    -0.9275
+   ],
+   "moves": "escape",
+   "located": "seat on the pinion",
+   "held": "riveted on the escape pinion"
+  },
+  "pallet_fork": {
+   "owner": "escapement",
+   "lo": [
+    -10.1041,
+    -9.9653,
+    -1.0375
+   ],
+   "hi": [
+    -4.5375,
+    -5.1302,
+    -0.8175
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -0.9275
+   ],
+   "moves": "lever",
+   "located": "arbor seat",
+   "held": "pressed on the pallet arbor"
+  },
+  "pallet_stone_entry": {
+   "owner": "escapement",
+   "lo": [
+    -7.8019,
+    -5.8429,
+    -1.0975
+   ],
+   "hi": [
+    -6.4632,
+    -5.0326,
+    -0.7575
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -0.9275
+   ],
+   "moves": "lever",
+   "located": "slot of the fork",
+   "held": "shellac in its slot"
+  },
+  "pallet_stone_exit": {
+   "owner": "escapement",
+   "lo": [
+    -9.9948,
+    -8.6582,
+    -1.0975
+   ],
+   "hi": [
+    -9.5291,
+    -7.2655,
+    -0.7575
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -0.9275
+   ],
+   "moves": "lever",
+   "located": "slot of the fork",
+   "held": "shellac in its slot"
+  },
+  "guard_pin": {
+   "owner": "escapement",
+   "lo": [
+    -5.6755,
+    -9.7656,
+    -1.1875
+   ],
+   "hi": [
+    -4.6816,
+    -8.8582,
+    -0.8175
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -1.0025
+   ],
+   "moves": "lever",
+   "located": "hole behind the notch",
+   "held": "pressed in the fork"
+  },
+  "pallet_arbor": {
+   "owner": "escapement",
+   "lo": [
+    -8.2804,
+    -7.1108,
+    -1.97
+   ],
+   "hi": [
+    -7.6804,
+    -6.5108,
+    -0.22
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -1.095
+   ],
+   "moves": "lever",
+   "located": "pivots",
+   "held": "between two jewels"
+  },
+  "centre_wheel": {
+   "owner": "train",
+   "lo": [
+    -6.2027,
+    -6.2027,
+    0.907
+   ],
+   "hi": [
+    6.2027,
+    6.2027,
+    1.137
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    1.022
+   ],
+   "moves": "centre",
+   "located": "",
+   "held": "riveted on the centre pinion"
+  },
+  "third_wheel": {
+   "owner": "train",
+   "lo": [
+    -10.554,
+    -1.893,
+    -1.222
+   ],
+   "hi": [
+    -2.02,
+    6.641,
+    -0.927
+   ],
+   "origin": [
+    -6.287,
+    2.374,
+    -1.0745
+   ],
+   "moves": "third",
+   "located": "",
+   "held": "riveted on the third pinion"
+  },
+  "fourth_wheel": {
+   "owner": "train",
+   "lo": [
+    -14.4215,
+    -4.1683,
+    -0.123
+   ],
+   "hi": [
+    -6.0765,
+    4.1683,
+    0.173
+   ],
+   "origin": [
+    -10.249,
+    0.0,
+    0.025
+   ],
+   "moves": "fourth",
+   "located": "",
+   "held": "riveted on the fourth pinion"
+  },
+  "centre_pinion": {
+   "owner": "train",
+   "lo": [
+    -1.2345,
+    -1.2345,
+    -3.333
+   ],
+   "hi": [
+    1.2345,
+    1.2345,
+    1.957
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    -0.688
+   ],
+   "moves": "centre",
+   "located": "pivots in jewels",
+   "held": "runs between two jewels"
+  },
+  "third_pinion": {
+   "owner": "train",
+   "lo": [
+    -7.0872,
+    1.5501,
+    -2.005
+   ],
+   "hi": [
+    -5.4868,
+    3.1979,
+    1.705
+   ],
+   "origin": [
+    -6.287,
+    2.374,
+    -0.15
+   ],
+   "moves": "third",
+   "located": "pivots in jewels",
+   "held": "runs between two jewels"
+  },
+  "fourth_pinion": {
+   "owner": "train",
+   "lo": [
+    -10.8524,
+    -0.6034,
+    -2.895
+   ],
+   "hi": [
+    -9.6456,
+    0.6034,
+    1.704
+   ],
+   "origin": [
+    -10.249,
+    0.0,
+    -0.5955
+   ],
+   "moves": "fourth",
+   "located": "pivots in jewels",
+   "held": "runs between two jewels"
+  },
+  "escape_pinion": {
+   "owner": "escapement",
+   "lo": [
+    -11.1379,
+    -4.8356,
+    -1.847
+   ],
+   "hi": [
+    -10.2382,
+    -3.938,
+    1.543
+   ],
+   "origin": [
+    -10.679,
+    -4.398,
+    -0.152
+   ],
+   "moves": "escape",
+   "located": "pivots in jewels",
+   "held": "runs between two jewels"
+  },
+  "barrel": {
+   "owner": "barrel",
+   "lo": [
+    -4.1762,
+    -0.3002,
+    -1.79
+   ],
+   "hi": [
+    13.1622,
+    17.0382,
+    0.487
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    -0.6515
+   ],
+   "moves": "barrel",
+   "located": "arbor",
+   "held": "on the barrel arbor, between plate and barrel bridge"
+  },
+  "barrel_cover": {
+   "owner": "barrel",
+   "lo": [
+    -3.007,
+    0.869,
+    0.272
+   ],
+   "hi": [
+    11.9763,
+    15.869,
+    0.58
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    0.426
+   ],
+   "moves": "barrel",
+   "located": "recess in the drum",
+   "held": "snap in the undercut of the drum"
+  },
+  "barrel_arbor": {
+   "owner": "barrel",
+   "lo": [
+    2.343,
+    6.219,
+    -2.22
+   ],
+   "hi": [
+    6.643,
+    10.519,
+    1.698
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    -0.261
+   ],
+   "moves": "winding",
+   "located": "bearings",
+   "held": "between plate and barrel bridge"
+  },
+  "mainspring": {
+   "owner": "barrel",
+   "lo": [
+    -2.7971,
+    1.2063,
+    -1.303
+   ],
+   "hi": [
+    11.6981,
+    15.6166,
+    0.197
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    -0.553
+   ],
+   "moves": "mainspring",
+   "located": "barrel bore",
+   "held": "hooked on the arbor, slipping no: hooked in the drum"
+  },
+  "main_plate": {
+   "owner": "plate",
+   "lo": [
+    -18.618,
+    -18.6023,
+    -2.25
+   ],
+   "hi": [
+    18.6023,
+    18.6021,
+    0.0
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "the datum of the movement",
+   "held": "two casing screws hold it in the case"
+  },
+  "barrel_bridge": {
+   "owner": "barrel_bridge",
+   "lo": [
+    -9.7804,
+    -10.4584,
+    -0.0
+   ],
+   "hi": [
+    18.1505,
+    18.1511,
+    1.95
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "two steady pins",
+   "held": "three screws"
+  },
+  "train_bridge": {
+   "owner": "train_bridges",
+   "lo": [
+    -18.1476,
+    -12.1258,
+    0.0
+   ],
+   "hi": [
+    -3.5993,
+    12.0967,
+    1.95
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "two steady pins",
+   "held": "two screws"
+  },
+  "pallet_bridge": {
+   "owner": "train_bridges",
+   "lo": [
+    -9.7435,
+    -15.6109,
+    -0.916
+   ],
+   "hi": [
+    1.2061,
+    -4.6165,
+    -0.216
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "two steady pins",
+   "held": "two screws"
+  },
+  "balance_cock": {
+   "owner": "train_bridges",
+   "lo": [
+    -6.6895,
+    -18.1544,
+    0.0
+   ],
+   "hi": [
+    11.8827,
+    -7.7106,
+    1.95
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "two steady pins",
+   "held": "one screw"
+  },
+  "jewel_centre_lower": {
+   "owner": "jewels",
+   "lo": [
+    -1.0,
+    -1.0,
+    -1.15
+   ],
+   "hi": [
+    1.0,
+    1.0,
+    -0.7
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    -0.925
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_centre_upper": {
+   "owner": "jewels",
+   "lo": [
+    -1.1,
+    -1.1,
+    1.3
+   ],
+   "hi": [
+    1.1,
+    1.1,
+    1.75
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    1.525
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_third_lower": {
+   "owner": "jewels",
+   "lo": [
+    -6.887,
+    1.774,
+    -1.95
+   ],
+   "hi": [
+    -5.687,
+    2.974,
+    -1.65
+   ],
+   "origin": [
+    -6.287,
+    2.374,
+    -1.8
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_third_upper": {
+   "owner": "jewels",
+   "lo": [
+    -7.287,
+    1.374,
+    1.35
+   ],
+   "hi": [
+    -5.287,
+    3.374,
+    1.71
+   ],
+   "origin": [
+    -6.287,
+    2.374,
+    1.53
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_fourth_lower": {
+   "owner": "jewels",
+   "lo": [
+    -10.849,
+    -0.6,
+    -1.95
+   ],
+   "hi": [
+    -9.649,
+    0.6,
+    -1.65
+   ],
+   "origin": [
+    -10.249,
+    0.0,
+    -1.8
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_fourth_upper": {
+   "owner": "jewels",
+   "lo": [
+    -11.249,
+    -1.0,
+    1.35
+   ],
+   "hi": [
+    -9.249,
+    1.0,
+    1.71
+   ],
+   "origin": [
+    -10.249,
+    0.0,
+    1.53
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_escape_lower": {
+   "owner": "jewels",
+   "lo": [
+    -11.179,
+    -4.898,
+    -1.9
+   ],
+   "hi": [
+    -10.179,
+    -3.898,
+    -1.65
+   ],
+   "origin": [
+    -10.679,
+    -4.398,
+    -1.775
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_escape_upper": {
+   "owner": "jewels",
+   "lo": [
+    -11.579,
+    -5.298,
+    1.35
+   ],
+   "hi": [
+    -9.779,
+    -3.498,
+    1.71
+   ],
+   "origin": [
+    -10.679,
+    -4.398,
+    1.53
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_pallet_lower": {
+   "owner": "jewels",
+   "lo": [
+    -8.4804,
+    -7.3108,
+    -1.96
+   ],
+   "hi": [
+    -7.4804,
+    -6.3108,
+    -1.71
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -1.835
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_pallet_upper": {
+   "owner": "jewels",
+   "lo": [
+    -8.4804,
+    -7.3108,
+    -0.48
+   ],
+   "hi": [
+    -7.4804,
+    -6.3108,
+    -0.23
+   ],
+   "origin": [
+    -7.9804,
+    -6.8108,
+    -0.355
+   ],
+   "moves": "fixed",
+   "located": "reamed bore",
+   "held": "friction, 10 um press"
+  },
+  "jewel_balance_hole_lower": {
+   "owner": "shock",
+   "lo": [
+    -4.7403,
+    -10.5602,
+    -1.8
+   ],
+   "hi": [
+    -3.8403,
+    -9.6602,
+    -1.63
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -1.715
+   ],
+   "moves": "fixed",
+   "located": "setting",
+   "held": "pressed in the setting"
+  },
+  "jewel_balance_cap_lower": {
+   "owner": "shock",
+   "lo": [
+    -4.9303,
+    -10.7502,
+    -2.04
+   ],
+   "hi": [
+    -3.6503,
+    -9.4702,
+    -1.804
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -1.922
+   ],
+   "moves": "fixed",
+   "located": "setting",
+   "held": "lyre spring"
+  },
+  "shock_setting_lower": {
+   "owner": "shock",
+   "lo": [
+    -5.1903,
+    -11.0102,
+    -2.03
+   ],
+   "hi": [
+    -3.3903,
+    -9.2102,
+    -1.63
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -1.83
+   ],
+   "moves": "fixed",
+   "located": "cone in the block",
+   "held": "lyre spring"
+  },
+  "shock_block_lower": {
+   "owner": "shock",
+   "lo": [
+    -5.5403,
+    -11.3602,
+    -2.25
+   ],
+   "hi": [
+    -3.0403,
+    -8.8602,
+    -1.4
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -1.825
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "incabloc_spring_lower": {
+   "owner": "shock",
+   "lo": [
+    -5.1407,
+    -11.2102,
+    -2.115
+   ],
+   "hi": [
+    -3.4407,
+    -9.2758,
+    -2.045
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -2.08
+   ],
+   "moves": "fixed",
+   "located": "slots of the block",
+   "held": "hinged in the block"
+  },
+  "jewel_balance_hole_upper": {
+   "owner": "shock",
+   "lo": [
+    -4.7403,
+    -10.5602,
+    1.63
+   ],
+   "hi": [
+    -3.8403,
+    -9.6602,
+    1.8
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.715
+   ],
+   "moves": "fixed",
+   "located": "setting",
+   "held": "pressed in the setting"
+  },
+  "jewel_balance_cap_upper": {
+   "owner": "shock",
+   "lo": [
+    -4.9303,
+    -10.7502,
+    1.804
+   ],
+   "hi": [
+    -3.6503,
+    -9.4702,
+    2.04
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.922
+   ],
+   "moves": "fixed",
+   "located": "setting",
+   "held": "lyre spring"
+  },
+  "shock_setting_upper": {
+   "owner": "shock",
+   "lo": [
+    -5.1903,
+    -11.0102,
+    1.63
+   ],
+   "hi": [
+    -3.3903,
+    -9.2102,
+    2.03
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.83
+   ],
+   "moves": "fixed",
+   "located": "cone in the block",
+   "held": "lyre spring"
+  },
+  "shock_block_upper": {
+   "owner": "shock",
+   "lo": [
+    -6.6153,
+    -12.4352,
+    0.665
+   ],
+   "hi": [
+    -1.9653,
+    -7.7852,
+    2.25
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.4575
+   ],
+   "moves": "fixed",
+   "located": "cock bore",
+   "held": "pressed in the cock"
+  },
+  "incabloc_spring_upper": {
+   "owner": "shock",
+   "lo": [
+    -5.1398,
+    -10.9446,
+    2.045
+   ],
+   "hi": [
+    -3.4398,
+    -9.0102,
+    2.115
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    2.08
+   ],
+   "moves": "fixed",
+   "located": "slots of the block",
+   "held": "hinged in the block"
+  },
+  "balance_staff": {
+   "owner": "balance",
+   "lo": [
+    -5.0103,
+    -10.8302,
+    -1.785
+   ],
+   "hi": [
+    -3.5703,
+    -9.3902,
+    1.785
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -0.0
+   ],
+   "moves": "balance",
+   "located": "pivots in hole jewels",
+   "held": "between two sprung jewel sets"
+  },
+  "roller_table": {
+   "owner": "balance",
+   "lo": [
+    -5.9207,
+    -11.7406,
+    -1.2
+   ],
+   "hi": [
+    -2.6599,
+    -8.4798,
+    -0.2
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -0.7
+   ],
+   "moves": "balance",
+   "located": "staff seat",
+   "held": "pressed on the staff"
+  },
+  "impulse_jewel": {
+   "owner": "balance",
+   "lo": [
+    -5.3141,
+    -9.6301,
+    -1.0575
+   ],
+   "hi": [
+    -4.8562,
+    -9.1603,
+    -0.21
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    -0.6338
+   ],
+   "moves": "balance",
+   "located": "D hole in the table",
+   "held": "shellac in the roller table"
+  },
+  "collet": {
+   "owner": "hairspring",
+   "lo": [
+    -4.9903,
+    -10.8102,
+    0.17
+   ],
+   "hi": [
+    -3.5909,
+    -9.4102,
+    0.59
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.38
+   ],
+   "moves": "balance",
+   "located": "staff",
+   "held": "friction on the staff"
+  },
+  "balance_wheel": {
+   "owner": "balance",
+   "lo": [
+    -11.2903,
+    -17.1102,
+    -0.15
+   ],
+   "hi": [
+    2.7097,
+    -3.1102,
+    0.53
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.19
+   ],
+   "moves": "balance",
+   "located": "staff seat",
+   "held": "riveted on the staff"
+  },
+  "hairspring": {
+   "owner": "hairspring",
+   "lo": [
+    -8.5628,
+    -13.7462,
+    0.35
+   ],
+   "hi": [
+    -0.5959,
+    -5.9424,
+    0.55
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.45
+   ],
+   "moves": "hairspring",
+   "located": "between the regulator pins",
+   "held": "collet inside, stud outside"
+  },
+  "regulator_pin_holder": {
+   "owner": "hairspring",
+   "lo": [
+    -8.6789,
+    -12.6765,
+    1.28
+   ],
+   "hi": [
+    -1.7298,
+    -6.7048,
+    1.48
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.38
+   ],
+   "moves": "regulator",
+   "located": "groove of the block",
+   "held": "spring grip on the Incabloc block"
+  },
+  "stud_holder": {
+   "owner": "hairspring",
+   "lo": [
+    -8.529,
+    -12.6755,
+    1.06
+   ],
+   "hi": [
+    -1.5831,
+    -7.5762,
+    1.26
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.16
+   ],
+   "moves": "regulator",
+   "located": "groove of the block",
+   "held": "spring grip on the Incabloc block"
+  },
+  "regulator_index": {
+   "owner": "hairspring",
+   "lo": [
+    -6.6646,
+    -14.0006,
+    1.5
+   ],
+   "hi": [
+    1.3807,
+    -7.7305,
+    2.169
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.8345
+   ],
+   "moves": "regulator",
+   "located": "groove of the block",
+   "held": "spring grip on the Incabloc block"
+  },
+  "hairspring_stud": {
+   "owner": "hairspring",
+   "lo": [
+    -8.4898,
+    -12.1478,
+    0.3
+   ],
+   "hi": [
+    -7.8858,
+    -11.462,
+    1.38
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.84
+   ],
+   "moves": "regulator",
+   "located": "fork of the stud holder",
+   "held": "clipped in the stud holder"
+  },
+  "regulator_key": {
+   "owner": "hairspring",
+   "lo": [
+    -8.0286,
+    -7.9121,
+    1.16
+   ],
+   "hi": [
+    -7.4286,
+    -7.3121,
+    1.58
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    1.37
+   ],
+   "moves": "regulator",
+   "located": "slot of the arm",
+   "held": "spring fit in the regulator arm"
+  },
+  "regulator_pin_1": {
+   "owner": "hairspring",
+   "lo": [
+    -7.7193,
+    -7.7397,
+    0.27
+   ],
+   "hi": [
+    -7.5793,
+    -7.5997,
+    1.16
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.715
+   ],
+   "moves": "regulator",
+   "located": "the key",
+   "held": "one piece with the key"
+  },
+  "regulator_pin_2": {
+   "owner": "hairspring",
+   "lo": [
+    -7.8779,
+    -7.6245,
+    0.27
+   ],
+   "hi": [
+    -7.7379,
+    -7.4845,
+    1.16
+   ],
+   "origin": [
+    -4.2903,
+    -10.1102,
+    0.715
+   ],
+   "moves": "regulator",
+   "located": "the key",
+   "held": "one piece with the key"
+  },
+  "cannon_pinion": {
+   "owner": "motion",
+   "lo": [
+    -1.4293,
+    -1.4293,
+    -4.05
+   ],
+   "hi": [
+    1.4293,
+    1.4293,
+    -1.4
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    -2.725
+   ],
+   "moves": "motion_cannon",
+   "located": "centre arbor",
+   "held": "friction on the centre arbor"
+  },
+  "minute_wheel": {
+   "owner": "motion",
+   "lo": [
+    -1.5896,
+    -8.5286,
+    -2.21
+   ],
+   "hi": [
+    6.5376,
+    -0.4014,
+    -1.36
+   ],
+   "origin": [
+    2.474,
+    -4.465,
+    -1.785
+   ],
+   "moves": "motion_minute",
+   "located": "its post",
+   "held": "under the jumper plate"
+  },
+  "minute_wheel_post": {
+   "owner": "plate",
+   "lo": [
+    2.0794,
+    -4.8596,
+    -2.24
+   ],
+   "hi": [
+    2.8686,
+    -4.0704,
+    -0.7
+   ],
+   "origin": [
+    2.474,
+    -4.465,
+    -1.47
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "hour_wheel": {
+   "owner": "motion",
+   "lo": [
+    -4.3184,
+    -4.3184,
+    -3.55
+   ],
+   "hi": [
+    4.3184,
+    4.3184,
+    -1.9
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    -2.725
+   ],
+   "moves": "motion_hour",
+   "located": "cannon pinion pipe",
+   "held": "dial washer and dial"
+  },
+  "winding_stem": {
+   "owner": "keyless",
+   "lo": [
+    8.5831,
+    -0.7,
+    -1.1
+   ],
+   "hi": [
+    22.65,
+    0.7,
+    0.3
+   ],
+   "origin": [
+    8.5831,
+    0.0,
+    -0.4
+   ],
+   "moves": "stem",
+   "located": "bore in plate and bridge",
+   "held": "setting lever in its groove"
+  },
+  "crown": {
+   "owner": "keyless",
+   "lo": [
+    20.35,
+    -3.2451,
+    -3.6451
+   ],
+   "hi": [
+    24.03,
+    3.2451,
+    2.8451
+   ],
+   "origin": [
+    20.35,
+    0.0,
+    -0.4
+   ],
+   "moves": "stem",
+   "located": "stem thread",
+   "held": "screwed on the stem"
+  },
+  "winding_pinion": {
+   "owner": "keyless",
+   "lo": [
+    14.75,
+    -1.6998,
+    -2.0705
+   ],
+   "hi": [
+    15.989,
+    1.6884,
+    1.3058
+   ],
+   "origin": [
+    15.1,
+    0.0,
+    -0.4
+   ],
+   "moves": "winding_pinion",
+   "located": "round part of the stem",
+   "held": "between plate and bridge"
+  },
+  "sliding_pinion": {
+   "owner": "keyless",
+   "lo": [
+    12.292,
+    -1.19,
+    -1.59
+   ],
+   "hi": [
+    15.001,
+    1.19,
+    0.79
+   ],
+   "origin": [
+    12.292,
+    0.0,
+    -0.4
+   ],
+   "moves": "sliding_pinion",
+   "located": "square of the stem",
+   "held": "yoke in its groove"
+  },
+  "setting_lever": {
+   "owner": "keyless",
+   "lo": [
+    13.3091,
+    -0.395,
+    -2.193
+   ],
+   "hi": [
+    17.8359,
+    5.8198,
+    -0.84
+   ],
+   "origin": [
+    16.9868,
+    2.188,
+    -1.5165
+   ],
+   "moves": "setting_lever",
+   "located": "screw stud",
+   "held": "setting lever screw"
+  },
+  "yoke": {
+   "owner": "keyless",
+   "lo": [
+    11.9389,
+    -9.8065,
+    -1.7715
+   ],
+   "hi": [
+    14.8387,
+    3.0929,
+    -1.2215
+   ],
+   "origin": [
+    13.389,
+    -8.3568,
+    -1.4965
+   ],
+   "moves": "yoke",
+   "located": "its post",
+   "held": "under the jumper plate"
+  },
+  "yoke_post": {
+   "owner": "plate",
+   "lo": [
+    12.689,
+    -9.0568,
+    -2.23
+   ],
+   "hi": [
+    14.089,
+    -7.6568,
+    -0.55
+   ],
+   "origin": [
+    13.389,
+    -8.3568,
+    -1.39
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "yoke_spring": {
+   "owner": "keyless",
+   "lo": [
+    8.2847,
+    -10.2435,
+    -1.7465
+   ],
+   "hi": [
+    12.4252,
+    -2.1057,
+    -1.2465
+   ],
+   "origin": [
+    10.5805,
+    -6.5636,
+    -1.4965
+   ],
+   "moves": "fixed",
+   "located": "sink wall",
+   "held": "its own tension in the sink"
+  },
+  "setting_lever_jumper": {
+   "owner": "keyless",
+   "lo": [
+    2.8415,
+    -10.5491,
+    -2.175
+   ],
+   "hi": [
+    15.7537,
+    6.303,
+    -1.795
+   ],
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "moves": "fixed",
+   "located": "two posts",
+   "held": "one screw"
+  },
+  "setting_wheel_1": {
+   "owner": "keyless",
+   "lo": [
+    8.0528,
+    -1.9292,
+    -1.7635
+   ],
+   "hi": [
+    11.9112,
+    1.9292,
+    -1.2635
+   ],
+   "origin": [
+    9.982,
+    0.0,
+    -1.5135
+   ],
+   "moves": "setting_wheel_1",
+   "located": "its post",
+   "held": "under the jumper plate"
+  },
+  "setting_wheel_post_1": {
+   "owner": "plate",
+   "lo": [
+    9.28,
+    -0.702,
+    -2.24
+   ],
+   "hi": [
+    10.684,
+    0.702,
+    -0.95
+   ],
+   "origin": [
+    9.982,
+    0.0,
+    -1.595
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "setting_wheel_2": {
+   "owner": "keyless",
+   "lo": [
+    5.7137,
+    -4.4333,
+    -1.7635
+   ],
+   "hi": [
+    9.6003,
+    -0.5467,
+    -1.2635
+   ],
+   "origin": [
+    7.657,
+    -2.49,
+    -1.5135
+   ],
+   "moves": "setting_wheel_2",
+   "located": "its post",
+   "held": "under the jumper plate"
+  },
+  "setting_wheel_post_2": {
+   "owner": "plate",
+   "lo": [
+    6.955,
+    -3.192,
+    -1.785
+   ],
+   "hi": [
+    8.359,
+    -1.788,
+    -0.95
+   ],
+   "origin": [
+    7.657,
+    -2.49,
+    -1.3675
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "crown_wheel": {
+   "owner": "winding",
+   "lo": [
+    6.751,
+    -4.3967,
+    0.95
+   ],
+   "hi": [
+    15.5356,
+    4.3926,
+    1.95
+   ],
+   "origin": [
+    11.15,
+    0.0,
+    1.45
+   ],
+   "moves": "crown_wheel",
+   "located": "crown wheel core",
+   "held": "crown wheel screw, left hand thread"
+  },
+  "crown_wheel_core": {
+   "owner": "winding",
+   "lo": [
+    9.96,
+    -1.19,
+    0.92
+   ],
+   "hi": [
+    12.34,
+    1.19,
+    1.72
+   ],
+   "origin": [
+    11.15,
+    0.0,
+    1.32
+   ],
+   "moves": "fixed",
+   "located": "boss on the bridge",
+   "held": "under the crown wheel screw"
+  },
+  "ratchet_wheel": {
+   "owner": "winding",
+   "lo": [
+    -2.3245,
+    1.5515,
+    1.38
+   ],
+   "hi": [
+    11.3105,
+    15.1865,
+    1.88
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    1.63
+   ],
+   "moves": "winding",
+   "located": "square of the barrel arbor",
+   "held": "ratchet screw"
+  },
+  "click": {
+   "owner": "winding",
+   "lo": [
+    -5.3116,
+    10.7642,
+    1.38
+   ],
+   "hi": [
+    -0.4895,
+    14.747,
+    1.8
+   ],
+   "origin": [
+    -2.812,
+    12.308,
+    1.59
+   ],
+   "moves": "click",
+   "located": "boss on the bridge",
+   "held": "click screw"
+  },
+  "click_spring": {
+   "owner": "winding",
+   "lo": [
+    -5.0225,
+    10.1938,
+    0.98
+   ],
+   "hi": [
+    -0.6136,
+    14.5173,
+    1.18
+   ],
+   "origin": [
+    -2.812,
+    12.308,
+    1.08
+   ],
+   "moves": "click_spring",
+   "located": "round the boss",
+   "held": "one end in the bridge, one on the click"
+  },
+  "screw_barrel_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    13.5471,
+    5.8994,
+    -1.04
+   ],
+   "hi": [
+    15.4471,
+    7.7994,
+    1.93
+   ],
+   "origin": [
+    14.4971,
+    6.8494,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_barrel_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    -8.7506,
+    10.7501,
+    -1.04
+   ],
+   "hi": [
+    -6.8506,
+    12.6501,
+    1.93
+   ],
+   "origin": [
+    -7.8006,
+    11.7001,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_barrel_bridge_3": {
+   "owner": "fixings",
+   "lo": [
+    10.5464,
+    -8.9474,
+    -1.04
+   ],
+   "hi": [
+    12.4464,
+    -7.0474,
+    1.93
+   ],
+   "origin": [
+    11.4964,
+    -7.9974,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_train_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    -13.798,
+    7.2688,
+    -1.04
+   ],
+   "hi": [
+    -11.898,
+    9.1688,
+    1.93
+   ],
+   "origin": [
+    -12.848,
+    8.2188,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_train_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    -15.4681,
+    -8.1488,
+    -1.04
+   ],
+   "hi": [
+    -13.5681,
+    -6.2488,
+    1.93
+   ],
+   "origin": [
+    -14.5181,
+    -7.1988,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_balance_cock": {
+   "owner": "fixings",
+   "lo": [
+    2.5215,
+    -16.2961,
+    -1.04
+   ],
+   "hi": [
+    4.4215,
+    -14.3961,
+    1.93
+   ],
+   "origin": [
+    3.4715,
+    -15.3461,
+    0.445
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_pallet_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    -2.7311,
+    -7.6772,
+    -1.606
+   ],
+   "hi": [
+    -1.1311,
+    -6.0772,
+    -0.226
+   ],
+   "origin": [
+    -1.9311,
+    -6.8772,
+    -0.916
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_pallet_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    -8.0494,
+    -13.6175,
+    -1.606
+   ],
+   "hi": [
+    -6.4494,
+    -12.0175,
+    -0.226
+   ],
+   "origin": [
+    -7.2494,
+    -12.8175,
+    -0.916
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10"
+  },
+  "screw_crown_wheel": {
+   "owner": "fixings",
+   "lo": [
+    9.55,
+    -1.6,
+    0.872
+   ],
+   "hi": [
+    12.75,
+    1.6,
+    2.072
+   ],
+   "origin": [
+    11.15,
+    0.0,
+    1.472
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.10 left"
+  },
+  "screw_ratchet_wheel": {
+   "owner": "fixings",
+   "lo": [
+    2.893,
+    6.769,
+    0.322
+   ],
+   "hi": [
+    6.093,
+    9.969,
+    2.112
+   ],
+   "origin": [
+    4.493,
+    8.369,
+    1.217
+   ],
+   "moves": "winding",
+   "located": "its hole",
+   "held": "thread S 1.00"
+  },
+  "screw_click": {
+   "owner": "fixings",
+   "lo": [
+    -3.912,
+    11.208,
+    0.622
+   ],
+   "hi": [
+    -1.712,
+    13.408,
+    2.142
+   ],
+   "origin": [
+    -2.812,
+    12.308,
+    1.382
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread 0.65 as drawn"
+  },
+  "screw_setting_lever": {
+   "owner": "fixings",
+   "lo": [
+    16.1977,
+    1.4015,
+    -2.082
+   ],
+   "hi": [
+    17.7967,
+    3.0005,
+    1.797
+   ],
+   "origin": [
+    16.9972,
+    2.201,
+    -0.1425
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.00"
+  },
+  "screw_jumper": {
+   "owner": "fixings",
+   "lo": [
+    7.6226,
+    -6.3994,
+    -2.206
+   ],
+   "hi": [
+    9.203,
+    -4.7994,
+    -0.207
+   ],
+   "origin": [
+    8.4128,
+    -5.5994,
+    -1.2065
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 1.00"
+  },
+  "screw_dial_1": {
+   "owner": "fixings",
+   "lo": [
+    9.8242,
+    -11.8842,
+    -1.43
+   ],
+   "hi": [
+    11.0242,
+    -10.6842,
+    -0.25
+   ],
+   "origin": [
+    10.4242,
+    -11.2842,
+    -0.84
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 0.60"
+  },
+  "screw_dial_2": {
+   "owner": "fixings",
+   "lo": [
+    -11.4028,
+    10.5691,
+    -1.43
+   ],
+   "hi": [
+    -10.2028,
+    11.7691,
+    -0.25
+   ],
+   "origin": [
+    -10.8028,
+    11.1691,
+    -0.84
+   ],
+   "moves": "fixed",
+   "located": "its hole",
+   "held": "thread S 0.60"
+  },
+  "pin_pallet_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    -8.7789,
+    -11.2465,
+    -1.75
+   ],
+   "hi": [
+    -7.7789,
+    -10.2465,
+    -0.236
+   ],
+   "origin": [
+    -8.2789,
+    -10.7465,
+    -0.993
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "pin_pallet_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    -4.6079,
+    -6.5815,
+    -1.75
+   ],
+   "hi": [
+    -3.6079,
+    -5.5815,
+    -0.236
+   ],
+   "origin": [
+    -4.1079,
+    -6.0815,
+    -0.993
+   ],
+   "moves": "fixed",
+   "located": "plate bore",
+   "held": "pressed in the plate"
+  },
+  "pin_barrel_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    -7.499,
+    14.498,
+    -1.1
+   ],
+   "hi": [
+    -6.499,
+    15.498,
+    0.9
+   ],
+   "origin": [
+    -6.999,
+    14.998,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  },
+  "pin_barrel_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    14.498,
+    -7.499,
+    -1.1
+   ],
+   "hi": [
+    15.498,
+    -6.499,
+    0.9
+   ],
+   "origin": [
+    14.998,
+    -6.999,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  },
+  "pin_train_bridge_1": {
+   "owner": "fixings",
+   "lo": [
+    -14.098,
+    -10.999,
+    -1.1
+   ],
+   "hi": [
+    -13.098,
+    -9.999,
+    0.9
+   ],
+   "origin": [
+    -13.598,
+    -10.499,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  },
+  "pin_train_bridge_2": {
+   "owner": "fixings",
+   "lo": [
+    -11.998,
+    5.499,
+    -1.1
+   ],
+   "hi": [
+    -10.998,
+    6.499,
+    0.9
+   ],
+   "origin": [
+    -11.498,
+    5.999,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  },
+  "pin_balance_cock_1": {
+   "owner": "fixings",
+   "lo": [
+    0.2,
+    -17.298,
+    -1.1
+   ],
+   "hi": [
+    1.2,
+    -16.298,
+    0.9
+   ],
+   "origin": [
+    0.7,
+    -16.798,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  },
+  "pin_balance_cock_2": {
+   "owner": "fixings",
+   "lo": [
+    7.819,
+    -14.499,
+    -1.1
+   ],
+   "hi": [
+    8.819,
+    -13.499,
+    0.9
+   ],
+   "origin": [
+    8.319,
+    -13.999,
+    -0.1
+   ],
+   "moves": "fixed",
+   "located": "bore of the bridge, slides in the plate",
+   "held": "pressed in the bridge"
+  }
+ }
+}

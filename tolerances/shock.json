@@ -1,0 +1,195 @@
+{
+ "swing_before": 329.4590451309608,
+ "by_hand": {
+  "push_mN": 2.140363366445556,
+  "holding_Nm": 0.0000011708294882719106,
+  "lifts_off_at_g": 12.964417240149913,
+  "fork_mm_off_centre": 0.7111319779003252
+ },
+ "rows": [
+  {
+   "ms": 0.35,
+   "pin_works_from_g": 64.03462458753785,
+   "pin_dir": 90,
+   "shut_out_without_pin_from_g": 115.22981007559213,
+   "without_dir": 90,
+   "broken_with_pin_from_g": null
+  },
+  {
+   "ms": 1,
+   "pin_works_from_g": 29.83457777057559,
+   "pin_dir": 90,
+   "shut_out_without_pin_from_g": 47.73532443292094,
+   "without_dir": 90,
+   "broken_with_pin_from_g": 1441.1518807585599
+  },
+  {
+   "ms": 3,
+   "pin_works_from_g": 18.646611106609743,
+   "pin_dir": 90,
+   "shut_out_without_pin_from_g": 23.586304696111828,
+   "without_dir": 90,
+   "broken_with_pin_from_g": null
+  },
+  {
+   "ms": 10,
+   "pin_works_from_g": 13.107200000000004,
+   "pin_dir": 90,
+   "shut_out_without_pin_from_g": 16.579442298943597,
+   "without_dir": 90,
+   "broken_with_pin_from_g": null
+  },
+  {
+   "ms": 30,
+   "pin_works_from_g": 13.900324027537925,
+   "pin_dir": 90,
+   "shut_out_without_pin_from_g": 14.741440435069892,
+   "without_dir": 90,
+   "broken_with_pin_from_g": null
+  }
+ ],
+ "round": [
+  {
+   "from_the_arm_deg": 0,
+   "pin_works_from_g": null
+  },
+  {
+   "from_the_arm_deg": 45,
+   "pin_works_from_g": 20.97152000000001
+  },
+  {
+   "from_the_arm_deg": 90,
+   "pin_works_from_g": 13.107200000000004
+  },
+  {
+   "from_the_arm_deg": 135,
+   "pin_works_from_g": 16.579442298943597
+  },
+  {
+   "from_the_arm_deg": 180,
+   "pin_works_from_g": 129.59696819868142
+  },
+  {
+   "from_the_arm_deg": 225,
+   "pin_works_from_g": 25.013525229506968
+  },
+  {
+   "from_the_arm_deg": 270,
+   "pin_works_from_g": 19.774928008832006
+  },
+  {
+   "from_the_arm_deg": 315,
+   "pin_works_from_g": 31.639884814131207
+  }
+ ],
+ "known": [
+  {
+   "what": "tennis forehand at the wrist",
+   "g": 26,
+   "ms": 10,
+   "tried": 16,
+   "pin_worked": 7,
+   "broken_with_pin": 0,
+   "broken_without_pin": 6,
+   "swing_after": [
+    326.6846595005818,
+    329.18777625029867
+   ],
+   "src": "Sensors 25, 2025, 4569: 26 +/- 12 g; length assumed"
+  },
+  {
+   "what": "ISO 1413 hammer",
+   "g": 3100,
+   "ms": 0.35,
+   "tried": 16,
+   "pin_worked": 5,
+   "broken_with_pin": 0,
+   "broken_without_pin": 4,
+   "swing_after": [
+    314.8982139777876,
+    334.69647522685534
+   ],
+   "src": "one metre on to wood"
+  },
+  {
+   "what": "one metre, Incabloc",
+   "g": 5000,
+   "ms": 0.35,
+   "tried": 16,
+   "pin_worked": 0,
+   "broken_with_pin": 0,
+   "broken_without_pin": 0,
+   "swing_after": [
+    328.46398587711076,
+    329.04477444284885
+   ],
+   "src": "incabloc.ch"
+  }
+ ],
+ "turn": [
+  {
+   "case_rad_s": -20,
+   "swing_after": [
+    263.95072152954975,
+    340.3404866485815
+   ],
+   "strikes_back_of_fork": 4
+  },
+  {
+   "case_rad_s": -15,
+   "swing_after": [
+    279.7168630478025,
+    340.22710872849007
+   ],
+   "strikes_back_of_fork": 3
+  },
+  {
+   "case_rad_s": -10,
+   "swing_after": [
+    295.6445094814664,
+    340.4951268988952
+   ],
+   "strikes_back_of_fork": 3
+  },
+  {
+   "case_rad_s": -5,
+   "swing_after": [
+    311.709167578454,
+    340.2265785339669
+   ],
+   "strikes_back_of_fork": 2
+  },
+  {
+   "case_rad_s": 5,
+   "swing_after": [
+    311.47089703883074,
+    340.2819589543303
+   ],
+   "strikes_back_of_fork": 2
+  },
+  {
+   "case_rad_s": 10,
+   "swing_after": [
+    295.3996326050389,
+    340.5034514522961
+   ],
+   "strikes_back_of_fork": 3
+  },
+  {
+   "case_rad_s": 15,
+   "swing_after": [
+    279.46446839088657,
+    340.33098914291065
+   ],
+   "strikes_back_of_fork": 3
+  },
+  {
+   "case_rad_s": 20,
+   "swing_after": [
+    263.68968948325653,
+    340.364421041485
+   ],
+   "strikes_back_of_fork": 4
+  }
+ ]
+}

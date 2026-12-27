@@ -1,0 +1,258 @@
+{
+ "as_it_is": {
+  "swing": 329.5,
+  "rate": -3,
+  "printed": 300,
+  "beat_error_ms": 0.03,
+  "broken": null
+ },
+ "pump_out_the_air": [
+  {
+   "pressure_hPa": 500,
+   "swing": 334.1,
+   "rate": 4,
+   "printed": 304,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "pressure_hPa": 100,
+   "swing": 340.9,
+   "rate": 9.9,
+   "printed": 310,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "pressure_hPa": 10,
+   "swing": 342.1,
+   "rate": 354.3,
+   "printed": 311,
+   "beat_error_ms": 0.73,
+   "broken": "rebanking"
+  }
+ ],
+ "pull_the_guard_pin_and_knock": {
+  "with_pin": {
+   "broken": null,
+   "dead_after_s": null,
+   "swing": 324,
+   "guard_pin_touches": 5
+  },
+  "without": {
+   "broken": "overbanked",
+   "dead_after_s": 0.15,
+   "swing": null,
+   "guard_pin_touches": 0
+  }
+ },
+ "cut_the_horns_and_knock": {
+  "broken": null,
+  "dead_after_s": null,
+  "swing": 324,
+  "guard_pin_touches": 5
+ },
+ "heavy_spot_then_weaker_spring": [
+  {
+   "springStrength": 1,
+   "six_up": {
+    "swing": 278.6,
+    "rate": 3.5,
+    "printed": 256,
+    "beat_error_ms": 0,
+    "broken": null
+   },
+   "twelve_up": {
+    "swing": 278.5,
+    "rate": -22.3,
+    "printed": 256,
+    "beat_error_ms": 0.01,
+    "broken": null
+   }
+  },
+  {
+   "springStrength": 0.55,
+   "six_up": {
+    "swing": 193.2,
+    "rate": -33.7,
+    "printed": 178,
+    "beat_error_ms": 0.07,
+    "broken": null
+   },
+   "twelve_up": {
+    "swing": 193.1,
+    "rate": -7.8,
+    "printed": 178,
+    "beat_error_ms": 0.06,
+    "broken": null
+   }
+  }
+ ],
+ "age_the_oil": [
+  {
+   "oilYears": 0,
+   "swing": 329.5,
+   "rate": -3,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "oilYears": 10,
+   "swing": 292.7,
+   "rate": -7.2,
+   "printed": 268,
+   "beat_error_ms": 0.01,
+   "broken": null
+  },
+  {
+   "oilYears": 20,
+   "swing": 205,
+   "rate": -24.8,
+   "printed": 190,
+   "beat_error_ms": 0.04,
+   "broken": null
+  }
+ ],
+ "bend_the_hairspring_and_put_it_back": {
+  "before": {
+   "swing": 329.5,
+   "rate": -3.03
+  },
+  "bent": {
+   "swing": 329,
+   "rate": 5.7
+  },
+  "put_back": {
+   "swing": 329.5,
+   "rate": -3.03
+  }
+ },
+ "fit_the_spring_of_2010": {
+  "springStrength": 1.102,
+  "swing": 342.1,
+  "rate": 690.8,
+  "printed": 312,
+  "beat_error_ms": 0.5,
+  "broken": "rebanking"
+ },
+ "hang_it_up": {
+  "lying": {
+   "swing": 329.5,
+   "rate": -3,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  "hanging": {
+   "swing": 278.6,
+   "rate": -8.5,
+   "printed": 256,
+   "beat_error_ms": 0.02,
+   "broken": null
+  }
+ },
+ "take_out_the_fork": {
+  "start": 321.6,
+  "half_after_s": 27,
+  "tenth_after_s": 79
+ },
+ "warm_it": [
+  {
+   "temperature": 8,
+   "swing": 329,
+   "rate": -3.2,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "temperature": 23,
+   "swing": 329.2,
+   "rate": -3.1,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "temperature": 38,
+   "swing": 326.7,
+   "rate": -3.3,
+   "printed": 298,
+   "beat_error_ms": 0.03,
+   "broken": null
+  }
+ ],
+ "let_it_run_down": [
+  {
+   "windTurns": 0.25,
+   "swing": 65.6,
+   "rate": -112.2,
+   "printed": 59,
+   "beat_error_ms": 0.01,
+   "broken": null
+  },
+  {
+   "windTurns": 0.5,
+   "swing": 142.3,
+   "rate": -31.6,
+   "printed": 129,
+   "beat_error_ms": 0.01,
+   "broken": null
+  },
+  {
+   "windTurns": 1,
+   "swing": 201.8,
+   "rate": -14.1,
+   "printed": 184,
+   "beat_error_ms": 0,
+   "broken": null
+  }
+ ],
+ "lay_it_down": {
+  "from": 278.6,
+  "at": {
+   "10_s": 302.1,
+   "20_s": 314.7,
+   "30_s": 321.5,
+   "60_s": 328.1,
+   "90_s": 329.2,
+   "120_s": 329.4,
+   "180_s": 329.4,
+   "300_s": 329.4
+  }
+ },
+ "turn_the_stud_one_degree": {
+  "swing": 329.5,
+  "rate": -3,
+  "printed": 300,
+  "beat_error_ms": 0.42,
+  "broken": null
+ },
+ "turn_the_index_one_degree": [
+  {
+   "indexDeg": -1,
+   "swing": 329.5,
+   "rate": -17.3,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "indexDeg": 0,
+   "swing": 329.5,
+   "rate": -3,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  },
+  {
+   "indexDeg": 1,
+   "swing": 329.4,
+   "rate": 11.3,
+   "printed": 300,
+   "beat_error_ms": 0.03,
+   "broken": null
+  }
+ ]
+}

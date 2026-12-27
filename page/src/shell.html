@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Fall into a tick</title><meta name="description" content="Fall into a running watch until one tick takes a minute.">
+<style>/*FONTS*/
+:root{--paper:#e9e3d2;--ink:#221e2c;--strip:100px;--bar:32px;--bone:#efe9da}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d0c0b;color:var(--bone);font:16px/1.35 Routed,monospace;-webkit-user-select:none;user-select:none;overscroll-behavior:none}
+#stage{position:fixed;inset:0 0 calc(var(--strip) + var(--bar) + env(safe-area-inset-bottom)) 0;overflow:hidden;touch-action:none;cursor:grab}
+#stage.on-part{cursor:pointer}
+#poster img{position:absolute;display:block;top:0;height:100%;width:auto;left:50%;transform:translateX(-50%)}
+@media (max-aspect-ratio:1/1){#poster img{left:0;width:100%;height:auto;top:50%;transform:translateY(-50%)}}
+#poster img[style]{transform:none}
+#zoom{position:absolute;inset:0;transform-origin:62% 68%}
+#gl{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
+#gl.live{opacity:1}
+#deep{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+#lines{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+#lines path{fill:none;stroke:var(--bone);stroke-width:1;stroke-linecap:round;filter:drop-shadow(0 0 2px #000)}
+.name{position:absolute;left:0;top:0;pointer-events:none;max-width:min(230px,56vw);text-shadow:0 0 1px #000,0 0 5px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.85);opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.name.show{opacity:1;visibility:visible;transition:opacity .35s}
+.name b{font-weight:400;display:block;font-size:17px;letter-spacing:.02em}
+.name i{font-style:italic;display:block;font-size:14px;line-height:1.3;opacity:.92}
+.name.left{text-align:right}
+#say{position:absolute;left:24px;top:calc(22px + env(safe-area-inset-top));white-space:nowrap;pointer-events:none;font-size:18px;letter-spacing:.015em;text-shadow:0 0 1px #000,0 0 6px rgba(0,0,0,.95),0 0 18px rgba(0,0,0,.9);transition:opacity .6s}
+#lines .run{stroke:#ffd27a;stroke-width:2;filter:drop-shadow(0 0 5px #ff9d2e)}#lines .lead{stroke-dasharray:1 4}#lines .spark{fill:#fff3d0}#lines .halo{fill:#ffb347;filter:blur(4px)}#lines circle{opacity:0}
+.ladder{position:absolute;left:20px;top:calc(20px + env(safe-area-inset-top));opacity:0;pointer-events:none;text-shadow:0 0 1px #000,0 0 5px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.85)}.ladder p{margin:0 0 7px;opacity:0;width:max-content}.ladder b{font-weight:400;display:block;width:max-content;font-size:15px}.ladder i{display:block;font-size:12.5px;opacity:.8}
+#where{position:absolute;left:0;right:0;z-index:3;top:calc(-1 * var(--bar));height:var(--bar);line-height:calc(var(--bar) + 1px);padding:0 14px;white-space:nowrap;overflow:hidden;font-size:clamp(12px,3.75vw,15px);letter-spacing:.01em;color:#e8dfc6;background:linear-gradient(180deg,#2b2a28,#1a1918 14%,#141312 86%,#060505);box-shadow:0 1px 0 #45423c inset,0 -6px 16px rgba(0,0,0,.55)}
+#machine{position:fixed;left:0;right:0;bottom:0;height:calc(var(--strip) + env(safe-area-inset-bottom));touch-action:none;cursor:ns-resize;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#tape{position:absolute;left:0;top:0;width:100%;height:var(--strip);display:block;background:var(--paper)}
+#machine::before{content:"";position:absolute;inset:0 0 auto 0;height:var(--strip);pointer-events:none;z-index:1;background:linear-gradient(90deg,rgba(40,26,10,.30),rgba(40,26,10,0) 7%,rgba(255,255,255,.0) 80%,rgba(255,255,255,.20) 93%,rgba(20,12,6,.42) 99%),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 3%,rgba(0,0,0,0) 88%,rgba(40,26,10,.16))}
+#head{position:absolute;right:0;top:-7px;width:13px;height:calc(var(--strip) + 14px);z-index:2;background:linear-gradient(90deg,#1b1b1c,#8d9092 18%,#e8eaea 32%,#6f7274 46%,#2b2c2d 70%,#0f0f10);border-radius:2px 0 0 2px;box-shadow:-3px 0 5px rgba(20,12,6,.5)}
+#roll{position:absolute;left:0;right:0;top:var(--strip);height:calc(100dvh - var(--strip) - var(--bar));background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain;padding:26px max(20px,calc(50vw - 330px)) 60px;font-size:16px;line-height:1.5;-webkit-user-select:text;user-select:text;touch-action:pan-y;visibility:hidden;cursor:auto}
+#machine.pulled{transform:translateY(calc(-1 * (100dvh - var(--strip) - var(--bar))))}
+#machine.pulled #roll,#machine.moving #roll{visibility:visible}
+#roll h2{font-weight:400;font-size:21px;margin:30px 0 6px;letter-spacing:.01em}#roll h2:first-child{margin-top:0}
+#roll p{margin:0 0 10px}#roll .sum{font-size:21px;line-height:1.35}#roll a{color:inherit}
+#roll h3{font-weight:400;font-size:17px;margin:26px 0 2px;display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(34,30,44,.35);padding-top:9px}#roll .two{display:flex;justify-content:space-between;gap:16px;margin:0}.rule{display:block;width:100%;height:26px;margin:2px 0 8px;overflow:visible}.rule path{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.55}.rule .mod{stroke-width:3;opacity:1}.rule .mea{stroke-width:1.5;opacity:1}.rule .err{stroke-width:5;opacity:.22}#roll .src{font-size:13px;opacity:.75;overflow-wrap:anywhere}
+#roll table{border-collapse:collapse;width:100%;margin:6px 0 14px;font-variant-numeric:tabular-nums}
+#roll td,#roll th{font-weight:400;text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid rgba(34,30,44,.22);vertical-align:top}
+@media (min-width:900px){:root{--strip:116px;--bar:38px}#say{font-size:21px}.name b{font-size:19px}.name i{font-size:15.5px}#where{font-size:17px;padding:0 28px}}
+@media (prefers-reduced-motion:reduce){#machine{transition:none}}
+</style></head><body>
+<main id="stage" tabindex="0" aria-label="A running watch movement on its bench. Arrow down falls into it, arrow up rises, left and right turn it, t rolls it over."><div id="zoom"><!--POSTER--><canvas id="beat" aria-hidden="true"></canvas></div><canvas id="gl"></canvas><canvas id="deep" aria-hidden="true"></canvas><div id="say"></div></main><svg id="lines" aria-hidden="true"></svg>
+<section id="machine" aria-label="Timing machine paper. Pull up to read the record."><div id="where" role="status">Your eye is 250 mm away. A second takes a second.</div><canvas id="tape"></canvas><div id="head"></div><div id="roll"></div></section>
+<!--GEO--><script>/*DATA*/</script><script type="module">/*MAIN*/</script></body></html>

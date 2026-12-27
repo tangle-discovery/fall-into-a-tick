@@ -1,0 +1,62 @@
+// The finishes of page/src/materials.js for Blender Cycles, as one closure. Same patterns, same numbers; Cycles does the
+// averaging that the page does by hand. Object space is mm. TABLE is filled in by render/finish.py from the page's own film model.
+#define LERP(a, b, t) mix(a, b, t)
+float h1(float x, float y) { return noise("hash", x + .5, y + .5); }
+float vn(float x, float y) { return noise("snoise", point(x, y, 7.3)); }
+float grain(float u, float v, float f, float st) { float n = vn(u * f, v * f / st); return n * (.6 + 1.8 * n * n); }
+
+shader finish(
+  int Top = 0, int Wall = 0, color F0 = .6, float A = .05, float S = .03, float Lo = 8, float Hi = 900, float Bevel = 1,
+  point Centre = 0, float Radius = 5, float Seed = 0, float O1 = 0, float O2 = 0, float O3 = 0, float O4 = 0, float Film = 0, float Fine = 40,
+  output closure color BSDF = 0)
+{
+  point p = transform("object", P); normal N0 = normalize(transform("object", N)); vector Vo = -normalize(transform("object", I));
+  float qx = p[0] - Centre[0], qy = p[1] - Centre[1], R = hypot(qx, qy), th = atan2(qy, qx), up = fabs(N0[2]);
+  vector er = R > 1e-5 ? vector(qx / R, qy / R, 0) : vector(1, 0, 0), et = vector(-er[1], er[0], 0);
+  float face = smoothstep(.90, .985, up), side = 1 - smoothstep(.12, .4, up), bev = clamp(1 - face - side, 0, 1);
+  vector t = vector(1, 0, 0); float st = 0, sb = 0, at = A, ab = A, dark = 1, film = Film; float un = S * sqrt(max(log2(Hi / Fine), 0));   // marks too fine to see go into the lobe
+  if (face > .5) {
+    ab = hypot(A, 1.41 * un);
+    if (Top == 1) {
+      float w = O1, ca = cos(O2), sa = sin(O2), gx = ca * p[0] + sa * p[1], gy = -sa * p[0] + ca * p[1], x = gx / w + Seed * 7, i = floor(x), u = (x - i - .5) * w, y = gy + h1(i, 3) * 3;
+      float Rw = w * .92, off = u + w * .30, ry = sqrt(max(Rw * Rw - off * off, .02)), rx = off / Rw, rz = ry / Rw, pitch = .105, ph = (y - ry) / pitch, j = floor(ph), f = ph - j, h = h1(j, i), h2 = h1(j, i + 40);
+      float saw = (f - .5) * (.8 + .7 * h), lip = smoothstep(.86, .97, f) * (1 - smoothstep(.97, 1, f)), gs = .19 * saw - .22 * lip * h2 + .05 * (h2 - .5);
+      float gtx = -rz, gty = rx, hol = .120 * (2 * u / w + .30); sb = -gs + grain(ph * pitch, atan2(off, ry) * Rw, 22, 26) * S * 2 + grain(ph * pitch, atan2(off, ry) * Rw, 47, 26) * S * 2;
+      t = vector(ca * gtx - sa * gty, sa * gtx + ca * gty, 0); st += -hol * gtx; sb += -hol * (-rx); dark *= 1 - .4 * smoothstep(.480, .5, fabs(u) / w) - .5 * lip * (.4 + .6 * h);
+    } else if (Top == 2) {
+      float D = O1, best = -1, cx = 0, cy = 0, bx = 0, by = 0, gx = floor(p[0] / D), gy = floor(p[1] / D);
+      for (int yy = 1; yy >= -1; yy--) for (int xx = 1; xx >= -1; xx--) if (best < 0) { float ix = gx + xx, iy = gy + yy, kx = (ix + .5 + (h1(ix, iy) - .5) * .1) * D, ky = (iy + .5 + (h1(ix + 31, iy) - .5) * .1) * D; if (fabs(fmod(iy, 2)) > .5) kx += D * .5;
+        if (hypot(p[0] - kx, p[1] - ky) < D * .8) { best = 1; cx = kx; cy = ky; bx = ix; by = iy; } }
+      float kx = p[0] - cx, ky = p[1] - cy, r = hypot(kx, ky) + 1e-4; t = vector(-ky / r, kx / r, 0); sb += grain(r, atan2(ky, kx) * r, 30, 40) * S * 2 + grain(r, atan2(ky, kx) * r, 71, 40) * S * 2 - .012 * r / D - .05 * smoothstep(.70, .79, r / D);
+      st += (h1(bx + 9, by) - .5) * .035; sb += (h1(bx + 19, by) - .5) * .035; dark *= 1 - .22 * smoothstep(.74, .8, r / D);
+    } else if (Top == 3) {
+      float rn = R / Radius, inr = rn < O3, an = rn > O4 ? O2 : O1; vector d = er * cos(an) + et * sin(an); float us = (th - log(max(R, .01)) * tan(an)) * Radius * .6;
+      t = inr > .5 ? d : et; sb += inr > .5 ? (grain(us, R, 4, 60) + grain(us, R, 9, 60) + grain(us, R, 21, 60)) * S * 1.9 : (grain(R, th * R, 14, 70) + grain(R, th * R, 33, 70)) * S * 1.6;
+      if (Fine > 60) { float q = th * R; for (float f = 53; f < Fine; f *= 2.37) sb += grain(q, R, f, 40) * S * .9; }      // seen from a fifth of a millimetre: the strokes of the lap one by one
+      float lip = (rn - O3) * Radius, e = .28 * exp(-lip * lip / .0012); vector bb = vector(-t[1], t[0], 0); st += e * dot(er, t); sb += e * dot(er, bb);
+    } else if (Top == 4) { t = et; sb += (grain(R, th * R, 9, 60) + grain(R, th * R, 23, 60)) * S * 1.8 + grain(R, Seed * 9, 4, 1e4) * S * .7;
+    } else if (Top == 5) { float ca = cos(O2), sa = sin(O2), u = -sa * p[0] + ca * p[1], v = ca * p[0] + sa * p[1]; t = vector(ca, sa, 0); sb += (grain(u, v, 9, 50) + grain(u, v, 23, 50)) * S * 1.8;
+    } else if (Top == 6) { at = ab = hypot(A, .12); float pit = smoothstep(.35, .7, vn(p[0] * 55, p[1] * 55)); dark *= 1 - .45 * pit; st += vn(p[0] * 38, p[1] * 38) * .10; sb += vn(p[0] * 38 + 9, p[1] * 38) * .10;
+    } else { at = ab = hypot(A, un); st += vn(p[0] * 3, p[1] * 3) * S * 2; sb += grain(p[0] * .92 - p[1] * .39, p[0] * .39 + p[1] * .92, 14, 300) * S * 2;
+      if (Film > 0) { st += -.115 * qx / Radius + (h1(Seed * 917, 3) - .5) * .16; sb += -.115 * qy / Radius + (h1(Seed * 917, 5) - .5) * .16; } }
+  } else {
+    vector T1 = normalize(cross(vector(0, 0, 1), vector(N0)));
+    if (side > bev) {
+      if (Wall == 0) { t = vector(0, 0, 1); at = .09; ab = .16; sb = (vn((p[0] * .83 + p[1] * .56) * 9, p[2] * .1) + vn((p[0] * .83 + p[1] * .56) * 27, p[2] * .3)) * .10; }
+      else if (Wall == 2) { t = T1; at = .10; ab = .14; float hz = p[2] / .055 + (qx + qy) * .9; sb = (hz - floor(hz) - .5) * .22; }
+      else { t = T1; at = A; ab = hypot(A, un); sb = (grain(p[2], th * Radius, 18, 200) + grain(p[2], th * Radius, 43, 200)) * S * (Wall == 3 ? .6 : 1.6); }
+    } else { t = T1; at = ab = LERP(A, .022, Bevel) + .012; sb = grain(p[2] * 1.4 + R * .3, p[0] * T1[0] + p[1] * T1[1], 9, 150) * .012; }
+  }
+  float cl = vn(p[0] * .37 + Seed * 31, p[1] * .37) * .6 + vn(p[0] * 1.9 + 7, p[1] * 1.9) * .4; color f0 = F0 * color(1 + .03 * cl, 1 + .004 * cl, 1 - .045 * cl);
+  vector tt = normalize(t - vector(N0) * dot(t, N0)), b = cross(vector(N0), tt); normal nO = normalize(N0 - tt * st - b * sb);
+  if (dot(nO, Vo) < .05) nO = normalize(vector(nO) + Vo * (.06 - dot(nO, Vo)));
+  if (Film > 0) {
+    float T[33] = {TABLE_R}, G[33] = {TABLE_G}, B[33] = {TABLE_B};
+    float rim = smoothstep(.55, 1.05, R / Radius); film += 13 * (vn(p[0] * 3.1 + Seed * 50, p[1] * 3.1) * .35 + vn(p[0] * 11, p[1] * 11) * .15 - rim * rim * 1.15 + .35 * face) - bev * 12;
+    float k = clamp(film / 4, 0, 31.99); int i = (int)k; float f = k - i; f0 = color(LERP(T[i], T[i + 1], f), LERP(G[i], G[i + 1], f), LERP(B[i], B[i + 1], f));
+    float y = f0[0] * .21 + f0[1] * .71 + f0[2] * .08; f0 = LERP(f0, color(y), .13) + .006;
+  }
+  float c5 = pow(1 - max(dot(nO, Vo), 0), 5); color C = (f0 + (1 - f0) * c5) * dark;
+  normal nW = normalize(transform("object", "common", nO)); vector tW = normalize(transform("object", "common", tt)); tW = normalize(tW - vector(nW) * dot(tW, nW));
+  BSDF = C * microfacet("ggx", nW, tW, max(at, .008), max(ab, .008), 0.0, 0);
+}

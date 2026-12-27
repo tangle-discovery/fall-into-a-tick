@@ -1,0 +1,75 @@
+{
+  "train_bridge": [
+    {"q": "does", "say": "Three pivots must find my three holes at the same moment, the thinnest 0.13 millimetres thick.", "tag": "published", "src": "FHF/Unitas sheet UT 6.1, 1981"},
+    {"q": "fails", "say": "If one pivot stands beside its hole when the screws go down, the screws break it.", "tag": "published", "src": "chrononautix.com, ETA 2824-2 overhaul"},
+    {"q": "shape", "say": "One plate once caught every pivot at the same time. About 1770 Lepine cut it into bridges.", "tag": "published", "src": "Fondation de la Haute Horlogerie, Jean-Antoine Lepine"},
+    {"q": "made", "say": "By a first rough sum I would ring near 9,500 hertz off the watch. The barrel bridge rings three times lower.", "tag": "calculated", "src": "analysis/fe/README.md"}
+  ],
+  "train_bridge_ink": [
+    {"q": "made", "say": "O. A graver leaves leaning walls, so I am wider at the top than at the floor.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "train_bridge_ink_2": [
+    {"q": "does", "say": "P. I lie a hundredth of a millimetre below the face, so a thumb cannot rub me out.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "train_bridge_ink_3": [
+    {"q": "made", "say": "E. On the factory's bridge there is nothing at all here.", "tag": "published", "src": "ETA CT 6497-1 2016 p14"}
+  ],
+  "train_bridge_ink_4": [
+    {"q": "does", "say": "N. OPEN means you may copy this watch, bridges and all.", "tag": "published", "src": "LICENSE-MIT, LICENSE-APACHE"}
+  ],
+  "train_bridge_ink_5": [
+    {"q": "made", "say": "6. Turn me round and I am the 9, with the same lacquer to a millionth of a cubic millimetre.", "tag": "calculated", "src": "build/crew/train_bridges.json"}
+  ],
+  "train_bridge_ink_6": [
+    {"q": "does", "say": "4. The calibre number names the place of the seconds: 6497 opposite the crown, 6498 a quarter turn away.", "tag": "published", "src": "FHF/Unitas sheet, 1981"}
+  ],
+  "train_bridge_ink_7": [
+    {"q": "made", "say": "9. I am the 6 again, upside down. One drawing did for both.", "tag": "calculated", "src": "build/crew/train_bridges.json"}
+  ],
+  "train_bridge_ink_8": [
+    {"q": "learned", "say": "7. My younger brother, the 6497-2, beats 21,600 an hour. This one beats 18,000.", "tag": "published", "src": "ETA CT 6497-1 2016 p1; ETA IH 6497-2 2020"}
+  ],
+  "train_bridge_ink_9": [
+    {"q": "shape", "say": "N again, but smaller: 0.66 millimetres high, against 0.93 for the one above me.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "train_bridge_ink_10": [
+    {"q": "shape", "say": "o. I am a third of a millimetre high, the smallest letter on the bridge.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "train_bridge_ink_11": [
+    {"q": "shape", "say": "The line under the o. Less than a thousandth of a cubic millimetre of lacquer.", "tag": "calculated", "src": "build/crew/train_bridges.json"}
+  ],
+  "train_bridge_ink_12": [
+    {"q": "learned", "say": "1. Number one of a watch nobody has built yet.", "tag": "published", "src": "README.md"}
+  ],
+  "cock_ink": [
+    {"q": "does", "say": "From me to the next line is one and a half degrees: about twenty seconds a day.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 12"}
+  ],
+  "cock_ink_lines_2": [
+    {"q": "shape", "say": "Every fourth line is longer. From one long line to the next, the watch changes by well over a minute a day.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 12"}
+  ],
+  "cock_ink_lines_3": [
+    {"q": "does", "say": "The longest line only marks the middle. It does not promise that the watch keeps time there.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "cock_ink_plus": [
+    {"q": "does", "say": "Push the pointer my way and the hairspring gets shorter, so the watch gains.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "cock_ink_A": [
+    {"q": "does", "say": "A for avance, faster. I am French because the trade was, and I sit beside the plus.", "tag": "guess", "src": "crew/parts/train_bridges.py"}
+  ],
+  "cock_ink_minus": [
+    {"q": "does", "say": "Push the pointer my way and more of the hairspring swings, so the watch loses.", "tag": "calculated", "src": "crew/parts/train_bridges.py"}
+  ],
+  "cock_ink_R": [
+    {"q": "does", "say": "R for retard, slower. The plus and the minus are for those who have no French.", "tag": "guess", "src": "crew/parts/train_bridges.py"}
+  ],
+  "balance_cock": [
+    {"q": "does", "say": "I hold the balance by one end only, and my free arm nods 5,500 times a second when struck.", "tag": "calculated", "src": "analysis/fe/README.md"},
+    {"q": "shape", "say": "One screw presses me down. Take away my two pins and I would swing round it.", "tag": "published", "src": "Hasluck, Watch Jobber's Handybook, 1889, p130, Steady Pins"},
+    {"q": "fails", "say": "Marks hammered under my foot mean somebody wanted a different height and did not look at the pivots first.", "tag": "published", "src": "Schultz 1924, section 847, p344"}
+  ],
+  "pallet_bridge": [
+    {"q": "shape", "say": "Half my thickness is milled away from below. The fork swings in that hollow.", "tag": "measured", "src": "movement.yaml, stack.pallet_bridge_relief"},
+    {"q": "fails", "say": "Never lift me with the spring still wound. Take the lever out like that and something may break.", "tag": "published", "src": "horlogerie-suisse.com, Unitas 6497 teardown, p1"},
+    {"q": "made", "say": "I am the only bridge whose pins stay behind in the plate when you lift it.", "tag": "measured", "src": "build/crew/fixings.json"}
+  ]
+}

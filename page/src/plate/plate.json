@@ -1,0 +1,26 @@
+{
+ "portrait": {
+  "plate": "portrait.webp",
+  "size": [
+   780,
+   1800
+  ],
+  "view": [
+   780,
+   1800
+  ],
+  "layers": []
+ },
+ "landscape": {
+  "plate": "landscape.webp",
+  "size": [
+   1400,
+   560
+  ],
+  "view": [
+   1400,
+   560
+  ],
+  "layers": []
+ }
+}

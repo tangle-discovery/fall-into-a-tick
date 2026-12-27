@@ -1,0 +1,34 @@
+{
+  "centre_wheel": [
+    {"q": "does", "say": "I turn once an hour. The minute hand is only my shadow on the other side.", "tag": "calculated", "src": "analysis/hand.md, section 1"},
+    {"q": "fails", "say": "If I stand crooked, the minute hand scrapes the glass and leaves fine circles of rust on it, for years.", "tag": "published", "src": "Schultz 1924, sections 281 and 282, p123"},
+    {"q": "shape", "say": "Six tenths of me is cut away. My teeth push with 37 grams, and that needs no full disc.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 11; analysis/wear/README.md, 0.36 N"}
+  ],
+  "third_wheel": [
+    {"q": "does", "say": "Seven and a half minutes a turn. What hand would want me? I carry none.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 3"},
+    {"q": "fails", "say": "The watch has stopped. You open it to look, and it runs. My teeth were hanging on the barrel's.", "tag": "published", "src": "Schultz 1924, sections 292 and 293, p127"},
+    {"q": "fails", "say": "Never oil my teeth. Dust stays in the oil and makes grinding paste.", "tag": "published", "src": "BHI, Practical Lubrication, 2025, p19"}
+  ],
+  "fourth_wheel": [
+    {"q": "does", "say": "One minute a turn. Of the whole train, only the centre wheel and I carry a hand.", "tag": "calculated", "src": "analysis/hand.md, section 1"},
+    {"q": "shape", "say": "Half of me is cut away, because I must start and stop 432,000 times a day.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 11"},
+    {"q": "shape", "say": "My tooth meets the last pinion 11 degrees too early and pushes into it. No meeting in the train is rougher.", "tag": "calculated", "src": "analysis/train/README.md, first touch 11.5 deg"}
+  ],
+  "centre_pinion": [
+    {"q": "does", "say": "One tooth of the barrel leans on my leaf with the weight of 240 grams.", "tag": "calculated", "src": "analysis/train/README.md, 2.34 N"},
+    {"q": "fails", "say": "Once a pivot of mine is worn into grooves, a file alone will not do. It must first be turned flat.", "tag": "published", "src": "Schultz 1924, section 559, p228"},
+    {"q": "learned", "say": "In 1865 Charles Fogg put my like on a screw thread. If the mainspring broke, the pinion unscrewed and the train lived.", "tag": "published", "src": "US patent 46,343, 14 February 1865"},
+    {"q": "fails", "say": "Pull the cannon pinion off crooked, and you bend my long end or snap it.", "tag": "published", "src": "horlogerie-suisse.com, Unitas 6497 teardown, p5"},
+    {"q": "learned", "say": "Does the glass press on my tip? Dab me with oily rouge, close the case, and look for the red spot.", "tag": "published", "src": "Fritts, The Watch Adjuster's Manual, 1894, p12"}
+  ],
+  "third_pinion": [
+    {"q": "fails", "say": "Seiko Epson says it in a patent: the third wheel's lower pivot wears extremely easily.", "tag": "published", "src": "US 8,167,481 B2, 2012"},
+    {"q": "shape", "say": "With ten leaves I meet each tooth almost exactly in line. Fewer leaves, and the push begins with a scrape.", "tag": "calculated", "src": "analysis/train/README.md, first touch 2.8 deg"},
+    {"q": "fails", "say": "In very flat watches I stood out below the plate. Screw the dial on, and I jammed.", "tag": "published", "src": "Schultz 1924, section 565, p231"}
+  ],
+  "fourth_pinion": [
+    {"q": "fails", "say": "My long pivot sticks out below the plate to carry the seconds hand. Grip the movement there and it snaps.", "tag": "published", "src": "watch-movements.eu, ST3600, 2 March 2016"},
+    {"q": "fails", "say": "A seconds hand fitted too tight bends me when it is pulled off. It should sit close, not hard.", "tag": "published", "src": "Fritts, The Watch Adjuster's Manual, 1894, p146"},
+    {"q": "fails", "say": "The train stops dead and the balance swings on? Look between my leaves for grit, clear as glass.", "tag": "published", "src": "Watch Cleaning and Repairing, Cassell, p133"}
+  ]
+}

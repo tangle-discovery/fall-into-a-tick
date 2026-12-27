@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.web/
+/build/tmp/
+look/
+/look*/
+*.blend1
+page/bench/out.js
+.venv/
+build/crew/

@@ -1,0 +1,18 @@
+# Where the power goes, as others have measured or calculated it. Read 2026-12-24. kind says which.
+what,low,high,unit,kind,watch,source,note
+quality factor of a balance and hairspring,300,300,,measured,not named,"Thalmann and Henein, Design of a flexure rotational time base with varying inertia, EPFL, https://infoscience.epfl.ch/server/api/core/bitstreams/09819488-eac4-4c4f-a9c2-0b5fb6f505e5/content , which cites Cartier 2012",in air
+the same in 99.8 percent vacuum,450,450,,measured,Cartier ID Two,same,"so air takes 1 - 300/450 = about a third of the loss, if nothing else changed"
+quality factor of ordinary watches,150,300,,stated,general,"Witschi, Testing methods for mechanical watches, 2025, p30",
+"quality factor flat, 280 degrees",327,334,,measured,Rolex 3130,pivot_quality_factor.csv,
+"quality factor hanging, 280 degrees",253,253,,measured,Rolex 3130,pivot_quality_factor.csv,
+efficiency of a new double impulse escapement,30,30,percent,measured,a prototype with a double impulse,"Laesser and Henein, SSC study day, 16 September 2015, https://infoscience.epfl.ch/server/api/core/bitstreams/b5f85494-c434-4abe-bea3-c2d3211868fe/content","NOT a Swiss lever: 80 was expected, sliding lever friction blamed. Shows how far a measured value can fall below a computed one"
+efficiency of a Swiss lever escapement,40,40,percent,stated as the most,general,"Bulletin SSC 75, May 2014, IsoSpring, https://infoscience.epfl.ch/server/api/core/bitstreams/42b0ddb6-5519-477a-afee-d4ac8cb98b8d/content",
+efficiency of a Swiss lever escapement,43,43,percent,calculated,"standard, 4 Hz","US 20110149696 A1, https://patents.google.com/patent/US20110149696A1/en","the patent says the absolute value is hard to check, because the train is not known"
+efficiency of a Swiss lever escapement,36,36,percent,calculated from Nivarox curves,4 Hz textbook watch,"Eisenegger, quoted at https://www.rio-uhren.de/en/blog/2026/10/28/schweizer-ankerhemmung/",book not seen
+efficiency of the gear train,69,69,percent,calculated,the same textbook watch,same,bearings and teeth lose 31
+energy to the balance each beat,0.067,0.067,uJ,calculated,"the same textbook watch, 220 degrees, 4.8 uJ in the swing",same,
+"rate lost to the air, from vacuum to 714 mm of mercury",11.5,11.5,s/d,measured,"Nardin 10950, 50 mm, 2.5 Hz, bare aluminium disc 28.4 mg cm2, open space","C. A. Attinger, thesis, LSRH Neuchatel, table 48, quoted by My Horology Notebook",at 218 degrees; thesis not seen
+"rate against air pressure, pocket chronometer",0.01,0.02,s/d per mm of mercury,reported,general,forumamontres.forumactif.com/t18231,second hand
+touch of the lever on the balance,7.4,7.4,ms,calculated,"4 Hz, lift 52, 280 degrees","rio-uhren.de, part 3",6 percent of a beat
+after the drop the tooth bounces on the stone,2,2,times,seen at high speed,not named,"Roeseler, quoted at rio-uhren.de, part 3","also: the tooth meets the impulse face a third of its width in, and contact is lost for a moment at the change from stone to tooth"
+"unlocking, impulse and drop timed by high speed camera",not on file,,ms,,,"Rolland and others, Wear 376, 2017, https://www.sciencedirect.com/science/article/abs/pii/S004316481630833X","measured there; behind a wall, only the summary read"

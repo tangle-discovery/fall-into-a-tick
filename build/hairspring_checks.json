@@ -1,0 +1,209 @@
+{
+ "src": "computed",
+ "no pins": [
+  {
+   "swing": 20,
+   "stud": 3.5425,
+   "collet": 21.939,
+   "dir": -60.174
+  },
+  {
+   "swing": 100,
+   "stud": 3.5759,
+   "collet": 11.166,
+   "dir": -59.904
+  },
+  {
+   "swing": 130,
+   "stud": 3.5934,
+   "collet": 5.5503,
+   "dir": -59.555
+  },
+  {
+   "swing": 150,
+   "stud": 3.6048,
+   "collet": 2.07,
+   "dir": -58.705
+  },
+  {
+   "swing": 164,
+   "stud": 3.6124,
+   "collet": 0.093643,
+   "dir": 93.218
+  },
+  {
+   "swing": 180,
+   "stud": 3.6205,
+   "collet": 2.16,
+   "dir": 119.21
+  },
+  {
+   "swing": 220,
+   "stud": 3.6367,
+   "collet": 5.1686,
+   "dir": 120.33
+  },
+  {
+   "swing": 270,
+   "stud": 3.6468,
+   "collet": 4.5246,
+   "dir": 121.53
+  },
+  {
+   "swing": 300,
+   "stud": 3.6485,
+   "collet": 2.48,
+   "dir": 123.56
+  },
+  {
+   "swing": 330,
+   "stud": 3.6493,
+   "collet": 0.15451,
+   "dir": -148.26
+  }
+ ],
+ "pins as in movement.yaml": [
+  {
+   "swing": 20,
+   "stud": 3.153,
+   "collet": 21.685,
+   "dir": -60.3
+  },
+  {
+   "swing": 100,
+   "stud": 3.056,
+   "collet": 11.075,
+   "dir": -59.882
+  },
+  {
+   "swing": 130,
+   "stud": 3.033,
+   "collet": 5.5012,
+   "dir": -59.505
+  },
+  {
+   "swing": 150,
+   "stud": 3.0229,
+   "collet": 2.0471,
+   "dir": -58.553
+  },
+  {
+   "swing": 164,
+   "stud": 3.0177,
+   "collet": 0.10265,
+   "dir": 92.442
+  },
+  {
+   "swing": 180,
+   "stud": 3.0133,
+   "collet": 2.153,
+   "dir": 119.06
+  },
+  {
+   "swing": 220,
+   "stud": 3.0089,
+   "collet": 5.1447,
+   "dir": 120.26
+  },
+  {
+   "swing": 270,
+   "stud": 3.0134,
+   "collet": 4.5167,
+   "dir": 121.45
+  },
+  {
+   "swing": 300,
+   "stud": 3.0196,
+   "collet": 2.4938,
+   "dir": 123.39
+  },
+  {
+   "swing": 330,
+   "stud": 3.0275,
+   "collet": 0.15152,
+   "dir": -162.64
+  }
+ ],
+ "pins closed": [
+  {
+   "swing": 20,
+   "stud": 2.985,
+   "collet": 21.735,
+   "dir": -60.167
+  },
+  {
+   "swing": 100,
+   "stud": 2.9763,
+   "collet": 11.053,
+   "dir": -59.882
+  },
+  {
+   "swing": 130,
+   "stud": 2.9721,
+   "collet": 5.4842,
+   "dir": -59.5
+  },
+  {
+   "swing": 150,
+   "stud": 2.97,
+   "collet": 2.0328,
+   "dir": -58.531
+  },
+  {
+   "swing": 164,
+   "stud": 2.9692,
+   "collet": 0.11399,
+   "dir": 95.169
+  },
+  {
+   "swing": 180,
+   "stud": 2.969,
+   "collet": 2.1634,
+   "dir": 119.06
+  },
+  {
+   "swing": 220,
+   "stud": 2.9728,
+   "collet": 5.1503,
+   "dir": 120.26
+  },
+  {
+   "swing": 270,
+   "stud": 2.9846,
+   "collet": 4.5173,
+   "dir": 121.45
+  },
+  {
+   "swing": 300,
+   "stud": 2.9942,
+   "collet": 2.4925,
+   "dir": 123.4
+  },
+  {
+   "swing": 330,
+   "stud": 3.0049,
+   "collet": 0.15141,
+   "dir": -161.7
+  }
+ ],
+ "kleinlein": [
+  {
+   "play_um": 10,
+   "mean_loss": 22.254,
+   "gap_change": 3.4871,
+   "ratio": 0.1567
+  },
+  {
+   "play_um": 20,
+   "mean_loss": 44.6,
+   "gap_change": 7.0052,
+   "ratio": 0.15707
+  },
+  {
+   "play_um": 30,
+   "mean_loss": 66.923,
+   "gap_change": 10.529,
+   "ratio": 0.15733
+  }
+ ]
+}

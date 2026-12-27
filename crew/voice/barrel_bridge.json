@@ -1,0 +1,13 @@
+{
+  "barrel_bridge": [
+    {"q": "does", "say": "Seventeen jewels, and none for the hardest pushed hole: the barrel arbor turns in my bare metal, under 300 grams.", "tag": "calculated", "src": "analysis/wear/README.md, 2.95 N"},
+    {"q": "fails", "say": "A shiny spot on me, and a ring on the ratchet wheel: my hole has gone oval, and the barrel leans.", "tag": "published", "src": "omegaforums.net, Vintage cal. 861 power reserve, 25 June 2019"},
+    {"q": "learned", "say": "Omega's 861 has the same bare hole as me. One watchmaker finds at least half of them need a new bearing.", "tag": "published", "src": "omegaforums.net, Vintage cal. 861 power reserve, 25 June 2019"},
+    {"q": "learned", "say": "Repairers punched a number under a bridge's foot. The burr set the barrel straight, and nobody suspected the number.", "tag": "published", "src": "Schultz 1924, section 317, p136"},
+    {"q": "made", "say": "A standard one is nickelled in bulk, loose among its brothers. The words are struck in, not engraved.", "tag": "published", "src": "ETA IH 6497-1 v10 p4"}
+  ],
+  "bridge_ink": [
+    {"q": "learned", "say": "In 1955 American customs took 10.75 dollars for any watch with more than 17 jewels. With 17 it paid less.", "tag": "published", "src": "Congressional Record, House, 1 August 1955, p12750"},
+    {"q": "made", "say": "A real one says SEVENTEEN 17 JEWELS SWISS here. These words are ours.", "tag": "published", "src": "ETA IH 6497-1 v10 p4"}
+  ]
+}

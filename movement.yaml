@@ -1,0 +1,239 @@
+# The only place a dimension is typed. Everything else is derived from here by watch/ and rebuilt by `python make.py`.
+# Every value says what it is: src = published | measured | computed | assumed. ref = where, or why and what would settle it.
+# Units are the ones on a shop drawing: mm, deg, mg*cm2, N*mm, GPa. The loader converts.
+# v0 was written from memory on 2026-12-24 to let every seat start at once. Rows with src: assumed and ref "v0" are waiting for a source.
+
+identity:
+  name: {v: "Open 16 1/2 ligne, after ETA/Unitas 6497-1", src: assumed, ref: "our own reconstruction from public sheets, not ETA's drawings"}
+beat:
+  beats_per_hour: {v: 18000, unit: 1/h, src: published, ref: "ETA CT 6497-1 FDE 482160 10, 08.02.2016, p1"}
+  lift_angle:     {v: 44, unit: deg, src: published, ref: "ETA CT 6497-1 p1"}
+size:
+  casing_diameter:  {v: 36.60, unit: mm, src: published, ref: "ETA CT 6497-1 p1"}
+  overall_diameter: {v: 37.20, unit: mm, src: published, ref: "ETA IH 6497-1 FDE 482121 08, 15.06.2010, section 2"}
+  height:           {v: 4.50, unit: mm, src: published, ref: "ETA CT 6497-1 p1"}
+  jewels:           {v: 17, src: published, ref: "ETA CT 6497-1 p1"}
+mainspring:
+  width:      {v: 1.50, unit: mm, src: published, ref: "FHF/Unitas data sheet 1981, sheet UT 6.1, page 1, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf; every listing agrees"}
+  thickness:  {v: 0.165, unit: mm, src: published, ref: "FHF/Unitas data sheet 1981, sheet UT 6.1, page 1, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf: hauteur 1,50, epaisseur 0,165, longueur 540, moment de force Mo about 2100 p mm; Boley lists the same as the original spring 04307 of the 6497-1, https://boley.de/en/caliber/watchmovements/unitas/12938. Was 0.175, a substitute: see other_springs"}
+  length:     {v: 540, unit: mm, src: published, ref: "same two sources. Was 440, a substitute: see other_springs"}
+  barrel_bore: {v: 14.65, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"}
+  torque_half_turn_let_down_max: {v: 19.13, unit: N*mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p2, 1950 pmm; revision table p12 calls it a correction. The 2010 version 08 printed 21.08, the figure of the faster 6497-2. Link in analysis/SOURCES.md"}
+  torque_printed_1981: {v: 20.59, unit: N*mm, src: published, ref: "outside number, no input: nothing in the model reads it. FHF/Unitas data sheet 1981, sheet UT 6.1, page 1, read on the scan, link above: moment Mo about (~) 2100 p mm, for information only, with the spring 1.50 x 0.165 x 540. The sheet does not say how far the spring is wound. Compared in validation/REPORT.md"}
+  torque_printed_2010: {v: 21.08, unit: N*mm, src: published, ref: "outside number, no input: ETA IH 6497-1 version 08, 15.06.2010, section 8, 2150 pmm half a turn let down; version 10 of 2012 calls the change to 1950 pmm a correction"}
+  torque_24h_min:                {v: 15.40, unit: N*mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p2, 1570 pmm; revision table p12 calls it a correction. The 2010 version 08 printed 17.06, the figure of the faster 6497-2. Link in analysis/SOURCES.md"}
+  power_reserve_min_h:           {v: 46, unit: h, src: published, ref: "ETA IH 6497-1 section 8, dial up"}
+  arbor_core_diameter: {v: 4.3, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"}
+  young:      {v: 210, unit: GPa, src: assumed, ref: "v0; Nivaflex type alloy"}
+  other_springs: {v: "0.175 x 440; 0.175 x 530; 0.160 x 600; 0.18 x 460; 0.17 x 430", unit: mm, src: published, ref: "Replacements on sale, not the original: 0.175 x 440 GR43071 at Cousins and ressortdebarillet.ch; 0.175 x 530 Boley substitute; 0.160 x 600 Maison Venus; 0.18 x 460 EmmyWatch; 0.17 x about 430 measured by an owner in a 1960s 6498, watchrepairtalk.com/topic/30705. Judgement: 0.165 x 540. A strip loses 2 pi E I / L a turn; with E 205 (assumed) that is 1.34 N mm a turn for 0.165 x 540 and 1.96 for 0.175 x 440, and the line between the two torques ETA prints falls 1.35. Weak point: ETA prints a maximum and a minimum, not one spring. A torque curve of one new original spring would settle it"}
+train:                      # tooth counts
+  barrel:        {v: 88, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  centre_pinion: {v: 12, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  centre_wheel:  {v: 80, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  third_pinion:  {v: 10, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html; closes 80/10*60/8 = 60"}
+  third_wheel:   {v: 60, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  fourth_pinion: {v: 8, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html; closes 80/10*60/8 = 60"}
+  fourth_wheel:  {v: 70, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  escape_pinion: {v: 7, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html. 70/7*15*2 = 300 beats a minute. The 6497-2 at 21600 has 120 on 10 instead (horology-student.org)"}
+  escape_wheel:  {v: 15, src: measured, ref: "counted on the face-on vector drawing in ETA CT 6497-1 FDE 482160 10, 2016, p6; same count in watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  winding_pinion: {v: 13, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p8, part 3"}
+  crown_wheel: {v: 35, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, part 20"}
+  ratchet_wheel: {v: 56, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, part 23. 21 crown turns = 4.88 barrel turns = 35.8 h, short of 46 h: see validation/outside/common_statements.md"}
+  cannon_pinion: {v: 12, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, part 24; watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html photo"}
+  minute_wheel: {v: 36, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, part 10"}
+  minute_pinion: {v: 10, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, part 10, and on the 6498-1 photo of watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html; 36/12*40/10 = 12 closes"}
+  hour_wheel: {v: 40, src: measured, ref: "watchmaking.io 2022-02-21 bench count of a 6498-1, https://www.watchmaking.io/2022/02/2-taking-measurements-6498-calibre.html"}
+  setting_wheel: {v: 16, src: measured, ref: "counted on ETA CT 6497-1 FDE 482160 10, 2016, p6, parts 8 and 9, two alike"}
+winding_teeth:              # crown wheel, then ratchet wheel, in modules of the pair (0.2350 mm): multiply by it for mm. All teeth of each drawn wheel laid over each other
+  tip:         {v: [1.218, 1.036], unit: module, src: measured, ref: "ETA CT 6497-1 FDE 482160 10, 2016, p6, parts 20 and 23, vector outline: 8.799 and 13.648 mm across the points, +/-0.002 as drawn. Bench 8.86 and 13.76 on a 6498-1, +/-0.05, circles laid on microscope pictures 1M6_Crown_Wheel and 1M6_Ratchet_Wheel of watchmaking.io, 2022-02-21"}
+  root:        {v: [1.803, 1.968], unit: module, src: measured, ref: "same outline: 7.379 and 12.237 mm across the roots, so the teeth are 0.710 and 0.706 mm high, +/-0.002 as drawn; 0.68 +/-0.03 on the ratchet picture"}
+  shoulder:    {v: [0.221, 0.238], unit: module, src: measured, ref: "same outline: where the tooth is thickest, 0.052 and 0.056 mm inside the pitch circle, +/-0.01"}
+  thickness:   {v: [1.462, 1.403], unit: module, src: measured, ref: "same outline, at the shoulder: 0.344 and 0.330 mm, +/-0.002 as drawn. The flank below is taken as radial; ETA's is up to 0.008 mm thinner there"}
+  head_radius: {v: [2.118, 2.071], unit: module, src: measured, ref: "same outline: the head is two arcs of 0.498 and 0.487 mm that meet in a point, +/-0.002 mm from the drawn line"}
+  nose:        {v: 0.21, unit: module, src: measured, ref: "0.05 mm, +/-0.02, read on single teeth of the two microscope pictures: ETA draws a sharp point, the real tooth has a small round and no flat"}
+train_pivots:               # one row per arbor: pivot diameter lower, upper; then heights on the arbor of lower pivot, upper pivot, wheel, pinion
+  barrel: {v: [2.20, 2.20], unit: mm, src: measured, ref: "validation/outside/part_profiles.csv, edge views on ETA CT 6497-1 2016 p6, +/-0.01 as drawn: arbor shoulders the drum turns on, 2.178 to 2.200"}
+  centre: {v: [0.73, 0.648, 1.6, 5.1, 4.52, 3.7], unit: mm, src: measured, ref: "validation/outside/part_profiles.csv, edge views on ETA CT 6497-1 2016 p6, +/-0.01 as drawn"}
+  third:  {v: [0.247, 0.247, 0.26, 3.59, 1.0, 3.0], unit: mm, src: measured, ref: "validation/outside/part_profiles.csv, edge views on ETA CT 6497-1 2016 p6, +/-0.01 as drawn"}
+  fourth: {v: [0.278, 0.246, 0.8, 4.49, 3.0, 2.2], unit: mm, src: measured, ref: "validation/outside/part_profiles.csv, edge views on ETA CT 6497-1 2016 p6, +/-0.01 as drawn"}
+  escape: {v: [0.138, 0.158, 0.15, 3.32, 0.96, 1.8], unit: mm, src: measured, ref: "validation/outside/part_profiles.csv, edge views on ETA CT 6497-1 2016 p6, +/-0.01 as drawn"}
+  friction_teeth: {v: 0.20, src: assumed, ref: "middle of 0.11 to 0.30, analysis/train/README.md; a measured train efficiency would settle it"}
+  friction_pivots: {v: 0.11, src: assumed, ref: "between 0.07 measured with 9010 (EP 2687580 B1) and 0.15 (CRC), analysis/train/README.md"}
+escapement:
+  centre_distance_ep: {v: 3.620, unit: mm, src: measured, ref: "measured on ETA's vector drawing, validation/outside/arbor_positions.csv, escape to pallet"}
+  centre_distance_pb: {v: 4.950, unit: mm, src: measured, ref: "measured on ETA's vector drawing, validation/outside/arbor_positions.csv, pallet to balance"}
+  escape_wheel_diameter: {v: 6.3, unit: mm, src: measured, ref: "validation/outside/escapement_drawing.json, from ETA CT 6497-1 FDE 482160 10, 2016, p6, over the club tips, +/-0.01 as drawn; bench 6.34 on a 6498-1, watchmaking.io"}
+  fork_mass: {v: 14.2, unit: mg, src: measured, ref: "whole pallet fork of a real 6497-1 with stones, guard pin and arbor, +/-0.2: Naperkoski 2022, PDF p60. The blank gets what the stones, the pin (0.41) and the arbor (0.84, both from cad/parts.py) leave; drawn as brass it would be 0.28 mm thick"}
+  tooth_rise: {v: 0.0996, unit: mm, src: measured, ref: "heel radius 3.1486 less toe radius 3.0490 as drawn; analysis/escapement_from_drawing.py, from the stones, slots and tooth of ETA CT 6497-1 2016 p6 with the stones turned the right way round"}
+  pallet_layout: {v: 0.16, src: measured, ref: "0 = equidistant lockings, 1 = circular. Locking radii 1.831 and 1.780 mm over a 0.32 stone; analysis/escapement_from_drawing.py, from the stones, slots and tooth of ETA CT 6497-1 2016 p6 with the stones turned the right way round"}
+  guard_shake: {v: 0.5, unit: deg, src: assumed, ref: "lever angle from banking until the guard pin meets the roller. Must stay under the 0.76 at which the jewel would catch the horns as ETA draws them, and under lock + run_to_bank. Was 1.0: a knock then sent the jewel into the tip of the horn"}
+  safety_roller_radius: {v: 0.7034, unit: mm, src: computed, ref: "puts the nose of the guard pin at 4.408 mm from the arbor as ETA draws it, with guard_shake 0.5"}
+  horn_clearance: {v: 0.037, unit: mm, src: measured, ref: "jewel to the mouth of the notch with the lever on its banking; drawn mouth at 3.983 from the arbor, 0.2529 to the side, our jewel"}
+  escape_wheel_thickness: {v: 0.13, unit: mm, src: measured, ref: "validation/outside/part_profiles.csv source page, rim edge view, +/-0.01 as drawn"}
+  pallet_span_teeth: {v: 2.5, src: assumed, ref: "v0; the usual Swiss lever embrace"}
+  draw_entry:  {v: 12.5, unit: deg, src: measured, ref: "at the locking corner; analysis/escapement_from_drawing.py, from the stones, slots and tooth of ETA CT 6497-1 2016 p6 with the stones turned the right way round; +/-1. With the tooth at rest further up the face it is 11.9"}
+  draw_exit:   {v: 13.6, unit: deg, src: measured, ref: "at the locking corner; same; +/-1. With the tooth at rest further up the face it is 16.0"}
+  lock:        {v: 1.5, unit: deg, src: assumed, ref: "lever angle of rest at drop. Textbook 1 to 2, middle taken. Over that range the drawn parts turn the balance 42.2 to 45.1 deg against ETA's 44, so the 44 does not prove the lock. At 1.5 the drawn stones lock 0.59 deg at entry and 2.41 at exit. A picture of a real tooth on each stone would settle it"}
+  run_to_bank: {v: 0.5, unit: deg, src: assumed, ref: "no published figure found for this watch. It is the margin that fails first: 17 watches in 1000 stand still before their stones are set, 6 at 0.75, for 4 degrees less swing (tolerances/README.md). The stop a tooth passes on a real one, under a loupe, would settle it"}
+  lever_lift:  {v: 10.0, unit: deg, src: measured, ref: "mean of 10.96 entry and 9.13 exit; analysis/escapement_from_drawing.py, from the stones, slots and tooth of ETA CT 6497-1 2016 p6 with the stones turned the right way round. The first guess was 8.5"}
+  drop:        {v: 2.4, unit: deg, src: measured, ref: "wheel angle, mean of 2.6 and 2.2; analysis/escapement_from_drawing.py, from the stones, slots and tooth of ETA CT 6497-1 2016 p6 with the stones turned the right way round; +/-0.3 for +/-0.01 mm on the drawing. Wide: adjusters aim for 1 to 1.5"}
+  stone_width: {v: 0.32, unit: mm, src: measured, ref: "validation/outside/escapement_drawing.json, from ETA CT 6497-1 FDE 482160 10, 2016, p6"}
+  stone_thickness: {v: 0.34, unit: mm, src: assumed, ref: "v0"}
+  stone_length: {v: 1.22, unit: mm, src: measured, ref: "validation/outside/escapement_drawing.json, from ETA CT 6497-1 FDE 482160 10, 2016, p6, long edge"}
+  lever_length: {v: 4.00, unit: mm, src: computed, ref: "watch/escapement_geometry.py: centre_distance_pb minus the jewel radius that gives the 44 deg lift; read the solved value in build/geometry.json"}
+  roller_jewel_radius: {v: 1.00, unit: mm, src: computed, ref: "watch/escapement_geometry.py solves it from the published 44 deg lift; read the solved value in build/geometry.json"}
+  roller_jewel_diameter: {v: 0.488, unit: mm, src: computed, ref: "drawn notch 0.503 less notch_clearance"}
+  notch_clearance: {v: 0.015, unit: mm, src: assumed, ref: "v0"}
+  lever_inertia: {v: 0.467, unit: mg*cm2, src: computed, ref: "watch/escapement_geometry.py: the fork outline at the weight measured on a real fork (fork_mass), and both stones; the engine reads the exact value from build/geometry.json. Naperkoski 2022, PDF p89, Table 16, has 0.51 mg cm2 for the fork of a real 6497-1, by CAD from pictures; was 0.34 while the blank was guessed 0.22 mm thick"}
+  escape_wheel_inertia: {v: 0.42, unit: mg*cm2, src: computed, ref: "watch/escapement_geometry.py weighs the wheel outline, pinion and train not in it; the engine reads the exact value from build/geometry.json. Naperkoski 2022, PDF p89, Table 16, has 0.77 mg cm2 for a real 6497-1, by CAD from pictures; the real wheel with its pinion weighs 20.1 mg +/-0.2, same thesis, PDF p60, ours 7.8 without pinion and 12.6 with the drawn one. The drawn rim edge (0.13 mm thick) and the scale disagree; if all the missing weight were in the wheel it would have 0.78"}
+  restitution: {v: 0.35, src: assumed, ref: "v0"}
+  friction_ruby_steel: {v: 0.12, src: assumed, ref: "v0, kept. Textbooks: 0.15 oiled (Eisenegger 2011), 0.10 to 0.20 (Roeseler 2015), 0.11 to 0.15 dry (Beguin 1974). None measured with 9415. Run 0.10 to 0.20. See validation/outside/friction_ruby_steel.csv"}
+  notch_width: {v: 0.5, unit: mm, src: measured, ref: "validation/outside/escapement_drawing.json, from ETA CT 6497-1 FDE 482160 10, 2016, p6"}
+  pallet_pivot_diameter: {v: 0.13, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf; drawn 0.129"}
+  pallet_jewel_hole: {v: 0.14, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"}
+escapement_shape:           # outlines that carry no timing: strength, looks, weight. All assumed until measured on a photograph
+  tooth_front_angle: {v: 27.6, unit: deg, src: measured, ref: "drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6); undercut of the locking side from the radius at the toe, +/-1"}
+  tooth_height:      {v: 0.55, unit: mm, src: measured, ref: "drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6); toe radius 3.05 less rim outside radius 2.50; the heel stands at 3.149"}
+  rim_width:         {v: 0.19, unit: mm, src: measured, ref: "drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6); rim 2.50 outside, 2.31 inside, +/-0.02"}
+  wheel_arms:        {v: 4, src: measured, ref: "counted on ETA CT 6497-1 2016 p6 part 12"}
+  arm_width:         {v: 0.26, unit: mm, src: measured, ref: "ETA CT 6497-1 2016 p6 part 12, +/-0.02"}
+  hub_radius:        {v: 0.52, unit: mm, src: measured, ref: "ETA CT 6497-1 2016 p6 part 12, +/-0.02"}
+  wheel_bore:        {v: 0.70, unit: mm, src: assumed, ref: "seat on the escape pinion, diameter"}
+  lever_thickness:   {v: 0.22, unit: mm, src: assumed, ref: "pallet fork blank"}
+  boss_radius:       {v: 0.55, unit: mm, src: assumed, ref: "fork boss round the arbor"}
+  fork_clear_of_teeth: {v: 0.10, unit: mm, src: assumed, ref: "the fork is cut back this far outside the circle of the tooth tips, so that no tooth can touch it. That leaves 0.37 between arbor centre and cut; ETA draws 0.35 (part 25, cad/measured/outlines.json)"}
+  shank_width:       {v: 0.34, unit: mm, src: assumed, ref: "lever shank where it meets the banking"}
+  slot_wall:         {v: 0.20, unit: mm, src: assumed, ref: "steel each side of a stone"}
+  stone_proud:       {v: 0.57, unit: mm, src: measured, ref: "drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6); entry 0.58, exit 0.57 along the locking edge, +/-0.03"}
+  horn_width:        {v: 0.02, unit: mm, src: assumed, ref: "corner left on the tip of the horn; ETA draws it sharp"}
+  horn_flare:        {v: 0.048, unit: mm, src: measured, ref: "how much further the horn stands off the jewel at its tip than at the mouth: 0.085 and 0.037 mm drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6), tip at 4.2035 from the arbor and 0.5165 to the side"}
+  fork_width:        {v: 1.03, unit: mm, src: measured, ref: "drawn, validation/outside/escapement_drawing.json (ETA CT 6497-1 2016 p6); over both prongs"}
+  banking_arm:       {v: 2.30, unit: mm, src: assumed, ref: "pallet arbor to where the lever meets the banking wall"}
+  guard_tip_radius:  {v: 0.05, unit: mm, src: assumed, ref: "nose of the guard pin"}
+  jewel_kept:        {v: 0.6667, src: assumed, ref: "share of the impulse jewel diameter left after the flat is ground"}
+balance:
+  outer_diameter: {v: 14.0, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf. Bench 14.05 on a 6498-1, watchmaking.io; 14.0 +/-0.3 from the photograph in Naperkoski 2022, Figure 16. ETA draws 13.1 in CT 6497-1, taken as a simplified drawing"}
+  inertia: {v: 63.0, unit: mg*cm2, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf. Hand check: brass ring 14.0 dia, rim 0.5 x 0.68, three arms gives 60 to 67"}
+  mass:    {v: 199.0, unit: mg, src: measured, ref: "balance of a real 6497-1 with staff, roller, jewel and collet, hairspring off, weighed six times on a laboratory scale, +/-0.2: Naperkoski 2022, PDF p60, Table 4, https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content. Was 155, assumed"}
+  pivot_diameter: {v: 0.11, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"}
+  jewel_hole_clearance: {v: 0.01, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf: hole 0.12 less pivot 0.11, on diameter"}
+  poise_error: {v: 8.0, unit: ug*cm, src: assumed, ref: "nobody has published it for this watch. Carried over from other watches: Rolex WO 2014/001341 A1, https://patents.google.com/patent/WO2014001341A1/en: apparent unbalance of three assembled movements after ordinary poising 5.4, 8.8 and 10.5 ug cm; 0.6 and under 0.2 only after correction in motion. Not a 6497. Range to run: 0.6 to 10.5. Middle of three watches. Six rates of one 6497-1 fresh from the factory would settle it"}
+air:                        # what still air takes from the swinging balance, solved round our own rim, plate, bridges and cock: analysis/air/watch.py, results.json. 20 C, 1013 hPa, 2.5 Hz. engine/positions.js scales it with warmth, pressure, beat and size
+  rim_drag:    {v: 2.34e-10, unit: N*m*s, src: computed, ref: "analysis/air: swirl of the air in 24 sections round the staff, walls cut from our CAD, the whole flow with what the ring throws outward in four of them (at 300 deg of swing 0 to 4 percent more than the plain swirl). Grid halved: +0.7 percent. The height of the rim over the plate is assumed: 0.05 mm lower gives +3 percent. Held against a bench in analysis/air/README.md"}
+  arm_drag:    {v: 1.82e-11, unit: N*m*s, src: computed, ref: "same run, the part of the three arms that grows with speed. Rests on a drag number for a round bar, 1 + 10 Re^(-2/3), used for arms that are rectangular: a guess, good to about 40 percent"}
+  drag_square: {v: 2.40e-13, unit: N*m*s2, src: computed, ref: "same, the part that grows with the square of speed"}
+  carried:     {v: 0.0186, unit: mg*cm2, src: computed, ref: "same run: air that swings along with the balance, as inertia"}
+balance_losses:             # what the balance loses besides air (that is the group above). engine/positions.js reads the first three, engine/engine.js the last. How much each is worth: analysis/hand.md, analysis/second_code/compare.py
+  friction_pivots_oiled: {v: 0.10, src: assumed, ref: "hardened steel on ruby with a boundary film of 9010. Steel on corundum in oil measured 0.05 to 0.10 (Wear 2013, S0043164813000525), another bearing; handbooks print 0.10 to 0.15. Rules the standing positions: 0.12 in place of 0.10 costs about 8 deg there. A pendulum decay test of this balance would settle it"}
+  end_flat_radius:       {v: 0.012, unit: mm, src: assumed, ref: "the flat that wear and burnishing leave on the domed pivot end. Rules the friction lying flat. On a real balance, dial down, about 3 nN m is left below 60 rad/s when the solved air is taken off (validation/outside/spin_down_6497.csv, analysis/second_code/air2.py); ours has 1.6. A flat of 0.023 would give it, 321 deg lying for 329. Not set to it, so that the run-down stays a test. A microscope on one used staff would settle it"}
+  end_dome_radius:       {v: 0.10, unit: mm, src: assumed, ref: "a burnished pivot end is a shallow dome, about one pivot diameter. Only matters while the pressed spot is wider than the flat"}
+  wire_loss_factor:      {v: 0.000125, src: assumed, ref: "1/8000, share of its energy the wire loses per radian of swing. Published for the sister alloy Ni-Span-C 902, cold worked, Q about 8000 (Special Metals bulletin); taken over for Nivarox"}
+hairspring:
+  alloy: {v: "Nivarox 2", src: published, ref: "ETA IH 6497-1 section 8"}
+  young: {v: 190, unit: GPa, src: assumed, ref: "the stiffness of Nivarox 2 is not on file. A sister alloy, Ni-Span-C 902, is printed at 24 to 29 x 10^3 ksi, 165 to 200 GPa, depending on cold work and heat, https://www.specialmetals.com/documents/technical-bulletins/ni-span-c-alloy-902.pdf p6. Turned round, ETA's drawn 44 um with our length and inertia asks for about 204, +/-14 percent. A pull test on one hairspring would settle it"}
+  density: {v: 8.0, unit: g/cm3, src: assumed, ref: "v0"}
+  height: {v: 0.2, unit: mm, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, +/-0.01 as drawn"}
+  thickness: {v: 0.044, unit: mm, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, +/-0.002 as drawn; the solver sets the last micrometre from inertia and beat"}
+  turns: {v: 13.3, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, collet to stud: 13.0 to the dogleg and 0.3 on the outer arc; 13.1 to the index pins"}
+  pinning_shift: {v: 0, unit: deg, src: measured, ref: "0 is ETA's drawing: 13.3 coils from collet to stud, 108 deg past whole coils. Turns the place where the wire leaves the collet; + is more wire, and the wire is cut to the beat again. Whole coils counted to the index pins are at -48.5. Range -90 to 180; below about -95 the outer coils meet at a swing of some 280 to 310 deg (computed). analysis/hairspring_regleur.md"}
+  collet_radius: {v: 0.7, unit: mm, src: published, ref: "collet diameter 1.40, FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"}
+  outer_radius: {v: 3.73, unit: mm, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, centre line of the last full coil where the dogleg starts"}
+  regulator: {v: "Etachron, two pins", src: published, ref: "ETA IH 6497-1 section 5"}
+  pin_gap: {v: 0.011, unit: mm, src: computed, ref: "whole free play, both sides together, beyond the wire. From a published rule: W. J. Kleinlein, Rules and Practice for Adjusting Watches, 1920, p. 72 to 73 (Project Gutenberg 38340), opened the pins until the mean rate lost 1 second an hour, 24 s/day; in this model that is 0.011 mm (analysis/hairspring_checks.mjs). Range 0 to 0.022, his outer limit of 2 seconds an hour, p. 51. No ETA figure on file: ETA only says to close the pins until little play is left. Was 0.030, from a repairer's rule (slot of 1.5 to 2 thicknesses, watchrepairtalk.com/topic/32308; play of about one thickness shared by both pins, topic/22701). Changed after the readings of two real watches had been seen, so lying against standing is no longer a fair test: analysis/hairspring_regleur.md. A feeler or a photograph of one new watch would settle it"}
+  outer_arc_radius: {v: 4.25, unit: mm, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, centre line of the arc through the pins to the stud"}
+  pins_angle: {v: 144, unit: deg, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, movement frame, from the crown axis, +/-1"}
+  stud_angle: {v: 203.5, unit: deg, src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16, movement frame, from the crown axis, +/-1"}
+  winding: {v: "anticlockwise outward, seen from the bridge side", src: measured, ref: "validation/outside/hairspring_drawing.json, from ETA CT 6497-1 2016 p1 and p16"}
+oil:                        # ETA CT 6497-1 FDE 482160 10, 08.02.2016: the drops drawn on p8 to p18, the names beside them. Open copy https://patrimoine.bourgognefranchecomte.fr/documents/ETA_6497-1.pdf
+  balance_pivots: {v: "Moebius 9010", src: published, ref: "p16 and p17: fine oil in the lower and the upper balance jewel"}
+  fast_pivots:    {v: "Moebius 9010", src: published, ref: "p12 and p13: fine oil at the pivots of the fourth wheel and the escape wheel, both ends"}
+  slow_pivots:    {v: "Moebius HP-1300", src: published, ref: "thick oil. p12 and p13: third wheel, both ends, and the lower centre jewel. p14 and p15: upper centre jewel, barrel arbor at both ends, crown wheel ring, click post"}
+  pallet_stones:  {v: "Moebius 9415", src: published, ref: "p16 and p17: special oil on the pallet stones, put on through the holes in the plate. The pallet pivots carry no oil mark"}
+  winding_work:   {v: "Moebius HP-1300", src: published, ref: "thick oil. p8 and p9: setting lever foot and its screw hole, stem at three places, sliding pinion. p10 and p11: groove of the sliding pinion, posts of both setting wheels and of the minute wheel, yoke against the setting lever, pin of the setting lever on its jumper. p18 and p19: hour wheel, a very small amount"}
+  winding_teeth:  {v: "Moebius 9504", src: published, ref: "p8 and p9: grease on the ratchet teeth of the winding pinion"}
+  cannon_pinion:  {v: "Moebius 9501", src: published, ref: "p16 and p17: grease at two places on the centre arbor, where the cannon pinion slips when the hands are set"}
+  epilame:        {v: "Moebius Fixodrop ES/BS 8981", src: published, ref: "keeps the oil from spreading. Asked for before reassembly when the parts are not new. p9: plate, both pinions of the winding work, stem. p13: train bridge. p15: barrel bridge"}
+  epilame_from_factory: {v: "escape wheel, pallet stones, balance staff", src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p3: epilame-coated. The escape wheel is also marked Lubrifar; what that is, the sheet does not say. Link in analysis/SOURCES.md"}
+layout:                     # where things stand, movement frame. x, y on the plate; all of it scales with size.casing_diameter
+  third:         {v: [-6.287, 2.374], unit: mm, src: measured, ref: "ETA CT 6497-1 FDE 482160 10, 2016, p6, vector drawing read by cad/measure_sheet.py; +/-0.03"}
+  fourth:        {v: [-10.249, 0.0], unit: mm, src: measured, ref: "same; small seconds at 9 o'clock"}
+  escape:        {v: [-10.679, -4.398], unit: mm, src: measured, ref: "same"}
+  barrel:        {v: [4.493, 8.369], unit: mm, src: measured, ref: "same"}
+  line_of_centres: {v: -41.8, unit: deg, src: measured, ref: "same; direction escape to pallet to balance, a straight line to 0.01 deg. The two distances come from escapement.centre_distance_ep and _pb"}
+  crown_wheel:   {v: [11.150, 0.0], unit: mm, src: measured, ref: "same, part 18, crown wheel screw bore, on the stem axis"}
+  minute_wheel:  {v: [2.474, -4.465], unit: mm, src: measured, ref: "p10, dial side"}
+  setting_wheel_1: {v: [9.982, 0.0], unit: mm, src: measured, ref: "p6, part 11, bore for the post"}
+  setting_wheel_2: {v: [7.657, -2.490], unit: mm, src: measured, ref: "same"}
+  click:         {v: [-2.812, 12.308], unit: mm, src: measured, ref: "p6, part 18, click screw bore"}
+stack:                      # heights, z = 0 on the bridge side face of the plate, bridges up
+  plate_thickness: {v: 2.25, unit: mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p6 and p7; was 2.15, measured on isometric views"}
+  flange_height: {v: 0.50, unit: mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p6 and p7; was 0.40"}
+  band_height:      {v: 1.25, unit: mm, src: measured, ref: "same, 1.245"}
+  bridge_thickness: {v: 1.95, unit: mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p6: 2.25 + 1.95 + 0.30 = 4.50"}
+  train_jewel_low: {v: -1.65, unit: mm, src: measured, ref: "top face of the plate jewels: ETA IH 6497-1 version 10, 25.01.2012, p8, section through the centre and fourth arbors, a vector drawing that closes on its printed lengths; fourth arbor 2.95 between shoulders"}
+  train_jewel_high: {v: 1.35, unit: mm, src: measured, ref: "under face of the train bridge jewels, same section"}
+  centre_jewel_high: {v: 1.30, unit: mm, src: measured, ref: "under face of the centre jewel in the barrel bridge, same section; was 1.22, assumed"}
+  centre_jewel_low: {v: -0.70, unit: mm, src: measured, ref: "top face of the centre jewel in the plate, same section; 0.45 thick, as the one in the bridge"}
+  ratchet_floor:    {v: 1.35, unit: mm, src: measured, ref: "p14: ratchet recess 0.60 deep in the barrel bridge"}
+  crown_wheel_floor: {v: 0.91, unit: mm, src: measured, ref: "p14: crown wheel recess 1.04 deep"}
+  barrel_floor:     {v: -1.80, unit: mm, src: assumed, ref: "plate under the barrel left 0.35 thick; p12 gives -1.75 to -1.93"}
+  balance_seat:     {v: -0.465, unit: mm, src: measured, ref: "p12: floor of the balance sink"}
+  pallet_bridge_seat: {v: -0.916, unit: mm, src: measured, ref: "p12: floor the pallet bridge stands on"}
+  pallet_bridge_thickness: {v: 0.70, unit: mm, src: measured, ref: "p16 isometric, 0.696 at the jewel nose"}
+  pallet_bridge_relief: {v: 0.35, unit: mm, src: measured, ref: "same, 0.348 edges: milled from below so the fork can swing under it"}
+  balance_rim_height: {v: 0.68, unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1, page 2, read on the scan, http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf: hauteur de la serge 0,68. ETA's 2016 drawing has 0.448 (p16 isometric) on a balance it also draws 13.1 across; weight and inertia side with the sheet. Was 0.45"}
+  balance_arm_thickness: {v: 0.30, unit: mm, src: published, ref: "same sheet and page: epaisseur du bras 0,30"}
+  balance_rim_width: {v: 0.534, unit: mm, src: computed, ref: "cad/parts.py: the width that gives the drawn balance with staff, roller, jewel and collet the published balance.inertia. So the inertia of the solid is no test of the drawing; its weight against balance.mass is"}
+  staff_length:     {v: 3.57, unit: mm, src: published, ref: "same sheet and page: longueur de l'axe 3,57. The upper cap stone follows: lower one plus this plus fits.endshake_balance"}
+  collet_height: {v: 0.42, unit: mm, src: assumed, ref: "the 1981 sheet prints 0.60, with 0.30 under the spring. The shock block ETA draws in 2016 is 1.586 high and comes down to z 0.664: with the old collet the spring would run into it. Two generations of parts; this one is cut to fit. A section of a current balance would settle it"}
+  collet_bore:      {v: 0.68, unit: mm, src: published, ref: "same sheet and page, virole: diametre du trou 0,68"}
+  collet_under_spring: {v: 0.18, unit: mm, src: assumed, ref: "same: 0.30 on the 1981 sheet; leaves 0.20 to the arms and 0.11 to the shock block"}
+  balance_rim_bottom: {v: -0.15, unit: mm, src: assumed, ref: "arms flush with the foot of the rim, as ETA draws them on CT 2016 p16; then 0.07 over the pallet bridge and the spring 0.09 under the shock block. A section would settle it"}
+  pallet_low:       {v: -1.71, unit: mm, src: assumed, ref: "top face of the pallet jewel in the plate; low enough that the arbor fits under the top of the pallet bridge"}
+  pallet_arbor_shoulders: {v: 1.20, unit: mm, src: published, ref: "same sheet and page, tige d'ancre: entre-portees 1,20. The jewel in the pallet bridge follows: pallet_low plus this plus fits.endshake_pallet"}
+  pallet_high:      {v: -0.48, unit: mm, src: computed, ref: "under face of the pallet jewel in its bridge: pallet_low plus pallet_arbor_shoulders plus fits.endshake_pallet. watch/layout.py stops if it is not"}
+  roller_floor:     {v: -1.36, unit: mm, src: assumed, ref: "plate under the safety roller"}
+  shock_lower_r:    {v: 1.25, unit: mm, src: measured, ref: "p6 part 1-1 side view, 2.499 across"}
+  balance_cap_low: {v: -1.80, unit: mm, src: assumed, ref: "face of the lower cap stone. By symmetry: 4.50 less 3.60 between the stones leaves 0.45 at each end, and the same setting fits both"}
+  balance_cap_high: {v: 1.80, unit: mm, src: computed, ref: "face of the upper cap stone: balance_cap_low plus staff_length plus fits.endshake_balance. watch/layout.py stops if it is not"}
+  cock_ring_top: {v: 1.04, unit: mm, src: assumed, ref: "seat of the upper setting: top of the movement at 2.25 less the 1.211 the setting stands above its seat (CT 2016 p7, side view)"}
+  click_spring_turn: {v: 0.0, unit: deg, src: assumed, ref: "angle of the click spring round the click screw"}
+  stem_axis: {v: -0.40, unit: mm, src: published, ref: "ETA IH 6497-1 version 10, 25.01.2012, p6: 1.85 +/-0.03 above the dial face. Check: the drawn setting lever, 1.409 over both pins, then ends on the dial face and in the groove of the stem"}
+  jumper_seat: {v: -1.79, unit: mm, src: measured, ref: "CT 2016 p10, slanted view, 4.454 pt a mm of height: scale from the setting wheels, 0.50 on p6; it gives the minute wheel 0.350 and the flange 0.498, both right. Dial face from 17 holes, to 0.003 rms. Ledge the setting lever jumper is screwed on, 0.451 to 0.461 under the dial face; was 0.20"}
+  jumper_thickness: {v: 0.38, unit: mm, src: measured, ref: "same view, part 11, 0.379, flat all over; was 0.19"}
+  lever_floor: {v: -1.198, unit: mm, src: measured, ref: "same view: floor under yoke, lever and yoke spring, 1.052 under the dial face; was -1.17"}
+  setting_wheel_ring: {v: -1.232, unit: mm, src: measured, ref: "same view: raised ring the setting wheels run on, 1.018 under the dial face at both; the floor round it is 0.04 deeper"}
+  minute_wheel_ring: {v: -1.35, unit: mm, src: measured, ref: "same view: raised ring the minute wheel runs on, 0.900 under the dial face; the floor round it is 0.05 deeper"}
+  yoke_thickness: {v: 0.55, unit: mm, src: measured, ref: "same view, part 6, 0.550; was 0.35"}
+  yoke_spring_height: {v: 0.50, unit: mm, src: measured, ref: "same view, part 7, 0.500; was 0.25"}
+fits:
+  endshake_train: {v: 0.05, unit: mm, src: measured, ref: "ETA IH 6497-1 version 10, 25.01.2012, p8, section through the centre and fourth arbors, a vector drawing that closes on its printed lengths: 2.95 in 3.00"}
+  endshake_centre: {v: 0.10, unit: mm, src: measured, ref: "same section: 1.90 in 2.00"}
+  endshake_barrel:  {v: 0.05, unit: mm, src: assumed, ref: "between plate and barrel bridge"}
+  endshake_pallet:  {v: 0.03, unit: mm, src: assumed, ref: "tighter than the train: it moves the stones across the wheel's edge"}
+  endshake_balance: {v: 0.03, unit: mm, src: assumed, ref: "between the two cap stones"}
+  side_shake:       {v: 0.015, unit: mm, src: assumed, ref: "on diameter, train pivots in their jewels"}
+  jewel_press:      {v: 0.010, unit: mm, src: assumed, ref: "interference on diameter, friction set jewels in reamed holes, 0.005 to 0.015 in practice"}
+  rivet_press:      {v: 0.005, unit: mm, src: assumed, ref: "interference on diameter where a pin, a staff or a wheel seat is pressed in brass or steel; 0.003 to 0.010 in practice"}
+materials:                  # g/cm3, for cad/weigh.py. Handbook values from memory, no sheet on file: good to about 1 percent
+  nickel_brass: {v: 8.47, unit: g/cm3, src: assumed, ref: "free cutting brass CuZn39Pb3; ETA does not publish the alloy of plate, bridges and fork"}
+  brass:        {v: 8.44, unit: g/cm3, src: assumed, ref: "wheel brass CuZn37"}
+  gilt_brass:   {v: 8.44, unit: g/cm3, src: assumed, ref: "same, the gilding is under a micrometre and not counted. A glucydur balance would be 8.3"}
+  steel:        {v: 7.85, unit: g/cm3, src: assumed, ref: "carbon steel, the value watch/escapement_geometry.py uses"}
+  steel_bright: {v: 7.85, unit: g/cm3, src: assumed, ref: "same"}
+  steel_screw:  {v: 7.85, unit: g/cm3, src: assumed, ref: "same"}
+  ruby:         {v: 3.98, unit: g/cm3, src: assumed, ref: "corundum, the value watch/escapement_geometry.py uses"}
+  nivarox:      {v: 8.0, unit: g/cm3, src: assumed, ref: "as hairspring.density"}
+  spring_steel: {v: 8.0, unit: g/cm3, src: assumed, ref: "cobalt nickel spring alloys run 8.0 to 8.5"}
+  gilt_spring:  {v: 8.0, unit: g/cm3, src: assumed, ref: "same"}
+jewels:                     # outside, hole, thickness of the pressed jewels; lower is in the plate. The faces they stand on are in stack
+  centre_lower:  {v: [2.00, 1.01, 0.45], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  centre_upper:  {v: [2.20, 0.66, 0.45], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  third_lower:   {v: [1.20, 0.26, 0.30], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  third_upper:   {v: [2.00, 0.26, 0.36], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  fourth_lower:  {v: [1.20, 0.31, 0.30], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  fourth_upper:  {v: [2.00, 0.26, 0.36], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  escape_lower:  {v: [1.00, 0.14, 0.25], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  escape_upper:  {v: [1.80, 0.14, 0.36], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  pallet_lower:  {v: [1.00, 0.14, 0.25], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}
+  pallet_upper:  {v: [1.00, 0.14, 0.25], unit: mm, src: published, ref: "FHF/Unitas data sheet UT 6497 6498, 1981, sheet UT 6.1; validation/outside/factory_sheets.csv"}

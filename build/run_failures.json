@@ -1,0 +1,297 @@
+[
+ {
+  "what": "as it should be",
+  "set": {},
+  "amplitude_deg": 329.45548458317836,
+  "rate_s_per_day": -3.0308579162131366,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "stones 0.03 mm too far in",
+  "set": {
+   "stoneShift": {
+    "entry_mm": -0.03,
+    "exit_mm": -0.03
+   }
+  },
+  "amplitude_deg": 342.10797189554546,
+  "rate_s_per_day": 276.47842289223235,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 12,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "stones 0.05 mm too far in",
+  "set": {
+   "stoneShift": {
+    "entry_mm": -0.05,
+    "exit_mm": -0.05
+   }
+  },
+  "amplitude_deg": 0,
+  "rate_s_per_day": null,
+  "broken": {
+   "kind": "no_lock",
+   "why": "The tooth misses the locking face and lands on the slope beside it. There it pushes the lever back off its banking, the guard pin or the horn is pressed against the balance, and that brakes it to a standstill.",
+   "after_s": 0.6
+  },
+  "guard_pin": 9,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "stones 0.06 mm too far in",
+  "set": {
+   "stoneShift": {
+    "entry_mm": -0.06,
+    "exit_mm": -0.06
+   }
+  },
+  "amplitude_deg": 0,
+  "rate_s_per_day": null,
+  "broken": {
+   "kind": "no_lock",
+   "why": "The tooth misses the locking face and lands on the slope beside it. There it pushes the lever back off its banking, the guard pin or the horn is pressed against the balance, and that brakes it to a standstill.",
+   "after_s": 5.399999999999997
+  },
+  "guard_pin": 139,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 3
+ },
+ {
+  "what": "mainspring a third stronger",
+  "set": {
+   "springStrength": 1.33
+  },
+  "amplitude_deg": 342.09575388380557,
+  "rate_s_per_day": 1586.3162862232457,
+  "broken": {
+   "kind": "rebanking",
+   "why": "The balance swings so far that the impulse jewel strikes the back of the fork. The watch gallops and gains wildly.",
+   "after_s": 3.2000000000000015
+  },
+  "guard_pin": 0,
+  "rebank": 37,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "mainspring half again as strong",
+  "set": {
+   "springStrength": 1.5
+  },
+  "amplitude_deg": 342.09575388377425,
+  "rate_s_per_day": 2326.84835423346,
+  "broken": {
+   "kind": "rebanking",
+   "why": "The balance swings so far that the impulse jewel strikes the back of the fork. The watch gallops and gains wildly.",
+   "after_s": 2.2000000000000006
+  },
+  "guard_pin": 0,
+  "rebank": 43,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "no draw",
+  "set": {
+   "drawShift": {
+    "entry_deg": -13,
+    "exit_deg": -13
+   }
+  },
+  "amplitude_deg": 342.09575388486195,
+  "rate_s_per_day": 232.92900668590661,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 63,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "no draw, a knock of 100 g for 2 ms",
+  "set": {
+   "drawShift": {
+    "entry_deg": -13,
+    "exit_deg": -13
+   }
+  },
+  "amplitude_deg": 329.9050703653406,
+  "rate_s_per_day": -3.665285947439756,
+  "broken": null,
+  "guard_pin": 5,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "locking faces lean the wrong way by 9 deg",
+  "set": {
+   "drawShift": {
+    "entry_deg": -22,
+    "exit_deg": -22
+   }
+  },
+  "amplitude_deg": 324.0893710712175,
+  "rate_s_per_day": 3.7089055612263166,
+  "broken": null,
+  "guard_pin": 80,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "stones dry, friction 0.30",
+  "set": {
+   "stoneFriction": 0.3
+  },
+  "amplitude_deg": 244.27600300432013,
+  "rate_s_per_day": -13.875237566699283,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "stones dry, friction 0.46",
+  "set": {
+   "stoneFriction": 0.46
+  },
+  "amplitude_deg": 157.74630063228386,
+  "rate_s_per_day": -59.93260027433678,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "45 h run, 46 to go down",
+  "set": {
+   "windTurns": 0.25
+  },
+  "amplitude_deg": 65.36900281528186,
+  "rate_s_per_day": -112.71946986047396,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "hairspring bent 0.25 mm in the middle",
+  "set": {
+   "springBend_mm": {
+    "at": 0.7,
+    "mm": 0.25
+   }
+  },
+  "amplitude_deg": 186.48070258964484,
+  "rate_s_per_day": -20.536268954996117,
+  "broken": {
+   "kind": "coils_touch",
+   "why": "Two coils of the hairspring meet. While they touch, the loop between them no longer bends, the spring is shorter and stiffer, and the watch races.",
+   "coil": 11,
+   "from_deg": 0,
+   "after_s": 0.6
+  },
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "hairspring bent 0.3 mm in the middle",
+  "set": {
+   "springBend_mm": {
+    "at": 0.7,
+    "mm": 0.3
+   }
+  },
+  "amplitude_deg": 185.90941827842343,
+  "rate_s_per_day": -3.3517188476917426,
+  "broken": {
+   "kind": "coils_touch",
+   "why": "Two coils of the hairspring meet. While they touch, the loop between them no longer bends, the spring is shorter and stiffer, and the watch races.",
+   "coil": 11,
+   "from_deg": 0,
+   "after_s": 0.6
+  },
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "a knock of 20 g for 2 ms",
+  "set": {},
+  "amplitude_deg": 320.01779734284236,
+  "rate_s_per_day": -5.386571775279236,
+  "broken": null,
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "a knock of 100 g for 2 ms",
+  "set": {},
+  "amplitude_deg": 319.7235058396204,
+  "rate_s_per_day": -4.413732555774175,
+  "broken": null,
+  "guard_pin": 5,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "the same, guard pin gone",
+  "set": {
+   "guardPin": false
+  },
+  "amplitude_deg": 146.98720291163204,
+  "rate_s_per_day": null,
+  "broken": {
+   "kind": "overbanked",
+   "why": "The lever went over to the wrong side while the balance was away, and nothing stopped it. The jewel comes back to the outside of the fork instead of the notch. The balance is shut out. Only a watchmaker can put the lever back.",
+   "after_s": 0.5499999999999999
+  },
+  "guard_pin": 0,
+  "rebank": 0,
+  "overbank": 1,
+  "nudges": 0
+ },
+ {
+  "what": "the same, horns gone",
+  "set": {
+   "horns": false
+  },
+  "amplitude_deg": 319.7235058396204,
+  "rate_s_per_day": -4.413732555774175,
+  "broken": null,
+  "guard_pin": 5,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ },
+ {
+  "what": "dropped on wood, 3000 g for 0.3 ms",
+  "set": {},
+  "amplitude_deg": 318.4643255305991,
+  "rate_s_per_day": -0.32935692402809025,
+  "broken": null,
+  "guard_pin": 8,
+  "rebank": 0,
+  "overbank": 0,
+  "nudges": 0
+ }
+]

@@ -1,0 +1,59 @@
+{
+  "jewel_centre_lower": [
+    {"q": "learned", "say": "In 1704 Fatio patented pierced rubies. Clockmakers beat his bill with an old jewelled watch, then bought it for 2 pounds 10.", "tag": "published", "src": "antique-pocket-watch.com, jewelled bearings"},
+    {"q": "learned", "say": "Some watches crossed the American border with 17 jewels and were given up to eight more behind it.", "tag": "published", "src": "Congressional Record, House, 1 August 1955, p12750"}
+  ],
+  "oil_centre_lower": [
+    {"q": "does", "say": "In frost I am nearly five times as stiff as in a warm room.", "tag": "calculated", "src": "Moebius 9104 data sheet: 5900 cSt at 0 C, 1250 at 20 C"}
+  ],
+  "jewel_centre_upper": [
+    {"q": "does", "say": "I carry 127 grams on a pivot 0.65 millimetres thick. No other jewel has it so heavy.", "tag": "calculated", "src": "analysis/wear/wear.csv, 1.248 N"},
+    {"q": "learned", "say": "In 1947 Elgin dropped a watch into boiling acid. Only the jewels and its new mainspring survived.", "tag": "published", "src": "Time, 17 March 1947, Wind-Up"}
+  ],
+  "oil_centre_upper": [
+    {"q": "fails", "say": "If I come out black, metal is wearing. More oil does not help; take it apart.", "tag": "published", "src": "BHI, Practical Lubrication, 2025, p19"}
+  ],
+  "jewel_third_lower": [
+    {"q": "fails", "say": "Feeling a depth, a beginner presses too hard on the pinion and crushes the lower jewel. Better once than never.", "tag": "published", "src": "Schultz 1924, section 52, p26"}
+  ],
+  "oil_third_lower": [
+    {"q": "does", "say": "Thick oil here, thin oil from the next wheel on. Slow and heavy wants thick, quick and light wants thin.", "tag": "published", "src": "BHI, Practical Lubrication, 2025, p5 and p6; ETA CT 6497-1 2016 p13"}
+  ],
+  "jewel_third_upper": [
+    {"q": "made", "say": "I am pushed into a hole a hundredth of a millimetre too small. No cement, no rim folded over.", "tag": "guess", "src": "movement.yaml, fits.jewel_press"},
+    {"q": "learned", "say": "In 1885 a Geneva dealer sold rubies as natural. Round gas bubbles gave them away: they were made in fire.", "tag": "published", "src": "MRS Bulletin, Replicating Nature's Treasures"}
+  ],
+  "oil_third_upper": [
+    {"q": "fails", "say": "Watch oil hardly dries. If I am gone, I crept away.", "tag": "published", "src": "rio-uhren.de, Schmierstoffe in Uhren; validation/outside/oils.csv"}
+  ],
+  "jewel_fourth_lower": [
+    {"q": "made", "say": "The ruby I was cut from was split lengthwise first. That let the strain out, or it could have cracked.", "tag": "published", "src": "IGC 2023, Snapshot of rubies from 1915"}
+  ],
+  "oil_fourth_lower": [
+    {"q": "fails", "say": "Too much of me is as bad as none: I run over the edge and pull the rest after me.", "tag": "published", "src": "BHI, Practical Lubrication, 2025, p1"}
+  ],
+  "jewel_fourth_upper": [
+    {"q": "fails", "say": "Press the seconds hand down in front, and I may crack here at the back.", "tag": "published", "src": "Fritts, The Watch Adjuster's Manual, 1894, p138"}
+  ],
+  "oil_fourth_upper": [
+    {"q": "fails", "say": "Dry already? Then do not oil again. Grit lies in the hole, and fresh oil only sets it grinding.", "tag": "published", "src": "BHI, Practical Lubrication, 2025, p19"}
+  ],
+  "jewel_escape_lower": [
+    {"q": "learned", "say": "How to grow a ruby lay in Paris in sealed letters from 1891 and 1892. They were opened in 1910.", "tag": "published", "src": "MRS Bulletin, Replicating Nature's Treasures"}
+  ],
+  "oil_escape_lower": [
+    {"q": "does", "say": "I am two millionths of a millilitre, a tenth of what the centre wheel gets.", "tag": "calculated", "src": "build/crew/jewels.json"}
+  ],
+  "jewel_escape_upper": [
+    {"q": "does", "say": "I carry 0.4 grams. The centre jewel, three wheels back, carries three hundred times more.", "tag": "calculated", "src": "analysis/wear/wear.csv"}
+  ],
+  "oil_escape_upper": [
+    {"q": "does", "say": "All eight drops on the train, put together, make one ball 0.65 millimetres wide.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 5"}
+  ],
+  "jewel_pallet_lower": [
+    {"q": "does", "say": "Look for oil here and you find none. ETA draws no drop for the pallet pivots.", "tag": "published", "src": "ETA CT 6497-1 2016 p16 and p17"}
+  ],
+  "jewel_pallet_upper": [
+    {"q": "shape", "say": "My hole is rounded inside like the neck of a vase. The pivot touches only the narrowest ring.", "tag": "published", "src": "US 2,645,078, Ard Bulova, 1953; crew/parts/jewels.py"}
+  ]
+}

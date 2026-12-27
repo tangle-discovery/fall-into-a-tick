@@ -1,0 +1,56 @@
+# What does not scale. Full (printed) size: mm, g, N, kg, kg m2. Every row says what it is: published, measured, computed or assumed.
+# movement.yaml and variants/print-20x.yaml hold the escapement itself, in watch millimetres.
+scale: {v: 20, src: assumed, ref: "our choice: large enough for a common printer, small enough for a wall"}
+print_error: {v: 0.2, unit: mm, src: assumed, ref: "our figure for a 0.4 mm nozzle, taken on every size at once, always in the worst direction"}
+plastic:
+  density_pla:  {v: 1.24, unit: g/cm3, src: published, ref: "PLA data sheets"}
+  density_petg: {v: 1.27, unit: g/cm3, src: published, ref: "PETG data sheets"}
+  fill:         {v: 0.70, src: assumed, ref: "share of solid plastic, 4 walls and 40 % infill in parts 6 to 12 mm thick. Weigh yours"}
+wheel:
+  thickness:    {v: 6.0, unit: mm, src: assumed, ref: "our choice; 2.6 mm to scale would bend"}
+lever:
+  thickness:    {v: 8.0, unit: mm, src: assumed, ref: "our choice; 4.4 mm to scale"}
+  tip_air:      {v: 1.6, unit: mm, src: assumed, ref: "air between tooth tips and the lever body, which here lies in the wheel's plane"}
+stone:
+  thickness:    {v: 10.0, unit: mm, src: assumed, ref: "our choice: 2 mm wider than the wheel on each side"}
+fits:
+  bearing_seat: {v: 0.10, unit: mm, src: assumed, ref: "on diameter, 623 bearing in its pocket; coupon_bearing finds yours"}
+  rod_hole:     {v: 3.10, unit: mm, src: assumed, ref: "3 mm rod, printed hole reamed by the rod itself"}
+  stone_slot:   {v: 0.20, unit: mm, src: assumed, ref: "both sides together"}
+  endshake:     {v: 0.6, unit: mm, src: assumed, ref: "along each rod"}
+friction:
+  stones:       {v: 0.25, src: assumed, ref: "dry PETG on PLA along the print lines"}
+  impulse_pin:  {v: 0.25, src: assumed, ref: "same"}
+  ball_bearing: {v: 0.01, src: assumed, ref: "side load times half the rod: lever and wheel on 623 ball bearings"}
+  restitution:  {v: 0.5, src: assumed, ref: "plastic on plastic at 0.1 to 0.5 m/s"}
+balance:
+  outer_diameter:   {v: 280.0, unit: mm, src: computed, ref: "14.0 mm times 20"}
+  rim_inner_radius: {v: 122.0, unit: mm, src: assumed, ref: "our choice: 18 mm rim, room for an M8 nut"}
+  arm_width:        {v: 14.0, unit: mm, src: assumed, ref: "our choice"}
+  bolt_radius:      {v: 131.0, unit: mm, src: assumed, ref: "middle of the rim"}
+  bolt_angles_deg:  {v: [5.0, 13.5], unit: deg, src: assumed, ref: "either side of each joint: 12 M6x16 with nuts"}
+  spare_angles_deg: {v: [-32.0, -16.0, 0.0, 16.0, 32.0], unit: deg, src: assumed, ref: "holes for timing bolts, five in each third"}
+  timing_angles_deg: {v: [], unit: deg, src: assumed, ref: "holes filled in the reference build: none, so that bolts can only be added"}
+  splice_half_deg:  {v: 18.0, unit: deg, src: assumed, ref: "our choice"}
+  joint_gap_deg:    {v: 0.15, unit: deg, src: assumed, ref: "0.3 mm between the thirds"}
+  beat_screw_radius: {v: 15.0, unit: mm, src: assumed, ref: "our choice"}
+  inertia:          {v: 0.00477, unit: kg m2, src: assumed, ref: "until build.py weighs it"}
+  mass:             {v: 0.42, unit: kg, src: assumed, ref: "until build.py weighs it"}
+  air_arm_height:   {v: 14.0, unit: mm, src: assumed, ref: "arms 12 mm deep plus the drag of the bolt heads"}
+  bearing_torque:   {v: 0.20, unit: N*mm, src: assumed, ref: "both 623 bearings together, washed and lightly oiled"}
+hairspring:
+  material:      {v: PLA, src: assumed, ref: "less damping than PETG"}
+  young:         {v: 3.0, unit: GPa, src: assumed, ref: "printed along the lines; coupon_spring measures yours"}
+  thickness:     {v: 2.94, unit: mm, src: assumed, ref: "seven lines of 0.42"}
+  height:        {v: 12.0, unit: mm, src: assumed, ref: "our choice"}
+  turns:         {v: 4.5, src: assumed, ref: "our choice: with the watch's 13 turns the coils of plastic would touch"}
+  collet_radius: {v: 22.0, unit: mm, src: assumed, ref: "our choice"}
+  outer_radius:  {v: 95.0, unit: mm, src: assumed, ref: "our choice; the watch's 74.6 to 85 would be tighter"}
+  stud_angle:    {v: -64.8, unit: deg, src: computed, ref: "under the right leg of the cock"}
+  hand:          {v: 1, src: assumed, ref: "anticlockwise outward seen from the front, as in the watch"}
+  loss_factor:   {v: 0.02, src: assumed, ref: "middle of what is published for printed PLA, 0.012 to 0.03; see README.md"}
+drive:
+  drum_radius: {v: 10.0, unit: mm, src: assumed, ref: "to the middle of the cord"}
+  cord:        {v: 0.8, unit: mm, src: assumed, ref: "braided cord"}
+  weight:      {v: 2.5, unit: kg, src: assumed, ref: "a gym plate"}
+  efficiency:  {v: 0.95, src: assumed, ref: "two ball bearings and a cord"}

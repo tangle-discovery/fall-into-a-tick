@@ -1,0 +1,128 @@
+{
+ "shock_block_upper": [
+  {
+   "q": "does",
+   "say": "I am built to be hit. The staff's thick shoulder strikes me before its thin tip can bend.",
+   "tag": "published",
+   "src": "Wikipedia, Incabloc shock protection system"
+  },
+  {
+   "q": "fails",
+   "say": "Without me, a fall of one metre loads the pivot with 2780 megapascals. The steel gives way near 2290.",
+   "tag": "calculated",
+   "src": "analysis/wear/README.md, headline 4"
+  },
+  {
+   "q": "learned",
+   "say": "The British army hesitated: servicing shockproof watches took 10 to 15 minutes longer. It asked for them in 1947.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Shock protection"
+  }
+ ],
+ "shock_block_lower": [
+  {
+   "q": "learned",
+   "say": "Before me such settings needed two springs. In 1933 Fritz Marti cut me a slope, and one spring did both jobs.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Shock protection; Swiss patent 168494"
+  }
+ ],
+ "shock_setting_upper": [
+  {
+   "q": "shape",
+   "say": "Only a slope and a spring hold me. A blow slides me uphill, and the slope brings me home.",
+   "tag": "published",
+   "src": "Incabloc SA, Shock absorbers, highlights and lubrication"
+  },
+  {
+   "q": "learned",
+   "say": "The story goes that Breguet threw his watch on the floor before Talleyrand's guests. It still ran.",
+   "tag": "published",
+   "src": "Breguet, Invention of the pare-chute; told there as a family tradition"
+  }
+ ],
+ "shock_setting_lower": [
+  {
+   "q": "does",
+   "say": "My maker says I yield at 35 grams. On this balance that is 176 times its own weight.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, setting_gives_way_acceleration; Incabloc SA, Shock absorbers, highlights and lubrication"
+  }
+ ],
+ "jewel_balance_hole_upper": [
+  {
+   "q": "does",
+   "say": "Hang the watch up, and the pivots lose four times as much as they do lying down.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hanging_pivots_over_lying"
+  }
+ ],
+ "jewel_balance_hole_lower": [
+  {
+   "q": "shape",
+   "say": "I leave the pivot five thousandths of a millimetre of room on each side. That is all the room the oil gets.",
+   "tag": "calculated",
+   "src": "build/crew/shock.json; build/params.json, jewel_hole_clearance"
+  }
+ ],
+ "oil_capillary_upper": [
+  {
+   "q": "shape",
+   "say": "Nothing walls me in. The gap is narrowest at the hole, so that is where I stay.",
+   "tag": "published",
+   "src": "Wikipedia, Jewel bearing; Incabloc SA, Shock absorbers, highlights and lubrication"
+  },
+  {
+   "q": "fails",
+   "say": "Ten years make me a third thicker. That is not the trouble. The trouble is where I have gone.",
+   "tag": "calculated",
+   "src": "analysis/wear/README.md, ten years of oil"
+  }
+ ],
+ "oil_capillary_lower": [
+  {
+   "q": "does",
+   "say": "A hundredth of a cubic millimetre of me is all that stands between steel and ruby.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, oil_balance_pivot_mm3"
+  }
+ ],
+ "jewel_balance_cap_upper": [
+  {
+   "q": "does",
+   "say": "They call me upper. Yet when the watch lies on your table, dial up, the whole balance stands on me.",
+   "tag": "calculated",
+   "src": "build/crew/shock.json: I sit on the bridge side, which is then below"
+  }
+ ],
+ "jewel_balance_cap_lower": [
+  {
+   "q": "does",
+   "say": "I have an easy life. The balance stands on me only when the watch lies on its face.",
+   "tag": "calculated",
+   "src": "build/crew/shock.json: I sit on the dial side"
+  }
+ ],
+ "incabloc_spring_upper": [
+  {
+   "q": "shape",
+   "say": "I am bent like a lyre, so that a long thin arm fits into two millimetres.",
+   "tag": "published",
+   "src": "Incabloc SA, Shock absorbers, highlights and lubrication"
+  },
+  {
+   "q": "fails",
+   "say": "Open me carelessly and I fly. One repairer holds my tips in sticky tape so that he keeps me.",
+   "tag": "published",
+   "src": "Watch Repair Talk, Inca bloc hell"
+  }
+ ],
+ "incabloc_spring_lower": [
+  {
+   "q": "does",
+   "say": "Fold me up and both rubies lift out. Before me they were held by screws, and cleaning took longer.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Shock protection"
+  }
+ ]
+}

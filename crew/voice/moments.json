@@ -1,0 +1,124 @@
+[
+ {
+  "do": "Pull out the guard pin, then knock the watch: 100 g for two thousandths of a second.",
+  "see": "The lever falls over behind the balance. The jewel comes home to the outside of the fork. Dead within 0.15 seconds.",
+  "say": "That sliver of brass had touched nothing until now.",
+  "src": "crew/voice/moments_check.json, pull_the_guard_pin_and_knock",
+  "verb": "pull",
+  "set": {
+   "guardPin": false
+  },
+  "then": {
+   "shock": {
+    "g": 100,
+    "ms": 2
+   }
+  }
+ },
+ {
+  "do": "Cut the two horns off the fork and give the same knock.",
+  "see": "Nothing. The swing goes on at 324 degrees, as if you had cut off nothing.",
+  "say": "The big horns looked like the safety. The small pin was.",
+  "src": "crew/voice/moments_check.json, cut_the_horns_and_knock",
+  "verb": "cut",
+  "set": {
+   "horns": false
+  },
+  "then": {
+   "shock": {
+    "g": 100,
+    "ms": 2
+   }
+  }
+ },
+ {
+  "do": "Pump the air out of the room.",
+  "see": "The swing climbs to 342 degrees, the jewel strikes the fork from behind, and the watch races: 354 seconds a day.",
+  "say": "It had been leaning on the air all along.",
+  "src": "crew/voice/moments_check.json, pump_out_the_air",
+  "verb": "pump",
+  "set": {
+   "pressure_hPa": 10
+  }
+ },
+ {
+  "do": "Fit the mainspring ETA printed in its own sheet of June 2010.",
+  "see": "The watch gallops. 342 degrees, eleven minutes a day too fast, and a doubled tick.",
+  "say": "In the sheet of January 2012 the spring is nine percent weaker. ETA calls it a correction.",
+  "src": "crew/voice/moments_check.json, fit_the_spring_of_2010; frontier.jsonl, the-2010-spring",
+  "verb": "fit",
+  "set": {
+   "springStrength": 1.102
+  }
+ },
+ {
+  "do": "Put a heavy spot on the balance and hang the watch, 6 up, then 12 up. Weaken the mainspring and repeat.",
+  "see": "Strong spring: 6 up gains 3.5 seconds a day, 12 up loses 22. Weak: 6 up loses 34, 12 up 8.",
+  "say": "The weight never moved. Only the swing did, past 220 degrees.",
+  "src": "crew/voice/moments_check.json, heavy_spot_then_weaker_spring; Phillips 1866, p. 321 and 331",
+  "verb": "hang",
+  "set": {
+   "poise": {
+    "ug_cm": 60,
+    "angle": 0
+   },
+   "springStrength": 0.55
+  }
+ },
+ {
+  "do": "Take the watch off its nail and lay it down.",
+  "see": "The swing opens from 279 to 328 degrees within a minute, and nobody has wound anything.",
+  "say": "Hanging, two pivots rub on their sides. Lying, one stands on its tip.",
+  "src": "crew/voice/moments_check.json, lay_it_down and hang_it_up",
+  "verb": "lay",
+  "set": {
+   "gravity": [
+    0,
+    0,
+    9.80665
+   ]
+  }
+ },
+ {
+  "do": "Age the oil by twenty years.",
+  "see": "The swing sinks from 329 to 205 degrees. The watch ticks on and loses 25 seconds a day.",
+  "say": "It still goes. That is why nobody brings it in.",
+  "src": "crew/voice/moments_check.json, age_the_oil; the law of ageing is assumed, analysis/wear/README.md",
+  "verb": "age",
+  "set": {
+   "oilYears": 20
+  }
+ },
+ {
+  "do": "Bend the hairspring by 0.15 millimetres. Read the rate. Bend it back.",
+  "see": "Nine seconds a day faster while it is bent. Put back, the rate is where it was to the hundredth.",
+  "say": "A real spring may remember it for months. Ours cannot, and we found no published test.",
+  "src": "crew/voice/moments_check.json, bend_the_hairspring_and_put_it_back; Hammersley, Horological Journal 2, 1860, p. 126",
+  "verb": "bend",
+  "set": {
+   "springBend_mm": 0.15
+  }
+ },
+ {
+  "do": "Take out the fork and let the balance swing alone.",
+  "see": "Half the swing is gone after 27 seconds, nine tenths after 79.",
+  "say": "All that work, day and night, for a wheel that would stop within two minutes.",
+  "src": "crew/voice/moments_check.json, take_out_the_fork",
+  "verb": "take out",
+  "then": {
+   "create": {
+    "escapement": false
+   }
+  }
+ },
+ {
+  "do": "Carry the watch from a cold cellar into the summer sun: 8 degrees, then 38.",
+  "see": "The rate moves by a tenth of a second a day.",
+  "say": "With a steel spring: five and a half minutes. The man who cured that got the Nobel Prize in 1920.",
+  "src": "crew/voice/moments_check.json, warm_it; Guillaume, Nobel lecture 1920, p. 469: 11 s a day for each degree",
+  "verb": "warm",
+  "set": {
+   "temperature": 38
+  }
+ }
+]

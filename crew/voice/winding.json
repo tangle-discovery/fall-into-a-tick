@@ -1,0 +1,34 @@
+{
+  "ratchet_wheel": [
+    {"q": "does", "say": "One tooth of mine holds back the whole spring, day and night, with the weight of 300 grams.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 9"},
+    {"q": "fails", "say": "Once the tips of my teeth are knocked off, no file helps. Only a new wheel.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p2"},
+    {"q": "made", "say": "As a rule the flanks of a ratchet tooth lean back a little, to draw the click in. Mine stand straight.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p2; movement.yaml, winding_teeth"}
+  ],
+  "crown_wheel": [
+    {"q": "does", "say": "I turn against the clock while you wind. That is why my screw has a left hand thread.", "tag": "published", "src": "Schultz 1924, section 465, p191"},
+    {"q": "fails", "say": "Winding bumps at every tooth? Then somebody has paired me with a wheel of the wrong number of teeth.", "tag": "published", "src": "Schultz 1924, sections 457 to 459, p189"},
+    {"q": "shape", "say": "I have 35 teeth and change nothing in the sum. I only carry the turn from the stem to the spring.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 2"}
+  ],
+  "crown_wheel_core": [
+    {"q": "learned", "say": "Before me the steel wheel ran on a brass boss and wore it hollow. A ring cured it.", "tag": "published", "src": "Schultz 1924, section 444, p184"},
+    {"q": "does", "say": "The screw presses on me, not on the wheel. So it can be tight and the wheel still turn.", "tag": "measured", "src": "ETA CT 6497-1 2016 p14, part 19"}
+  ],
+  "click": [
+    {"q": "does", "say": "The sound of winding is mine: thirteen clicks for each turn of the crown.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 2"},
+    {"q": "shape", "say": "My screw must lie in line with the push of the tooth. Make me too short, and I work like a press.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p1 and p2"},
+    {"q": "fails", "say": "If I slip, the whole spring lets go at once, and pivots and teeth break.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p2"},
+    {"q": "learned", "say": "I let the wheel slide back a little after winding. Fully wound, the spring gives less than a quarter turn earlier.", "tag": "published", "src": "Jendritzki, Die Zugfeder, 1950, p2"}
+  ],
+  "click_spring": [
+    {"q": "does", "say": "A bent wire two tenths of a millimetre thick. The ratchet lifts me 67,000 times a year.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 10"},
+    {"q": "fails", "say": "Made too thick I break at the first winding. Made too thin I break later, at the bend.", "tag": "published", "src": "Schultz 1924, sections 369 and 370, p157"},
+    {"q": "learned", "say": "In the early 1880s a Swiss factory made click and spring in one piece. It gave away spares by the gross.", "tag": "published", "src": "Schultz 1924, section 367, p155"},
+    {"q": "made", "say": "If the edge of my pocket is not square, I jump out when the ratchet wheel comes off.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p3"}
+  ],
+  "crown_wheel_oil": [
+    {"q": "does", "say": "ETA draws me on the ring, thick oil, and nowhere on the teeth.", "tag": "published", "src": "ETA CT 6497-1 2016 p14"}
+  ],
+  "click_post_oil": [
+    {"q": "does", "say": "A small click needs no oil. A bigger one, like this, wants a little.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p4; ETA CT 6497-1 2016 p14"}
+  ]
+}

@@ -1,0 +1,1181 @@
+{
+ "drawn": {
+  "lock_entry": 1.5000000138551408,
+  "run_entry": 0.4999999903709867,
+  "drop_to_exit": 2.4000000032676287,
+  "lock_exit": 1.5000000118779808,
+  "run_exit": 0.5000000082480703,
+  "drop_to_entry": 2.3999999975684565,
+  "guard_shake": 0.5000000061112687,
+  "safe_entry": 1.4999999981148586,
+  "safe_exit": 1.5000000140147822,
+  "jewel_free": 0.015000000000000013,
+  "horn_room": 0.2639160098887313
+ },
+ "worst_sum": {
+  "lock_entry": -0.44888545060928586,
+  "run_entry": -1.1189398164047792,
+  "drop_to_exit": 1.3554249962934062,
+  "lock_exit": -0.8517816446852327,
+  "run_exit": -1.4929541036018277,
+  "drop_to_entry": 1.763033104222,
+  "guard_shake": -0.3250998618003903,
+  "safe_entry": -0.16850344952306795,
+  "safe_exit": -0.1973853206478493,
+  "jewel_free": 0.009000000000000015,
+  "horn_room": -0.3965479934100461
+ },
+ "worst_solved": {
+  "lock_entry": -0.4500247636585739,
+  "run_entry": -1.1200699487531836,
+  "drop_to_exit": 1.3888146594330226,
+  "lock_exit": -0.8550030256932427,
+  "run_exit": -1.4905449709956142,
+  "drop_to_entry": 1.7555552142002553,
+  "guard_shake": -0.28904140886735835,
+  "safe_entry": -0.1914376731930193,
+  "safe_exit": -0.21900882729289015,
+  "jewel_free": 0.009000000000000015,
+  "horn_room": -0.44016231046836796
+ },
+ "root_sum_square": {
+  "lock_entry": 0.7461000079046958,
+  "run_entry": -0.0187549782120518,
+  "drop_to_exit": 1.9706649575916404,
+  "lock_exit": 0.582842956631876,
+  "run_exit": -0.14482682142261205,
+  "drop_to_entry": 2.157069448548034,
+  "guard_shake": 0.1333339328081502,
+  "safe_entry": 0.977424166982568,
+  "safe_exit": 0.9667017063990982,
+  "jewel_free": 0.01075735931288073,
+  "horn_room": -0.04941062149948694
+ },
+ "short_share": {
+  "lock_entry": 0.0,
+  "run_entry": 0.00195,
+  "drop_to_exit": 0.0,
+  "lock_exit": 0.0,
+  "run_exit": 0.00954,
+  "drop_to_entry": 0.0,
+  "guard_shake": 2e-05,
+  "safe_entry": 0.0,
+  "safe_exit": 0.0,
+  "jewel_free": 0.0,
+  "horn_room": 0.00595
+ },
+ "any_short_share": 0.0167,
+ "any_short_without": {
+  "wheel_pallet": 0.009495,
+  "pallet_balance": 0.016505,
+  "entry_stone": 0.014475,
+  "exit_stone": 0.01612,
+  "stone_width": 0.015705,
+  "stone_angle": 0.014275,
+  "tooth_landing": 0.0167,
+  "tooth_leaving": 0.014065,
+  "tooth_pitch": 0.0167,
+  "bankings": 0.011695,
+  "fork_skew": 0.014705,
+  "guard_pin": 0.012925,
+  "safety_roller": 0.01463,
+  "jewel_place": 0.012005,
+  "jewel_size": 0.0167,
+  "notch_size": 0.0167,
+  "horns": 0.01188,
+  "play_pallet": 0.014655,
+  "play_pallet_x": 0.014795,
+  "play_escape": 0.012375,
+  "play_balance": 0.01663,
+  "play_balance_x": 0.01625
+ },
+ "any_short_after_setting": 0.0,
+ "heights": {
+  "tooth_inside_the_stone_mm": 0.10500000000000001,
+  "used_by_endshake_and_tilt_mm": 0.05487804878048781,
+  "guard_pin_may_miss_the_roller_by_mm": 0.16,
+  "used_mm": 0.06544715447154473
+ },
+ "change_for_each_limit": {
+  "lock_entry": {
+   "wheel_pallet": -0.49876362767178095,
+   "pallet_balance": 0.0,
+   "entry_stone": 0.15387740696568875,
+   "exit_stone": 0.1391333039432815,
+   "stone_width": 0.08534063209090925,
+   "stone_angle": 0.15274896028208096,
+   "tooth_landing": 0.1563761622017863,
+   "tooth_leaving": 0.13919327445893726,
+   "tooth_pitch": 0.0,
+   "bankings": 0.0,
+   "fork_skew": 2.5424107263916085e-14,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.24938051371171777,
+   "play_pallet_x": -2.5424107263916085e-14,
+   "play_escape": -0.3740715831381676,
+   "play_balance": 0.0,
+   "play_balance_x": 2.5424107263916085e-14
+  },
+  "run_entry": {
+   "wheel_pallet": 0.2290160673704336,
+   "pallet_balance": 0.0,
+   "entry_stone": 0.0,
+   "exit_stone": -0.13913330394328158,
+   "stone_width": -0.08534063209090925,
+   "stone_angle": -0.15274896028208096,
+   "tooth_landing": 0.0,
+   "tooth_leaving": -0.13919327445893723,
+   "tooth_pitch": 0.0,
+   "bankings": 0.2491120848394885,
+   "fork_skew": -0.14323944878270273,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": 0.11450754529503451,
+   "play_pallet_x": -0.13701234176770757,
+   "play_escape": 0.17176162318449387,
+   "play_balance": 0.0,
+   "play_balance_x": -0.05787452476069593
+  },
+  "drop_to_exit": {
+   "wheel_pallet": -0.2908576399214946,
+   "pallet_balance": 0.0,
+   "entry_stone": 0.05935948242359523,
+   "exit_stone": 1.9095836023552692e-13,
+   "stone_width": -0.05420668469343126,
+   "stone_angle": 0.11819679948909334,
+   "tooth_landing": 0.03080033311489827,
+   "tooth_leaving": 0.03663630263123818,
+   "tooth_pitch": -0.09094568176679707,
+   "bankings": 0.0,
+   "fork_skew": -6.439293542825908e-15,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.14542883757542868,
+   "play_pallet_x": 0.0,
+   "play_escape": -0.21814324535804852,
+   "play_balance": 0.0,
+   "play_balance_x": 0.0
+  },
+  "lock_exit": {
+   "wheel_pallet": -0.6127903478967571,
+   "pallet_balance": 0.0,
+   "entry_stone": 0.17751622275586065,
+   "exit_stone": 0.1540674352378436,
+   "stone_width": 0.11988509712825812,
+   "stone_angle": 0.17647312726168907,
+   "tooth_landing": 0.16100992970446326,
+   "tooth_leaving": 0.18405572748498233,
+   "tooth_pitch": 0.0,
+   "bankings": 0.0,
+   "fork_skew": -2.5424107263916085e-14,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.3063929522094617,
+   "play_pallet_x": 2.5424107263916085e-14,
+   "play_escape": -0.45959081688382153,
+   "play_balance": 0.0,
+   "play_balance_x": -2.5424107263916085e-14
+  },
+  "run_exit": {
+   "wheel_pallet": 0.3323502251299495,
+   "pallet_balance": 0.0,
+   "entry_stone": -0.17751622275586074,
+   "exit_stone": 0.0,
+   "stone_width": -0.11988509712825815,
+   "stone_angle": -0.17647312726168904,
+   "tooth_landing": 0.0,
+   "tooth_leaving": -0.18405572748498222,
+   "tooth_pitch": 0.0,
+   "bankings": 0.24911208483948852,
+   "fork_skew": 0.14323944878272823,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": 0.16617379551809472,
+   "play_pallet_x": 0.13701234176768212,
+   "play_escape": 0.24926151642044375,
+   "play_balance": 0.0,
+   "play_balance_x": 0.05787452476072136
+  },
+  "drop_to_entry": {
+   "wheel_pallet": 0.13453210647937164,
+   "pallet_balance": 0.0,
+   "entry_stone": -5.084821452783217e-14,
+   "exit_stone": 0.026326414280045674,
+   "stone_width": -0.07483640338861375,
+   "stone_angle": 0.1043332305733089,
+   "tooth_landing": 0.014152161114895145,
+   "tooth_leaving": 0.02367504626743444,
+   "tooth_pitch": -0.09094568176679707,
+   "bankings": 0.0,
+   "fork_skew": 0.0,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": 0.0672664353043384,
+   "play_pallet_x": 0.0,
+   "play_escape": 0.10089941417158155,
+   "play_balance": 0.0,
+   "play_balance_x": -1.9095836023552692e-14
+  },
+  "guard_shake": {
+   "wheel_pallet": 0.0,
+   "pallet_balance": 0.16286318143674586,
+   "entry_stone": 0.0,
+   "exit_stone": 0.0,
+   "stone_width": 0.0,
+   "stone_angle": 0.0,
+   "tooth_landing": 0.0,
+   "tooth_leaving": 0.0,
+   "tooth_pitch": 0.0,
+   "bankings": 0.24911208483948852,
+   "fork_skew": 0.0,
+   "guard_pin": -0.15045502740466565,
+   "safety_roller": -0.09987486564625464,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.08139735429225212,
+   "play_pallet_x": 0.0,
+   "play_escape": 0.0,
+   "play_balance": 0.08139735429225212,
+   "play_balance_x": 0.0
+  },
+  "safe_entry": {
+   "wheel_pallet": -0.2697475603013474,
+   "pallet_balance": -0.16286318143674583,
+   "entry_stone": 0.15387740696568886,
+   "exit_stone": 0.0,
+   "stone_width": 0.0,
+   "stone_angle": 0.0,
+   "tooth_landing": 0.1563761622017864,
+   "tooth_leaving": 0.0,
+   "tooth_pitch": 0.0,
+   "bankings": 0.0,
+   "fork_skew": -0.14323944878267725,
+   "guard_pin": 0.15045502740466565,
+   "safety_roller": 0.09987486564625458,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.05347561412443114,
+   "play_pallet_x": -0.13701234176773303,
+   "play_escape": -0.20230995995367362,
+   "play_balance": -0.08139735429225214,
+   "play_balance_x": -0.057874524760670565
+  },
+  "safe_exit": {
+   "wheel_pallet": -0.2804401227668075,
+   "pallet_balance": -0.16286318143674583,
+   "entry_stone": 0.0,
+   "exit_stone": 0.1540674352378436,
+   "stone_width": 0.0,
+   "stone_angle": 0.0,
+   "tooth_landing": 0.16100992970446337,
+   "tooth_leaving": 0.0,
+   "tooth_pitch": 0.0,
+   "bankings": 0.0,
+   "fork_skew": 0.14323944878270278,
+   "guard_pin": 0.15045502740466565,
+   "safety_roller": 0.0998748656462547,
+   "jewel_place": 0.0,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.0,
+   "play_pallet": -0.05882180239911494,
+   "play_pallet_x": 0.1370123417677075,
+   "play_escape": -0.21032930046337772,
+   "play_balance": -0.08139735429225203,
+   "play_balance_x": 0.05787452476069588
+  },
+  "jewel_free": {
+   "wheel_pallet": 0.0,
+   "pallet_balance": 0.0,
+   "entry_stone": 0.0,
+   "exit_stone": 0.0,
+   "stone_width": 0.0,
+   "stone_angle": 0.0,
+   "tooth_landing": 0.0,
+   "tooth_leaving": 0.0,
+   "tooth_pitch": 0.0,
+   "bankings": 0.0,
+   "fork_skew": 0.0,
+   "guard_pin": 0.0,
+   "safety_roller": 0.0,
+   "jewel_place": 0.0,
+   "jewel_size": -0.002999999999999999,
+   "notch_size": 0.002999999999999999,
+   "horns": 0.0,
+   "play_pallet": 0.0,
+   "play_pallet_x": 0.0,
+   "play_escape": 0.0,
+   "play_balance": 0.0,
+   "play_balance_x": 0.0
+  },
+  "horn_room": {
+   "wheel_pallet": 0.0,
+   "pallet_balance": -0.025383255275216482,
+   "entry_stone": 0.0,
+   "exit_stone": 0.0,
+   "stone_width": 0.0,
+   "stone_angle": 0.0,
+   "tooth_landing": 0.0,
+   "tooth_leaving": 0.0,
+   "tooth_pitch": 0.0,
+   "bankings": -1.942890293094024e-16,
+   "fork_skew": 0.0,
+   "guard_pin": 0.15045502740466565,
+   "safety_roller": 0.09987486564625464,
+   "jewel_place": -0.17971803627483285,
+   "jewel_size": 0.0,
+   "notch_size": 0.0,
+   "horns": 0.17971803627483274,
+   "play_pallet": 0.012657391211487429,
+   "play_pallet_x": 0.0,
+   "play_escape": 0.0,
+   "play_balance": -0.012657391211487429,
+   "play_balance_x": 0.0
+  }
+ },
+ "more_run": [
+  {
+   "run": 0.5,
+   "short_share": {
+    "lock_entry": 0.0,
+    "run_entry": 0.00195,
+    "drop_to_exit": 0.0,
+    "lock_exit": 0.0,
+    "run_exit": 0.00954,
+    "drop_to_entry": 0.0,
+    "guard_shake": 2e-05,
+    "safe_entry": 0.0,
+    "safe_exit": 0.0,
+    "jewel_free": 0.0,
+    "horn_room": 0.00595
+   },
+   "any": 0.0167
+  },
+  {
+   "run": 0.75,
+   "short_share": {
+    "lock_entry": 0.0,
+    "run_entry": 1.5e-05,
+    "drop_to_exit": 0.0,
+    "lock_exit": 0.0,
+    "run_exit": 0.000245,
+    "drop_to_entry": 0.0,
+    "guard_shake": 1.5e-05,
+    "safe_entry": 0.0,
+    "safe_exit": 0.0,
+    "jewel_free": 0.0,
+    "horn_room": 0.005755
+   },
+   "any": 0.00603
+  },
+  {
+   "run": 1.0,
+   "short_share": {
+    "lock_entry": 0.0,
+    "run_entry": 0.0,
+    "drop_to_exit": 0.0,
+    "lock_exit": 0.0,
+    "run_exit": 0.0,
+    "drop_to_entry": 0.0,
+    "guard_shake": 0.0,
+    "safe_entry": 0.0,
+    "safe_exit": 0.0,
+    "jewel_free": 0.0,
+    "horn_room": 0.024005
+   },
+   "any": 0.024005
+  },
+  {
+   "run": 1.25,
+   "short_share": {
+    "lock_entry": 0.0,
+    "run_entry": 0.0,
+    "drop_to_exit": 0.0,
+    "lock_exit": 0.0,
+    "run_exit": 0.0,
+    "drop_to_entry": 0.0,
+    "guard_shake": 0.0,
+    "safe_entry": 0.0,
+    "safe_exit": 0.0,
+    "jewel_free": 0.0,
+    "horn_room": 0.206665
+   },
+   "any": 0.206665
+  },
+  {
+   "run": 1.5,
+   "why_not": "the lever can lean 0.50 deg off its banking before the guard pin stops it, but the jewel clears the horns only up to 0.43: a knock would send the jewel into the horn"
+  },
+  {
+   "run": 1.75,
+   "why_not": "the lever can lean 0.50 deg off its banking before the guard pin stops it, but the jewel clears the horns only up to 0.25: a knock would send the jewel into the horn"
+  }
+ ],
+ "engine": {
+  "drawn": {
+   "name": "drawn",
+   "swing": 329.4575806161423,
+   "rate": -3.030652789366428,
+   "fate": "runs",
+   "beat_ms": 0.028260450219325533,
+   "lift": 43.99999665344871,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 326.82037704705414
+   },
+   "weakest": 243.85921776944022
+  },
+  "lock_entry likely": {
+   "name": "lock_entry likely",
+   "swing": 336.6513636649981,
+   "rate": -1.2007822166289372,
+   "fate": "runs",
+   "beat_ms": 0.032453858121817857,
+   "lift": 42.17706036843697,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 334.091435650461
+   },
+   "weakest": 249.86949618257393
+  },
+  "lock_entry worst": {
+   "name": "lock_entry worst",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "lock_exit likely": {
+   "name": "lock_exit likely",
+   "swing": 336.4740367082921,
+   "rate": -1.227207635314187,
+   "fate": "runs",
+   "beat_ms": 0.03235849332214538,
+   "lift": 42.16082542329237,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 333.8955390604578
+   },
+   "weakest": 249.70717084206717
+  },
+  "lock_exit worst": {
+   "name": "lock_exit worst",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "run_entry likely": {
+   "name": "run_entry likely",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "run_entry worst": {
+   "name": "run_entry worst",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "run_exit likely": {
+   "name": "run_exit likely",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "run_exit worst": {
+   "name": "run_exit worst",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "safe_entry likely": {
+   "name": "safe_entry likely",
+   "swing": 333.67769145644166,
+   "rate": -1.7554465757307014,
+   "fate": "runs",
+   "beat_ms": 0.029831478514345065,
+   "lift": 42.92189641322548,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 331.12437762486024
+   },
+   "weakest": 249.20607289497207
+  },
+  "safe_entry worst": {
+   "name": "safe_entry worst",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "safe_exit likely": {
+   "name": "safe_exit likely",
+   "swing": 333.9650655617765,
+   "rate": -1.684317882363473,
+   "fate": "runs",
+   "beat_ms": 0.030840043309511882,
+   "lift": 42.97694961570137,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 331.4266150184033
+   },
+   "weakest": 247.80138822986174
+  },
+  "safe_exit worst": {
+   "name": "safe_exit worst",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "drop_to_exit likely": {
+   "name": "drop_to_exit likely",
+   "swing": 335.0985471615067,
+   "rate": -1.3451241651953438,
+   "fate": "runs",
+   "beat_ms": 0.03084530914540742,
+   "lift": 42.331105473114754,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 332.6132323046919
+   },
+   "weakest": 250.13821259582997
+  },
+  "drop_to_exit worst": {
+   "name": "drop_to_exit worst",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "drop_to_entry likely": {
+   "name": "drop_to_entry likely",
+   "swing": 328.39445104124565,
+   "rate": -3.7829562345859102,
+   "fate": "runs",
+   "beat_ms": 0.027945715721203832,
+   "lift": 44.930930244069096,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 325.6635530480737
+   },
+   "weakest": 242.9191303283156
+  },
+  "drop_to_entry worst": {
+   "name": "drop_to_entry worst",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "horn_room likely": {
+   "name": "horn_room likely",
+   "swing": 329.00455376565446,
+   "rate": -3.078928808286463,
+   "fate": "runs",
+   "beat_ms": 0.02804650916093516,
+   "lift": 43.71831639606538,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 326.36773311267456
+   },
+   "weakest": 243.56979036483324
+  },
+  "horn_room worst": {
+   "name": "horn_room worst",
+   "swing": 324.15891277934537,
+   "rate": -4.351911565642297,
+   "fate": "runs",
+   "beat_ms": 0.025558674446953724,
+   "lift": 45.31082933660534,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 321.43952512493036
+   },
+   "weakest": 239.19775462328087
+  },
+  "wheel_pallet +": {
+   "name": "wheel_pallet +",
+   "swing": 332.69197277013603,
+   "rate": -1.9015917813479888,
+   "fate": "runs",
+   "beat_ms": 0.029765751133422527,
+   "lift": 42.85030375736276
+  },
+  "wheel_pallet -": {
+   "name": "wheel_pallet -",
+   "swing": 326.1804382643015,
+   "rate": -4.194972273549169,
+   "fate": "runs",
+   "beat_ms": 0.026755161132297776,
+   "lift": 45.166601757261375
+  },
+  "pallet_balance +": {
+   "name": "pallet_balance +",
+   "swing": 329.5319711754167,
+   "rate": -3.033316803543684,
+   "fate": "runs",
+   "beat_ms": 0.028290968621353257,
+   "lift": 44.1246350448666
+  },
+  "pallet_balance -": {
+   "name": "pallet_balance -",
+   "swing": 329.2945537462015,
+   "rate": -3.041549536176902,
+   "fate": "runs",
+   "beat_ms": 0.028182141069776047,
+   "lift": 43.875053140323935
+  },
+  "entry_stone +": {
+   "name": "entry_stone +",
+   "swing": 328.470153493693,
+   "rate": -3.3707413381865337,
+   "fate": "runs",
+   "beat_ms": 0.028072727994372833,
+   "lift": 44.38726456408781
+  },
+  "entry_stone -": {
+   "name": "entry_stone -",
+   "swing": 330.427263537196,
+   "rate": -2.6945566801092724,
+   "fate": "runs",
+   "beat_ms": 0.02843870494535665,
+   "lift": 43.615564247436275
+  },
+  "exit_stone +": {
+   "name": "exit_stone +",
+   "swing": 328.6302489179967,
+   "rate": -3.3353104491542496,
+   "fate": "runs",
+   "beat_ms": 0.027487343129150278,
+   "lift": 44.265633991909894
+  },
+  "exit_stone -": {
+   "name": "exit_stone -",
+   "swing": 330.2913843457895,
+   "rate": -2.726670428243594,
+   "fate": "runs",
+   "beat_ms": 0.029033293643719274,
+   "lift": 43.736408363587564
+  },
+  "stone_width +": {
+   "name": "stone_width +",
+   "swing": 331.1444382862917,
+   "rate": -2.9576411476803344,
+   "fate": "runs",
+   "beat_ms": 0.029149968643304137,
+   "lift": 44.42400407015784
+  },
+  "stone_width -": {
+   "name": "stone_width -",
+   "swing": 327.7611590766546,
+   "rate": -3.1009331545387653,
+   "fate": "runs",
+   "beat_ms": 0.027366015069457256,
+   "lift": 43.578255481327666
+  },
+  "stone_angle +": {
+   "name": "stone_angle +",
+   "swing": 326.7758619488086,
+   "rate": -3.687934631097889,
+   "fate": "runs",
+   "beat_ms": 0.026895820270745628,
+   "lift": 44.67215964833896
+  },
+  "stone_angle -": {
+   "name": "stone_angle -",
+   "swing": 332.19899045158746,
+   "rate": -2.3836994171610115,
+   "fate": "runs",
+   "beat_ms": 0.029605116216370783,
+   "lift": 43.32405412882607
+  },
+  "tooth_landing +": {
+   "name": "tooth_landing +",
+   "swing": 325.10399503368956,
+   "rate": -3.8465743321566492,
+   "fate": "runs",
+   "beat_ms": 0.02614051100591208,
+   "lift": 43.999996560238046
+  },
+  "tooth_landing -": {
+   "name": "tooth_landing -",
+   "swing": 333.5233679552161,
+   "rate": -2.244436295806196,
+   "fate": "runs",
+   "beat_ms": 0.030252780420253905,
+   "lift": 43.99999648103461
+  },
+  "tooth_leaving +": {
+   "name": "tooth_leaving +",
+   "swing": 331.4739224148802,
+   "rate": -2.9183961094595645,
+   "fate": "runs",
+   "beat_ms": 0.029258520473042823,
+   "lift": 44.66771496141931
+  },
+  "tooth_leaving -": {
+   "name": "tooth_leaving -",
+   "swing": 327.1261685101908,
+   "rate": -3.165690761306905,
+   "fate": "runs",
+   "beat_ms": 0.027115956409909166,
+   "lift": 43.338120013704604
+  },
+  "tooth_pitch +": {
+   "name": "tooth_pitch +",
+   "swing": 330.34897480698714,
+   "rate": -2.971780908610455,
+   "fate": "runs",
+   "beat_ms": 0.0287721692598258,
+   "lift": 43.999996306844174
+  },
+  "tooth_pitch -": {
+   "name": "tooth_pitch -",
+   "swing": 328.52938037465105,
+   "rate": -3.0917758131288053,
+   "fate": "runs",
+   "beat_ms": 0.027729891075715194,
+   "lift": 43.99999627985845
+  },
+  "bankings +": {
+   "name": "bankings +",
+   "swing": 326.28977161508743,
+   "rate": -3.7239331423833733,
+   "fate": "runs",
+   "beat_ms": 0.026541789276088516,
+   "lift": 45.052400772379904
+  },
+  "bankings -": {
+   "name": "bankings -",
+   "swing": 332.5246489331706,
+   "rate": -2.3729914149512865,
+   "fate": "runs",
+   "beat_ms": 0.029927080436339317,
+   "lift": 42.96320470033413
+  },
+  "fork_skew +": {
+   "name": "fork_skew +",
+   "swing": 329.18816658692964,
+   "rate": -3.088309844324044,
+   "fate": "runs",
+   "beat_ms": 0.027518722721194735,
+   "lift": 43.963309003363385
+  },
+  "fork_skew -": {
+   "name": "fork_skew -",
+   "swing": 329.72473582326796,
+   "rate": -2.970930843907027,
+   "fate": "runs",
+   "beat_ms": 0.028996965236248985,
+   "lift": 44.041144075109656
+  },
+  "guard_pin +": {
+   "name": "guard_pin +",
+   "swing": 329.4575806143967,
+   "rate": -3.0306527895582747,
+   "fate": "runs",
+   "beat_ms": 0.028260450219001008,
+   "lift": 43.99999665287972
+  },
+  "guard_pin -": {
+   "name": "guard_pin -",
+   "swing": 329.4575806143967,
+   "rate": -3.0306527895582747,
+   "fate": "runs",
+   "beat_ms": 0.028260450219001008,
+   "lift": 43.99999665287972
+  },
+  "safety_roller +": {
+   "name": "safety_roller +",
+   "swing": 329.4575806143967,
+   "rate": -3.0306527895582747,
+   "fate": "runs",
+   "beat_ms": 0.028260450219001008,
+   "lift": 43.99999665287972
+  },
+  "safety_roller -": {
+   "name": "safety_roller -",
+   "swing": 329.4575806143967,
+   "rate": -3.0306527895582747,
+   "fate": "runs",
+   "beat_ms": 0.028260450219001008,
+   "lift": 43.99999665287972
+  },
+  "jewel_place +": {
+   "name": "jewel_place +",
+   "swing": 328.7455575528728,
+   "rate": -3.0772385042617145,
+   "fate": "runs",
+   "beat_ms": 0.02792279406286321,
+   "lift": 43.4446404997662
+  },
+  "jewel_place -": {
+   "name": "jewel_place -",
+   "swing": 330.0244038810486,
+   "rate": -3.006201368494388,
+   "fate": "runs",
+   "beat_ms": 0.028519760488864544,
+   "lift": 44.56626388568179
+  },
+  "jewel_size +": {
+   "name": "jewel_size +",
+   "swing": 330.12550558268737,
+   "rate": -2.966031904211519,
+   "fate": "runs",
+   "beat_ms": 0.028620293282381852,
+   "lift": 44.17933222458783
+  },
+  "jewel_size -": {
+   "name": "jewel_size -",
+   "swing": 328.7865710786751,
+   "rate": -3.0952419500582806,
+   "fate": "runs",
+   "beat_ms": 0.027899382535522523,
+   "lift": 43.820810491394454
+  },
+  "notch_size +": {
+   "name": "notch_size +",
+   "swing": 328.78628042011553,
+   "rate": -3.0954776312384524,
+   "fate": "runs",
+   "beat_ms": 0.027897685868732553,
+   "lift": 43.82081016360608
+  },
+  "notch_size -": {
+   "name": "notch_size -",
+   "swing": 330.1258930380109,
+   "rate": -2.9657838384451907,
+   "fate": "runs",
+   "beat_ms": 0.028622003356498355,
+   "lift": 44.179332478474564
+  },
+  "horns +": {
+   "name": "horns +",
+   "swing": 329.4575806143842,
+   "rate": -3.0306527894623514,
+   "fate": "runs",
+   "beat_ms": 0.02826045021881312,
+   "lift": 43.99999665287976
+  },
+  "horns -": {
+   "name": "horns -",
+   "swing": 329.4575806144188,
+   "rate": -3.030652789328059,
+   "fate": "runs",
+   "beat_ms": 0.028260450218975386,
+   "lift": 43.999996652879666
+  },
+  "play_pallet +": {
+   "name": "play_pallet +",
+   "swing": 330.99780096968277,
+   "rate": -2.4679004828616513,
+   "fate": "runs",
+   "beat_ms": 0.02897395791825805,
+   "lift": 43.36156651290674
+  },
+  "play_pallet -": {
+   "name": "play_pallet -",
+   "swing": 327.9043993392525,
+   "rate": -3.603355136253228,
+   "fate": "runs",
+   "beat_ms": 0.027545684620096274,
+   "lift": 44.644500878533044
+  },
+  "play_pallet_x +": {
+   "name": "play_pallet_x +",
+   "swing": 329.1999578680254,
+   "rate": -3.0858382407238594,
+   "fate": "runs",
+   "beat_ms": 0.027551030542689765,
+   "lift": 43.964811198932196
+  },
+  "play_pallet_x -": {
+   "name": "play_pallet_x -",
+   "swing": 329.71333857075376,
+   "rate": -2.9735453398355816,
+   "fate": "runs",
+   "beat_ms": 0.028965106968379055,
+   "lift": 44.03926237638837
+  },
+  "play_escape +": {
+   "name": "play_escape +",
+   "swing": 331.88653303221713,
+   "rate": -2.1808287154833295,
+   "fate": "runs",
+   "beat_ms": 0.029389308957623768,
+   "lift": 43.13623276388899
+  },
+  "play_escape -": {
+   "name": "play_escape -",
+   "swing": 327.00333022031197,
+   "rate": -3.900441947635258,
+   "fate": "runs",
+   "beat_ms": 0.02713089517828534,
+   "lift": 44.87326932251143
+  },
+  "play_balance +": {
+   "name": "play_balance +",
+   "swing": 329.5386918805403,
+   "rate": -3.025244789350623,
+   "fate": "runs",
+   "beat_ms": 0.028299370980187602,
+   "lift": 44.06249579734342
+  },
+  "play_balance -": {
+   "name": "play_balance -",
+   "swing": 329.3762010207414,
+   "rate": -3.036087499082285,
+   "fate": "runs",
+   "beat_ms": 0.028221376653694626,
+   "lift": 43.93751577639532
+  },
+  "play_balance_x +": {
+   "name": "play_balance_x +",
+   "swing": 329.3482687969115,
+   "rate": -3.0542773208559026,
+   "fate": "runs",
+   "beat_ms": 0.027961048182410478,
+   "lift": 43.98463749000748
+  },
+  "play_balance_x -": {
+   "name": "play_balance_x -",
+   "swing": 329.56473478762086,
+   "rate": -3.0068960987101434,
+   "fate": "runs",
+   "beat_ms": 0.028558078993977068,
+   "lift": 44.016083815674264
+  },
+  "run 0.5": {
+   "name": "run 0.5",
+   "swing": 329.4575806161423,
+   "rate": -3.030652789366428,
+   "fate": "runs",
+   "beat_ms": 0.028260450219325533,
+   "lift": 43.99999665344871
+  },
+  "run 0.75": {
+   "name": "run 0.75",
+   "swing": 325.0244906743,
+   "rate": -3.794694853801772,
+   "fate": "runs",
+   "beat_ms": 0.025949945074671837,
+   "lift": 43.99999539584501
+  },
+  "run 1.0": {
+   "name": "run 1.0",
+   "swing": 321.3715365683815,
+   "rate": -4.5586126798095705,
+   "fate": "runs",
+   "beat_ms": 0.023732898018508513,
+   "lift": 43.999997024348566
+  },
+  "run 1.25": {
+   "name": "run 1.25",
+   "swing": 319.8606478382393,
+   "rate": -5.239550293685369,
+   "fate": "runs",
+   "beat_ms": 0.023902891987837016,
+   "lift": 43.99999543267094
+  },
+  "both stones -40 um": {
+   "name": "both stones -40 um",
+   "swing": 333.0906474906727,
+   "rate": 1.354286751497824,
+   "fate": "runs",
+   "beat_ms": 0.02607636253847668,
+   "lift": 38.93307763795128,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 328.7718018724594
+   },
+   "weakest": 191.99948984010592
+  },
+  "both stones -35 um": {
+   "name": "both stones -35 um",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "both stones -30 um": {
+   "name": "both stones -30 um",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "both stones -25 um": {
+   "name": "both stones -25 um",
+   "swing": null,
+   "rate": null,
+   "fate": "rebanking"
+  },
+  "both stones -20 um": {
+   "name": "both stones -20 um",
+   "swing": 340.7384911691629,
+   "rate": -0.30136808313194763,
+   "fate": "runs",
+   "beat_ms": 0.03444897487840766,
+   "lift": 41.43479671917297,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 337.945361712222
+   },
+   "weakest": 253.01928888756154
+  },
+  "both stones -15 um": {
+   "name": "both stones -15 um",
+   "swing": 334.7892359384362,
+   "rate": -1.1542262903212475,
+   "fate": "runs",
+   "beat_ms": 0.031065625778284953,
+   "lift": 42.069608015867,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 332.2524411171271
+   },
+   "weakest": 251.43916063165355
+  },
+  "both stones -10 um": {
+   "name": "both stones -10 um",
+   "swing": 333.04524816457587,
+   "rate": -1.7678297298008516,
+   "fate": "runs",
+   "beat_ms": 0.03014825966064249,
+   "lift": 42.70859350553534,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 330.51134503877563
+   },
+   "weakest": 247.09241182942858
+  },
+  "both stones -5 um": {
+   "name": "both stones -5 um",
+   "swing": 331.25879623081795,
+   "rate": -2.3938747555472872,
+   "fate": "runs",
+   "beat_ms": 0.029210216914308765,
+   "lift": 43.35197593220534,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 328.6766797354847
+   },
+   "weakest": 245.48548609249374
+  },
+  "both stones -0 um": {
+   "name": "both stones -0 um",
+   "swing": 329.4575806143967,
+   "rate": -3.0306527895582747,
+   "fate": "runs",
+   "beat_ms": 0.028260450219001008,
+   "lift": 43.99999665287972,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 326.8203770451512
+   },
+   "weakest": 243.85921776807055
+  },
+  "both stones +5 um": {
+   "name": "both stones +5 um",
+   "swing": 327.63981998115213,
+   "rate": -3.6789532270645964,
+   "fate": "runs",
+   "beat_ms": 0.02729788224078775,
+   "lift": 44.652901347975494,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 324.95395327029985
+   },
+   "weakest": 242.20752738209868
+  },
+  "both stones +10 um": {
+   "name": "both stones +10 um",
+   "swing": 325.806950586933,
+   "rate": -4.339195640081783,
+   "fate": "runs",
+   "beat_ms": 0.026324170132306327,
+   "lift": 45.31095401646864,
+   "knocks": {
+    "tried": 16,
+    "stopped": 0,
+    "least_swing": 323.0436592692684
+   },
+   "weakest": 240.53716006206932
+  },
+  "both stones +15 um": {
+   "name": "both stones +15 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "both stones +20 um": {
+   "name": "both stones +20 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "both stones +25 um": {
+   "name": "both stones +25 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "both stones +30 um": {
+   "name": "both stones +30 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "both stones +35 um": {
+   "name": "both stones +35 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  },
+  "both stones +40 um": {
+   "name": "both stones +40 um",
+   "swing": null,
+   "rate": null,
+   "fate": "stopped"
+  }
+ }
+}

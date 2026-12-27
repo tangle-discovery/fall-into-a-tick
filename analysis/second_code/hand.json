@@ -1,0 +1,338 @@
+{
+ "barrel_turn_h": {
+  "value": 7.333333333333333,
+  "unit": "h"
+ },
+ "centre_to_fourth": {
+  "value": 60.0,
+  "unit": "(60 = seconds hand)"
+ },
+ "ratio_barrel_escape": {
+  "value": 4400.0,
+  "unit": ""
+ },
+ "beats_per_hour": {
+  "value": 18000.0,
+  "unit": "1/h"
+ },
+ "omega": {
+  "value": 15.707963267948966,
+  "unit": "rad/s"
+ },
+ "barrel_turns": {
+  "value": 7.863620930973198,
+  "unit": "turns"
+ },
+ "reserve_h": {
+  "value": 57.66655349380345,
+  "unit": "h (published minimum 46)"
+ },
+ "mainspring_stress_MPa": {
+  "value": 2810.651974288338,
+  "unit": "MPa (a plastic section reads 2/3 of this)"
+ },
+ "mainspring_energy_J": {
+  "value": 0.6141856711765681,
+  "unit": "J"
+ },
+ "mean_power_uW": {
+  "value": 3.7088506713560876,
+  "unit": "uW"
+ },
+ "train_efficiency": {
+  "value": 0.6338193357204113,
+  "unit": ""
+ },
+ "train_back_ratio": {
+  "value": 2.374492520482059,
+  "unit": ""
+ },
+ "escape_torque_ideal": {
+  "value": 4.347727272727272e-06,
+  "unit": "N m"
+ },
+ "escape_torque": {
+  "value": 2.755673611893515e-06,
+  "unit": "N m"
+ },
+ "work_per_beat_ideal_uJ": {
+  "value": 0.9105858706541323,
+  "unit": "uJ"
+ },
+ "work_per_beat_uJ": {
+  "value": 0.5771469316543945,
+  "unit": "uJ"
+ },
+ "k": {
+  "value": 1.5544626931715737e-06,
+  "unit": "N m/rad"
+ },
+ "E300_uJ": {
+  "value": 21.30823866368803,
+  "unit": "uJ"
+ },
+ "Q_times_eta": {
+  "value": 115.98745895588722,
+  "unit": ""
+ },
+ "Q_eta25": {
+  "value": 463.9498358235489,
+  "unit": ""
+ },
+ "Q_eta30": {
+  "value": 386.6248631862907,
+  "unit": ""
+ },
+ "Q_eta35": {
+  "value": 331.39273987396354,
+  "unit": ""
+ },
+ "Q_eta40": {
+  "value": 289.96864738971806,
+  "unit": ""
+ },
+ "inertia_predicted_v0_mgcm2": {
+  "value": [
+   45,
+   63
+  ],
+  "unit": "mg cm2"
+ },
+ "inertia_predicted_counted_train_mgcm2": {
+  "value": [
+   36.421091880500654,
+   50.9895286327009
+  ],
+  "unit": "mg cm2"
+ },
+ "spring_length_mm": {
+  "value": 185.09949755685705,
+  "unit": "mm"
+ },
+ "spring_thickness_mm": {
+  "value": 0.04495669718593409,
+  "unit": "mm"
+ },
+ "s_per_day_per_um": {
+  "value": 2882.7740495257917,
+  "unit": "s/day"
+ },
+ "s_per_day_per_10um_length": {
+  "value": 2.3338799170284212,
+  "unit": "s/day"
+ },
+ "spring_mass_mg": {
+  "value": 13.314339297491475,
+  "unit": "mg"
+ },
+ "spring_stress_MPa": {
+  "value": 120.81236479075052,
+  "unit": "MPa"
+ },
+ "coil_gap_mm": {
+  "value": 0.18286285168624639,
+  "unit": "mm"
+ },
+ "omega_peak": {
+  "value": 82.24670334241132,
+  "unit": "rad/s"
+ },
+ "rim_speed": {
+  "value": 0.5757269233968793,
+  "unit": "m/s"
+ },
+ "tick_ms_300": {
+  "value": 9.345479111466622,
+  "unit": "ms"
+ },
+ "tick_ms_270": {
+  "value": 10.386058706783636,
+  "unit": "ms"
+ },
+ "tick_ms_180": {
+  "value": 15.600823886935745,
+  "unit": "ms"
+ },
+ "balance_weight_mN": {
+  "value": 1.9521899999999999,
+  "unit": "mN"
+ },
+ "cap_contact_um": {
+  "value": 1.1346336651853888,
+  "unit": "um"
+ },
+ "cap_hertz_MPa": {
+  "value": 724.0226285451394,
+  "unit": "MPa"
+ },
+ "friction_flat_nNm": {
+  "value": 5.466132,
+  "unit": "nN m"
+ },
+ "friction_vertical_nNm": {
+  "value": 12.884453999999998,
+  "unit": "nN m"
+ },
+ "rim_width_mm": {
+  "value": 0.5278286843428236,
+  "unit": "mm"
+ },
+ "Re_rim": {
+  "value": 25.955423728831686,
+  "unit": ""
+ },
+ "Re_disc": {
+  "value": 267.18818544385556,
+  "unit": ""
+ },
+ "stokes_layer_mm": {
+  "value": 1.3858101048275713,
+  "unit": "mm"
+ },
+ "air_loss_stokes_uJ": {
+  "value": 0.04098735153285264,
+  "unit": "uJ"
+ },
+ "air_loss_karman_uJ": {
+  "value": 0.07479211004883275,
+  "unit": "uJ"
+ },
+ "air_torque_100": {
+  "value": 1.331829497152247e-08,
+  "unit": "N m"
+ },
+ "Q_air": {
+  "value": 895.0383403152168,
+  "unit": ""
+ },
+ "supply30_uJ": {
+  "value": 0.17314407949631833,
+  "unit": "uJ"
+ },
+ "loss_flat_uJ": {
+  "value": 0.057241200449173614,
+  "unit": "uJ"
+ },
+ "loss_vertical_uJ": {
+  "value": 0.13492568677305208,
+  "unit": "uJ"
+ },
+ "Q_flat_budget": {
+  "value": 507.0069499453405,
+  "unit": ""
+ },
+ "Q_vertical_budget": {
+  "value": 319.19945308043924,
+  "unit": ""
+ },
+ "amp_flat_full": {
+  "value": [
+   314.63855016477726,
+   374.80545249570594
+  ],
+  "unit": "deg"
+ },
+ "amp_vert_24h": {
+  "value": [
+   198.8087523695854,
+   252.97716544110924
+  ],
+  "unit": "deg"
+ },
+ "spin_c1": {
+  "value": 0.040666783711759524,
+  "unit": "1/s"
+ },
+ "spin_c0": {
+  "value": 0.39180533365657644,
+  "unit": "rad/s2"
+ },
+ "loss_spin_viscous_uJ": {
+  "value": 0.1733075066029506,
+  "unit": "uJ a beat (air sum above: 0.075)"
+ },
+ "Q_spin_down": {
+  "value": 336.12705866979087,
+  "unit": ""
+ },
+ "share_needed_320_pct": {
+  "value": 24.682727324701144,
+  "unit": "%"
+ },
+ "lever_needed_320_pct": {
+  "value": 38.942843699531956,
+  "unit": "%"
+ },
+ "machine_over_true": {
+  "value": 0.927164126557269,
+  "unit": ""
+ },
+ "true_at_320": {
+  "value": 345.13846128648106,
+  "unit": "deg"
+ },
+ "lever_needed_true_pct": {
+  "value": 44.89691666175516,
+  "unit": "%"
+ },
+ "module_barrel": {
+  "value": 0.1898513629132011,
+  "unit": "mm"
+ },
+ "tooth_force_N": {
+  "value": 2.2900690340132175,
+  "unit": "N"
+ },
+ "tooth_hertz_MPa": {
+  "value": 613.3904356824806,
+  "unit": "MPa"
+ },
+ "poise_180": {
+  "value": 0.4939817247910706,
+  "unit": "s/day, largest position"
+ },
+ "poise_220": {
+  "value": -0.004581171877725364,
+  "unit": "s/day, largest position"
+ },
+ "poise_270": {
+  "value": -0.32589917796000134,
+  "unit": "s/day, largest position"
+ },
+ "poise_300": {
+  "value": -0.3588523487945516,
+  "unit": "s/day, largest position"
+ },
+ "poise_offset_nm": {
+  "value": 402.0100502512563,
+  "unit": "nm"
+ },
+ "spring_poise_ugcm": {
+  "value": 3.5246050593772336,
+  "unit": "ug cm"
+ },
+ "spring_weight_180": {
+  "value": 1.7410904864384997,
+  "unit": "s/day, largest position"
+ },
+ "spring_weight_300": {
+  "value": -1.26481280413068,
+  "unit": "s/day, largest position"
+ },
+ "temp_per_ppm": {
+  "value": 0.0432,
+  "unit": "s/day/C"
+ },
+ "temp_steel": {
+  "value": -10.5192,
+  "unit": "s/day/C"
+ },
+ "air_inertia_mgcm2": {
+  "value": 0.038573849423262044,
+  "unit": "mg cm2"
+ },
+ "rate_per_hPa": {
+  "value": -0.01305559704073176,
+  "unit": "s/day/hPa"
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "cannon_pinion": [
+  {
+   "q": "does",
+   "say": "I must hold, and I must slip. A pinch in my waist does both.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 64"
+  },
+  {
+   "q": "fails",
+   "say": "Set the date through the hands and my grip wears out early. Then it ticks, and the hands stand.",
+   "tag": "published",
+   "src": "Swiss watchmaking school book (Théorie d'horlogerie), p. 64 and 197"
+  },
+  {
+   "q": "fails",
+   "say": "Forget the polishing dust in my bore, and I grind the centre pivot down. It happens in new watches.",
+   "tag": "published",
+   "src": "Lewis, Friction, Lubrication and the Lubricants in Horology, 1896, p. 49"
+  }
+ ],
+ "cannon_grease": [
+  {
+   "q": "does",
+   "say": "Oil would let the hands slide. I am grease, and I let them slip only when you ask.",
+   "tag": "guess",
+   "src": "build/params.json, oil, names Moebius 9501 here; the reason is ours"
+  }
+ ],
+ "minute_wheel": [
+  {
+   "q": "does",
+   "say": "You think you turn the hands. You turn me, and I turn them.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "minute_pinion": [
+  {
+   "q": "does",
+   "say": "Three times four is twelve. That is all it takes to make an hour hand, and I do the four.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hour_wheel_ratio"
+  }
+ ],
+ "hour_wheel": [
+  {
+   "q": "does",
+   "say": "Twice round in a day, and nothing here that turns is slower.",
+   "tag": "calculated",
+   "src": "build/params.json, train"
+  }
+ ],
+ "hour_wheel_tube": [
+  {
+   "q": "shape",
+   "say": "I am a pipe round a pipe round a pin. So two hands can turn on one middle.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "dial_enamel": [
+  {
+   "q": "made",
+   "say": "I am powdered glass, melted at about 800 degrees, cooled, rubbed flat, and melted again.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  },
+  {
+   "q": "learned",
+   "say": "I neither fade nor age. Bend me a little, though, and I am cracked for ever.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  }
+ ],
+ "dial_copper": [
+  {
+   "q": "shape",
+   "say": "Glass and copper shrink differently as they cool. That is why there is glass behind me too.",
+   "tag": "published",
+   "src": "Hen & Mills, Why an enamel dial is often enamelled on the back, 2026"
+  }
+ ],
+ "dial_back_enamel": [
+  {
+   "q": "does",
+   "say": "No one ever sees me. Take me away and the dial bends or cracks as it cools.",
+   "tag": "published",
+   "src": "Hen & Mills, Why an enamel dial is often enamelled on the back, 2026"
+  }
+ ],
+ "seconds_dial_copper": [
+  {
+   "q": "shape",
+   "say": "I sit a step lower, so that the hour hand can pass over the seconds hand.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "seconds_dial_enamel": [
+  {
+   "q": "fails",
+   "say": "Set me a quarter of a millimetre off centre, and the seconds lie by half a second on either side.",
+   "tag": "published",
+   "src": "Horological Journal 1, 1859, p. 56"
+  }
+ ],
+ "seconds_dial_solder": [
+  {
+   "q": "made",
+   "say": "I melt at a heat that enamel does not even notice. So I come last.",
+   "tag": "guess",
+   "src": "tin solder against enamel fired near 800 degrees"
+  }
+ ],
+ "dial_foot": [
+  {
+   "q": "fails",
+   "say": "Do my screw up too hard, and the dial cracks on the other side, where you see it.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  }
+ ],
+ "dial_foot_solder": [
+  {
+   "q": "made",
+   "say": "I must go through the enamel fire myself, so I am silver solder and not tin.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "dial_figure_12": [
+  {
+   "q": "does",
+   "say": "Both hands meet exactly on me only twice a day. They meet twenty times elsewhere.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hands_meet_a_day"
+  }
+ ],
+ "dial_figure_1": [
+  {
+   "q": "does",
+   "say": "The hands meet just after me, at five minutes and 27 seconds past one.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hands_meet_after_one_min"
+  }
+ ],
+ "dial_figure_2": [
+  {
+   "q": "made",
+   "say": "At first we were painted by hand. Later a soft pad of gelatine picked us up and set us down.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  }
+ ],
+ "dial_figure_3": [
+  {
+   "q": "does",
+   "say": "The winding stem comes in right behind me. Wind the watch, and it turns at my back.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json and keyless.json, positions"
+  }
+ ],
+ "dial_figure_4": [
+  {
+   "q": "learned",
+   "say": "I am IIII, though nine is IX. Wells Cathedral's clock did it that way in the fourteenth century.",
+   "tag": "published",
+   "src": "Wikipedia, Roman numerals"
+  }
+ ],
+ "dial_figure_5": [
+  {
+   "q": "does",
+   "say": "Behind me lies the mainspring, 54 centimetres of it, rolled up.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json and barrel.json, positions; build/params.json"
+  }
+ ],
+ "dial_figure_6": [
+  {
+   "q": "made",
+   "say": "The white went through the fire first, up to four times. We came last, at a lower heat.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  }
+ ],
+ "dial_figure_7": [
+  {
+   "q": "made",
+   "say": "Fired in, I lie almost flat in the glass. You cannot scrape me off without taking the dial.",
+   "tag": "published",
+   "src": "Vintage Watch Straps, Enamel dials"
+  }
+ ],
+ "dial_figure_8": [
+  {
+   "q": "shape",
+   "say": "I am the widest of us all. After me comes a gap: the small seconds sit where nine should be.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "dial_figure_10": [
+  {
+   "q": "does",
+   "say": "The tick is made right behind me. The escape wheel turns there.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json and escapement.json, positions"
+  }
+ ],
+ "dial_figure_11": [
+  {
+   "q": "does",
+   "say": "The hands never meet in my hour. They miss each other until twelve.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hands_meet_a_day"
+  }
+ ],
+ "dial_minute_track": [
+  {
+   "q": "does",
+   "say": "Between two of my strokes the escape wheel goes round ten times.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, escape_wheel_turns_a_minute"
+  }
+ ],
+ "dial_minute_dot": [
+  {
+   "q": "made",
+   "say": "In 1859 a letter to the trade journal complained: no painter divides a dial as evenly as a machine.",
+   "tag": "published",
+   "src": "Horological Journal 1, 1859, p. 55"
+  }
+ ],
+ "seconds_track": [
+  {
+   "q": "does",
+   "say": "Between two of my strokes the balance beats five times.",
+   "tag": "calculated",
+   "src": "build/params.json, 18000 an hour"
+  }
+ ],
+ "seconds_figure_6": [
+  {
+   "q": "shape",
+   "say": "I open the sixty at the top. With a zero beside me I am a minute.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "seconds_figure_0": [
+  {
+   "q": "does",
+   "say": "I count for nothing, twice. Yet my neighbours need me to be sixty and thirty.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "seconds_figure_1": [
+  {
+   "q": "does",
+   "say": "When the hand reaches me and my five, the balance has swung 75 times.",
+   "tag": "calculated",
+   "src": "15 seconds x 5 beats"
+  }
+ ],
+ "seconds_figure_5": [
+  {
+   "q": "shape",
+   "say": "I am here twice, in fifteen and in forty five.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "seconds_figure_3": [
+  {
+   "q": "does",
+   "say": "Half a minute. The escape wheel has gone round five times since the top.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, escape_wheel_turns_a_minute"
+  }
+ ],
+ "seconds_figure_4": [
+  {
+   "q": "does",
+   "say": "Three quarters of the way round, and no sweep about it: the hand came here in 225 steps.",
+   "tag": "calculated",
+   "src": "45 seconds x 5 beats"
+  }
+ ],
+ "dial_washer": [
+  {
+   "q": "does",
+   "say": "I am foil, 0.03 millimetres thick, bent by hand into waves. Without me the hour hand would flap.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "hour_hand": [
+  {
+   "q": "made",
+   "say": "My blue is no paint. It is a skin of oxide so thin that light trips over itself in it.",
+   "tag": "published",
+   "src": "US National Bureau of Standards, J. Research 23, 1939, p. 63"
+  },
+  {
+   "q": "made",
+   "say": "Straw, brown, purple: now take away the flame. Blue comes by itself. A moment too long, and I am grey.",
+   "tag": "published",
+   "src": "NAWCC forum, Heat bluing clock hands"
+  },
+  {
+   "q": "does",
+   "say": "I travel fifteen centimetres a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, hour_hand_mm_a_day"
+  }
+ ],
+ "minute_hand": [
+  {
+   "q": "does",
+   "say": "My tip goes 2.4 metres a day, sixteen times as far as the hour hand's.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, minute_hand_m_a_day"
+  },
+  {
+   "q": "fails",
+   "say": "Turn me backwards and the seconds hand may run back too. My pinion grips too hard then.",
+   "tag": "published",
+   "src": "Kleinlein, Rules and Practice for Adjusting Watches, 1920, p. 106"
+  }
+ ],
+ "seconds_hand": [
+  {
+   "q": "does",
+   "say": "I do not sweep. Look close: I make five small steps in every second.",
+   "tag": "calculated",
+   "src": "build/params.json, 18000 an hour"
+  },
+  {
+   "q": "does",
+   "say": "My tip covers thirty metres a day, more than any other hand.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, seconds_hand_m_a_day"
+  }
+ ],
+ "hour_hand_bush": [
+  {
+   "q": "made",
+   "say": "I am bored three thousandths of a millimetre too small. That is all that holds the hand.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ],
+ "minute_hand_bush": [
+  {
+   "q": "fails",
+   "say": "If I sit loose, the watch runs true and the minute hand lags behind it.",
+   "tag": "guess",
+   "src": "ours, from the fit"
+  }
+ ],
+ "seconds_hand_tube": [
+  {
+   "q": "shape",
+   "say": "I hold on to a pivot 0.27 millimetres thick, by one and a half thousandths of a millimetre.",
+   "tag": "calculated",
+   "src": "build/crew/motion.json"
+  }
+ ]
+}

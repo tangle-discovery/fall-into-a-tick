@@ -1,0 +1,246 @@
+{
+ "escape_wheel": [
+  {
+   "q": "does",
+   "say": "I work day and night, yet I move for only 56 minutes of each day. The rest I stand still.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, wheel_moves_minutes_a_day"
+  },
+  {
+   "q": "does",
+   "say": "Each of my fifteen teeth lands on a ruby 28,800 times a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, landings_of_one_tooth_a_day"
+  },
+  {
+   "q": "shape",
+   "say": "In England my teeth were pointed. In Switzerland and France they grew into clubs, and the clubs won.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 3, A short history"
+  },
+  {
+   "q": "fails",
+   "say": "Stopped? Look where my tooth stands. On the slope, the push was too weak. On the lock, the hairspring was.",
+   "tag": "published",
+   "src": "Pinkin, Repair of Watches, Moscow 1952; build/frontier_runs.json, job stops"
+  },
+  {
+   "q": "learned",
+   "say": "Filmed at high speed, my tooth bounces about twice before it lies still, like a dropped ball.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 3, on Röseler's high speed recordings"
+  }
+ ],
+ "escape_pinion": [
+  {
+   "q": "does",
+   "say": "Ten turns a minute. No other axle in the wheel train is in such a hurry.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, escape_wheel_turns_a_minute"
+  },
+  {
+   "q": "shape",
+   "say": "Set me 0.036 millimetres too deep and I jam. No other pair of wheels here forgives so little.",
+   "tag": "calculated",
+   "src": "analysis/train/README.md, table of the four meshes"
+  },
+  {
+   "q": "learned",
+   "say": "The plain law of wear says I go first. Watchmakers name the slow third wheel. We believe the watchmakers.",
+   "tag": "calculated",
+   "src": "analysis/wear/README.md, the miss"
+  }
+ ],
+ "pallet_fork": [
+  {
+   "q": "does",
+   "say": "Of every hundred parts of work I am handed, only 44 reach the balance. The rest is blows and rubbing.",
+   "tag": "calculated",
+   "src": "build/run_efficiency.json, lever_efficiency"
+  },
+  {
+   "q": "shape",
+   "say": "I am not poised. A push of thirteen times gravity from the side lifts me off my wall.",
+   "tag": "calculated",
+   "src": "tolerances/README.md, knocks"
+  },
+  {
+   "q": "fails",
+   "say": "Fit too strong a mainspring and I am hit from behind. You hear a doubled tick, and the watch races.",
+   "tag": "published",
+   "src": "Belyakov, Kreps, Surin, 1964; build/frontier_runs.json, job knock"
+  },
+  {
+   "q": "learned",
+   "say": "No one person invented me. Thomas Mudge began it in London in the 1750s, and it took a century to finish.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 3, A short history"
+  }
+ ],
+ "pallet_stone_entry": [
+  {
+   "q": "does",
+   "say": "You hear a tooth land on me after falling for less than a thousandth of a second.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, fall_ms"
+  },
+  {
+   "q": "shape",
+   "say": "My face leans 12.5 degrees. So the tooth pulls me in, and the lever stays clear of the balance.",
+   "tag": "calculated",
+   "src": "build/params.json, draw_entry, measured on ETA's drawing"
+  },
+  {
+   "q": "learned",
+   "say": "Mudge's first lever had no such lean. It took about fifty years until somebody added it.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 3, A short history: 1750s and around 1805"
+  },
+  {
+   "q": "fails",
+   "say": "Lean the hands backwards to stop the watch, and the teeth press on my back and take my oil.",
+   "tag": "published",
+   "src": "Jendritzki, Die Feinstellung einer Unruh-Uhr, 2011; build/frontier_runs.json, job backwards"
+  }
+ ],
+ "pallet_stone_exit": [
+  {
+   "q": "does",
+   "say": "More than a hundred metres of steel slide over me each day, pressed on with a fifth of a gram.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job tick"
+  },
+  {
+   "q": "shape",
+   "say": "Move me by one hundredth of a millimetre and a fifth of my lock can be gone.",
+   "tag": "calculated",
+   "src": "tolerances/README.md"
+  },
+  {
+   "q": "shape",
+   "say": "No tooth ever touches the first 0.05 millimetres of my slope. Whatever lies there, lies there for good.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job tick"
+  },
+  {
+   "q": "fails",
+   "say": "Brown dust on me is not damp. Steel rubbed dry on a polished stone throws off specks that rust at once.",
+   "tag": "published",
+   "src": "Tomlinson, Proc. Royal Society A 115, 1927, pp. 475 and 479"
+  }
+ ],
+ "shellac_entry": [
+  {
+   "q": "shape",
+   "say": "I am here because I let go. Warm me, and the stone can be moved again.",
+   "tag": "calculated",
+   "src": "build/crew/escapement.json; tolerances/README.md"
+  },
+  {
+   "q": "learned",
+   "say": "Glue the stones for good and 17 watches in a thousand fail. Let me yield, and none of 200,000 does.",
+   "tag": "calculated",
+   "src": "tolerances/README.md, the stack"
+  }
+ ],
+ "shellac_exit": [
+  {
+   "q": "made",
+   "say": "Insects made me. A kilogram takes between 50,000 and 300,000 of them.",
+   "tag": "published",
+   "src": "Wikipedia, Shellac, citing a history of lac"
+  },
+  {
+   "q": "does",
+   "say": "I weigh 25 millionths of a gram, and the whole watch hangs on my not letting go.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, shellac_ug"
+  }
+ ],
+ "guard_pin": [
+  {
+   "q": "does",
+   "say": "In a quiet watch I touch nothing, all day long. I am here for the knock.",
+   "tag": "calculated",
+   "src": "build/run_failures.json, first row: no touch in ten seconds"
+  },
+  {
+   "q": "fails",
+   "say": "Take me out and play tennis. Six of sixteen forehands shut the watch down for good. With me, none.",
+   "tag": "calculated",
+   "src": "tolerances/README.md, knocks"
+  },
+  {
+   "q": "shape",
+   "say": "Each time I save the watch I rub the balance, and it pays about three degrees of swing.",
+   "tag": "calculated",
+   "src": "tolerances/README.md, knocks"
+  }
+ ],
+ "pallet_arbor": [
+  {
+   "q": "does",
+   "say": "I have never made a full turn. Twelve degrees there, twelve degrees back, all day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, lever_travel_deg"
+  },
+  {
+   "q": "shape",
+   "say": "Stand me one hundredth of a millimetre further from the wheel, and a third of the lock is gone.",
+   "tag": "calculated",
+   "src": "tolerances/README.md"
+  },
+  {
+   "q": "fails",
+   "say": "My two pivots are the easiest job in the house. They eat under three thousandths of the spring's work.",
+   "tag": "calculated",
+   "src": "build/run_efficiency.json, lever_pivots over barrel_gives"
+  }
+ ],
+ "oil_entry_locking": [
+  {
+   "q": "does",
+   "say": "All the oil on both stones is 0.0004 cubic millimetres. One drop from a tap would do for a hundred thousand watches.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, oil_stones_mm3 and watches_from_a_drop"
+  }
+ ],
+ "oil_entry_impulse": [
+  {
+   "q": "learned",
+   "say": "Which stone gets the drop? ETA's service note says the other one. ETA's drawing of this very watch says me.",
+   "tag": "published",
+   "src": "ETA special information no. 29; ETA CT 6497-1, oiling page"
+  }
+ ],
+ "oil_exit_locking": [
+  {
+   "q": "learned",
+   "say": "Should the stone be coated, so that I cannot creep away? Paul Ditisheim said never. ETA does it.",
+   "tag": "published",
+   "src": "Ditisheim, Annales françaises de chronométrie 8, 1938"
+  }
+ ],
+ "oil_exit_impulse": [
+  {
+   "q": "fails",
+   "say": "The wheel wipes me off the very face that needs me. In 1926 Otto Ahrens patented a channel through the ruby.",
+   "tag": "published",
+   "src": "Ahrens, Swiss patent 116857, 1926"
+  }
+ ],
+ "oil_tooth": [
+  {
+   "q": "does",
+   "say": "Oil one stone only. I ride on the tooth, and five beats later I am on the other.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job one_tooth"
+  },
+  {
+   "q": "fails",
+   "say": "Let us all dry up, and the swing falls from 329 degrees to 244. The watch still runs.",
+   "tag": "calculated",
+   "src": "build/run_failures.json, stones dry, friction 0.30"
+  }
+ ]
+}

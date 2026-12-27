@@ -1,0 +1,11 @@
+# Friction of steel on ruby or sapphire. Read 2026-12-24.
+# NOT ONE of these is a measurement with 9415 on a pallet stone. That number is not on file. Handbook and textbook values only, so this file gives a range to try, not a number to pass.
+# Closest thing to a measurement to come: Eggli, Materiaux et Techniques 108, 204 (2020), doi 10.1051/mattech/2020021, measures oiled steel on ruby against speed at 500 to 1200 MPa; only its abstract could be read, which prints no value.
+low,high,state,kind,who,source,note
+0.15,0.15,oiled,textbook,"Eisenegger, Uhrenkonstruktion, 2011",https://www.rio-uhren.de/en/blog/2026/10/28/schweizer-ankerhemmung/teil-3/,quoted by the page; book not seen
+0.1,0.2,not said,thesis,"Roeseler, 2015",https://www.rio-uhren.de/en/blog/2026/10/28/schweizer-ankerhemmung/teil-3/,quoted by the page; thesis not seen
+0.16,0.16,not said,textbook,Bossart; Brinkmann,https://www.rio-uhren.de/en/blog/2026/10/28/schweizer-ankerhemmung/teil-3/,given as a friction angle of 9 degrees; tan 9 = 0.158
+0.04,0.05,not said,formula collection without a source, ,https://www.rio-uhren.de/en/blog/2026/10/28/schweizer-ankerhemmung/teil-3/,the page itself doubts it
+0.11,0.15,dry,article,"P. Beguin, 1974, p668 to 671",https://patents.google.com/patent/DE10062933B4/en,quoted by the patent; metal on ruby
+0.14,0.14,dry,maker of jewels,"Bird Precision, Ring jewel bearings",https://catalog.birdprecision.com/Asset/Ring_jewel.pdf,design value for sliding
+0.15,0.15,clean or oiled,table,"TimeZone, 28 September 2002",https://www.timezone.com/2002/09/28/coefficients-of-friction-for-various-horological-materials/,said to be at rest; same number with and without oil

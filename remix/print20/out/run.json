@@ -1,0 +1,3714 @@
+{
+ "about": "Written by remix/print20/run.mjs",
+ "nominal": {
+  "spring": {
+   "length_m": 1.65593,
+   "k": 0.0460384,
+   "free_beats_per_hour_180": 3641.73,
+   "stress_MPa": [
+    11.5165,
+    11.0528,
+    14.3944,
+    13.7082
+   ]
+  },
+  "Q": [
+   [
+    210.58,
+    71.787
+   ],
+   [
+    196.608,
+    45.7599
+   ],
+   [
+    183.492,
+    45.5028
+   ],
+   [
+    171.182,
+    45.2397
+   ],
+   [
+    159.631,
+    44.9693
+   ],
+   [
+    148.795,
+    44.6896
+   ],
+   [
+    138.63,
+    44.3984
+   ],
+   [
+    129.096,
+    44.0932
+   ],
+   [
+    120.155,
+    43.7715
+   ],
+   [
+    111.771,
+    43.4307
+   ],
+   [
+    103.908,
+    43.0684
+   ],
+   [
+    96.5346,
+    42.6822
+   ],
+   [
+    89.6201,
+    42.2696
+   ],
+   [
+    83.1356,
+    41.8284
+   ],
+   [
+    77.0542,
+    41.3563
+   ],
+   [
+    71.3505,
+    40.8511
+   ],
+   [
+    66.001,
+    40.3103
+   ],
+   [
+    60.9833,
+    39.7318
+   ],
+   [
+    56.2766,
+    39.113
+   ],
+   [
+    51.8615,
+    38.4514
+   ],
+   [
+    47.7196,
+    37.7443
+   ],
+   [
+    43.834,
+    36.9889
+   ],
+   [
+    40.1885,
+    36.1821
+   ],
+   [
+    36.7683,
+    35.3209
+   ],
+   [
+    33.5594,
+    34.4017
+   ],
+   [
+    30.5485,
+    33.4209
+   ],
+   [
+    27.7234,
+    32.3746
+   ],
+   [
+    25.0726,
+    31.2587
+   ],
+   [
+    22.5852,
+    30.0687
+   ],
+   [
+    20.2511,
+    28.7999
+   ]
+  ],
+  "amplitude": 150.945,
+  "beats_per_hour": 3635.39,
+  "rate": 849.272,
+  "beat_error_ms": 6.8277,
+  "lift": 44,
+  "drops": 20,
+  "mJ_per_beat": 51.3475,
+  "share": {
+   "pivot": 0.021,
+   "entry": 0.146,
+   "exit": 0.139,
+   "jewel": 0.017,
+   "wire": 0.203,
+   "train": 0.063,
+   "impact": 0.414
+  },
+  "nudges": 0,
+  "settled": true,
+  "hist": [
+   163.1,
+   153.5,
+   151.47,
+   151.05,
+   150.97,
+   150.95
+  ],
+  "fall_mm_per_minute": 126.899,
+  "margins": {
+   "lock_entry": {
+    "nominal_mm": 1.72945,
+    "nominal_deg": 2.7,
+    "worst_mm": 0.54639,
+    "worst_deg": 0.850566,
+    "rss_mm": 1.15985,
+    "errors": {
+     "centre_ep": 0.2,
+     "wheel_radius": -0.2,
+     "stone_in": -0.2,
+     "stone_out": -0.2,
+     "stone_width": 0.2,
+     "stone_span": 0.2
+    }
+   },
+   "drop_entry": {
+    "nominal_mm": 2.12958,
+    "nominal_deg": 2,
+    "worst_mm": 0.892101,
+    "worst_deg": 0.840574,
+    "rss_mm": 1.59104,
+    "errors": {
+     "centre_ep": 0.2,
+     "wheel_radius": -0.2,
+     "tooth_width": 0.2,
+     "stone_in": -0.2,
+     "stone_width": 0.2,
+     "stone_span": -0.2
+    }
+   },
+   "run_exit": {
+    "nominal_mm": 1.45737,
+    "nominal_deg": 1.8,
+    "worst_mm": 0.281469,
+    "worst_deg": 0.347641,
+    "rss_mm": 0.925254,
+    "errors": {
+     "centre_ep": -0.2,
+     "wheel_radius": 0.2,
+     "stone_in": 0.2,
+     "stone_width": 0.2,
+     "stone_span": -0.2,
+     "bank_right": -0.2
+    }
+   },
+   "safe_entry": {
+    "nominal_mm": 5.57574,
+    "nominal_deg": 3.6,
+    "worst_mm": 3.00635,
+    "worst_deg": 1.94544,
+    "rss_mm": 4.65849,
+    "errors": {
+     "centre_ep": 0.2,
+     "centre_pb": 0.2,
+     "wheel_radius": -0.2,
+     "stone_in": -0.2,
+     "stone_width": 0.2,
+     "stone_span": 0.2,
+     "guard": -0.2,
+     "roller": -0.2,
+     "bank_left": -0.2,
+     "bank_right": 0.2
+    }
+   },
+   "lock_exit": {
+    "nominal_mm": 1.68119,
+    "nominal_deg": 2.7,
+    "worst_mm": 0.373723,
+    "worst_deg": 0.596069,
+    "rss_mm": 1.03681,
+    "errors": {
+     "centre_ep": 0.2,
+     "wheel_radius": -0.2,
+     "stone_in": -0.2,
+     "stone_out": -0.2,
+     "stone_width": -0.2,
+     "stone_span": 0.2
+    }
+   },
+   "drop_exit": {
+    "nominal_mm": 2.12958,
+    "nominal_deg": 2,
+    "worst_mm": 1.19265,
+    "worst_deg": 1.12376,
+    "rss_mm": 1.73274,
+    "errors": {
+     "centre_ep": -0.2,
+     "wheel_radius": -0.2,
+     "tooth_width": 0.2,
+     "stone_out": -0.2,
+     "stone_width": 0.2,
+     "stone_span": 0.2
+    }
+   },
+   "run_entry": {
+    "nominal_mm": 1.45737,
+    "nominal_deg": 1.8,
+    "worst_mm": 0.531227,
+    "worst_deg": 0.656118,
+    "rss_mm": 1.03127,
+    "errors": {
+     "centre_ep": -0.2,
+     "wheel_radius": 0.2,
+     "stone_out": 0.2,
+     "stone_width": 0.2,
+     "stone_span": -0.2,
+     "bank_left": -0.2
+    }
+   },
+   "safe_exit": {
+    "nominal_mm": 5.57574,
+    "nominal_deg": 3.6,
+    "worst_mm": 2.95588,
+    "worst_deg": 1.91279,
+    "rss_mm": 4.63932,
+    "errors": {
+     "centre_ep": 0.2,
+     "centre_pb": 0.2,
+     "wheel_radius": -0.2,
+     "stone_out": -0.2,
+     "stone_width": 0.2,
+     "stone_span": 0.2,
+     "guard": -0.2,
+     "roller": -0.2,
+     "bank_left": 0.2,
+     "bank_right": -0.2
+    }
+   },
+   "guard_free": {
+    "nominal_mm": 1.39394,
+    "nominal_deg": 0.9,
+    "worst_mm": 0.423633,
+    "worst_deg": 0.272905,
+    "rss_mm": 0.945274,
+    "errors": {
+     "centre_pb": -0.2,
+     "guard": 0.2,
+     "roller": 0.2,
+     "bank_left": -0.2,
+     "bank_right": -0.2
+    }
+   },
+   "notch_room": {
+    "nominal_mm": 0.6,
+    "worst_mm": 0.2,
+    "rss_mm": 0.317157,
+    "errors": {
+     "notch": -0.2,
+     "pin": 0.2
+    }
+   },
+   "pin_past_mouth": {
+    "nominal_mm": 1.11462,
+    "worst_mm": 0.291523,
+    "rss_mm": 0.746371,
+    "errors": {
+     "centre_pb": 0.2,
+     "notch": -0.2,
+     "pin": 0.2,
+     "pin_radius": -0.2,
+     "bank_left": 0.2,
+     "bank_right": 0.2
+    }
+   },
+   "horn_air": {
+    "nominal_mm": 1.92646,
+    "worst_mm": 1.21885,
+    "rss_mm": 1.60315,
+    "errors": {
+     "centre_pb": -0.2,
+     "notch": -0.2,
+     "pin": 0.2,
+     "pin_radius": 0.2,
+     "bank_left": -0.2,
+     "bank_right": -0.2
+    }
+   },
+   "guard_before_horn": {
+    "nominal_mm": 1.20075,
+    "nominal_deg": 0.775267,
+    "worst_mm": 0.407727,
+    "worst_deg": 0.263845,
+    "rss_mm": 0.791679,
+    "errors": {
+     "centre_pb": -0.2,
+     "notch": -0.2,
+     "pin": 0.2,
+     "pin_radius": 0.2,
+     "guard": -0.2,
+     "roller": -0.2
+    }
+   }
+  }
+ },
+ "corners": {
+  "an ordinary day": {
+   "lock_entry": {
+    "left_mm": 0.54639,
+    "amplitude": 162.468,
+    "beats_per_hour": 3637.58,
+    "rate": 901.891,
+    "beat_error_ms": 6.40748,
+    "lift": 40.6159,
+    "drops": 20,
+    "mJ_per_beat": 51.2974,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.142,
+     "exit": 0.116,
+     "jewel": 0.017,
+     "wire": 0.237,
+     "train": 0.059,
+     "impact": 0.413
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     171.76,
+     164.57,
+     162.91,
+     162.56,
+     162.48,
+     162.47
+    ]
+   },
+   "drop_entry": {
+    "left_mm": 0.892101,
+    "amplitude": 162.055,
+    "beats_per_hour": 3636.95,
+    "rate": 886.919,
+    "beat_error_ms": 6.48929,
+    "lift": 42.0526,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.135,
+     "exit": 0.126,
+     "jewel": 0.017,
+     "wire": 0.235,
+     "train": 0.06,
+     "impact": 0.408
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     171.02,
+     163.94,
+     162.45,
+     162.14,
+     162.07,
+     162.06
+    ]
+   },
+   "run_exit": {
+    "left_mm": 0.281469,
+    "amplitude": 144.565,
+    "beats_per_hour": 3633.4,
+    "rate": 801.607,
+    "beat_error_ms": 5.31822,
+    "lift": 46.9037,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.02,
+     "entry": 0.162,
+     "exit": 0.154,
+     "jewel": 0.018,
+     "wire": 0.185,
+     "train": 0.063,
+     "impact": 0.4
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     158.21,
+     147.42,
+     145.15,
+     144.68,
+     144.59,
+     144.57
+    ]
+   },
+   "safe_entry": {
+    "left_mm": 3.00635,
+    "amplitude": 161.235,
+    "beats_per_hour": 3637.19,
+    "rate": 892.643,
+    "beat_error_ms": 9.66776,
+    "lift": 41.2267,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.13,
+     "exit": 0.127,
+     "jewel": 0.017,
+     "wire": 0.233,
+     "train": 0.06,
+     "impact": 0.415
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     170.86,
+     163.28,
+     161.66,
+     161.32,
+     161.25,
+     161.24
+    ]
+   },
+   "lock_exit": {
+    "left_mm": 0.373723,
+    "amplitude": 158.351,
+    "beats_per_hour": 3637.5,
+    "rate": 899.944,
+    "beat_error_ms": 6.57507,
+    "lift": 40.298,
+    "drops": 20,
+    "mJ_per_beat": 51.3073,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.141,
+     "exit": 0.12,
+     "jewel": 0.017,
+     "wire": 0.225,
+     "train": 0.059,
+     "impact": 0.423
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     168.62,
+     160.53,
+     158.8,
+     158.43,
+     158.36,
+     158.35
+    ]
+   },
+   "drop_exit": {
+    "left_mm": 1.19265,
+    "amplitude": 157.515,
+    "beats_per_hour": 3636.08,
+    "rate": 865.907,
+    "beat_error_ms": 6.53347,
+    "lift": 43.4918,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.144,
+     "exit": 0.13,
+     "jewel": 0.017,
+     "wire": 0.221,
+     "train": 0.061,
+     "impact": 0.408
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     167.86,
+     159.62,
+     157.95,
+     157.6,
+     157.53,
+     157.52
+    ]
+   },
+   "run_entry": {
+    "left_mm": 0.531227,
+    "amplitude": 146.402,
+    "beats_per_hour": 3633.3,
+    "rate": 799.299,
+    "beat_error_ms": 8.64186,
+    "lift": 46.7824,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.02,
+     "entry": 0.156,
+     "exit": 0.157,
+     "jewel": 0.017,
+     "wire": 0.189,
+     "train": 0.064,
+     "impact": 0.397
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     157.75,
+     146.65,
+     146.41,
+     146.4
+    ]
+   },
+   "safe_exit": {
+    "left_mm": 2.95588,
+    "amplitude": 161.077,
+    "beats_per_hour": 3637.36,
+    "rate": 896.735,
+    "beat_error_ms": 3.26994,
+    "lift": 41.3299,
+    "drops": 20,
+    "mJ_per_beat": 51.3298,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.148,
+     "exit": 0.114,
+     "jewel": 0.017,
+     "wire": 0.232,
+     "train": 0.059,
+     "impact": 0.412
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     170.73,
+     163.11,
+     161.51,
+     161.17,
+     161.09,
+     161.08
+    ]
+   },
+   "guard_free": {
+    "left_mm": 0.423633,
+    "amplitude": 153.749,
+    "beats_per_hour": 3635.9,
+    "rate": 861.675,
+    "beat_error_ms": 6.71105,
+    "lift": 42.9039,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.021,
+     "entry": 0.141,
+     "exit": 0.134,
+     "jewel": 0.015,
+     "wire": 0.211,
+     "train": 0.062,
+     "impact": 0.418
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     165.14,
+     156.13,
+     154.22,
+     153.84,
+     153.77,
+     153.75
+    ]
+   },
+   "notch_room": {
+    "left_mm": 0.2,
+    "amplitude": 154.031,
+    "beats_per_hour": 3635.35,
+    "rate": 848.454,
+    "beat_error_ms": 6.6971,
+    "lift": 45.1142,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.021,
+     "entry": 0.152,
+     "exit": 0.143,
+     "jewel": 0.018,
+     "wire": 0.211,
+     "train": 0.063,
+     "impact": 0.394
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     165.38,
+     156.43,
+     154.53,
+     154.13,
+     154.05,
+     154.03
+    ]
+   },
+   "pin_past_mouth": {
+    "left_mm": 0.291523,
+    "amplitude": 152.634,
+    "beats_per_hour": 3634.66,
+    "rate": 831.821,
+    "beat_error_ms": 6.72638,
+    "lift": 46.8142,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.021,
+     "entry": 0.157,
+     "exit": 0.148,
+     "jewel": 0.02,
+     "wire": 0.207,
+     "train": 0.063,
+     "impact": 0.386
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     163.52,
+     154.76,
+     153.08,
+     152.73,
+     152.65,
+     152.64
+    ]
+   },
+   "horn_air": {
+    "left_mm": 1.21885,
+    "amplitude": 156.568,
+    "beats_per_hour": 3635.91,
+    "rate": 861.908,
+    "beat_error_ms": 6.58833,
+    "lift": 43.4824,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.022,
+     "entry": 0.146,
+     "exit": 0.137,
+     "jewel": 0.017,
+     "wire": 0.219,
+     "train": 0.062,
+     "impact": 0.401
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     167.18,
+     158.79,
+     157.02,
+     156.66,
+     156.58,
+     156.57
+    ]
+   },
+   "guard_before_horn": {
+    "left_mm": 0.407727,
+    "amplitude": 153.768,
+    "beats_per_hour": 3635.44,
+    "rate": 850.464,
+    "beat_error_ms": 6.70162,
+    "lift": 44.4406,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.021,
+     "entry": 0.15,
+     "exit": 0.141,
+     "jewel": 0.018,
+     "wire": 0.211,
+     "train": 0.063,
+     "impact": 0.398
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     165.11,
+     156.15,
+     154.25,
+     153.87,
+     153.79,
+     153.77
+    ]
+   }
+  },
+  "a bad day": {
+   "lock_entry": {
+    "left_mm": 0.54639,
+    "amplitude": 100.323,
+    "beats_per_hour": 3628.99,
+    "rate": 695.865,
+    "beat_error_ms": 12.5988,
+    "lift": 40.1571,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.034,
+     "entry": 0.229,
+     "exit": 0.223,
+     "jewel": 0.027,
+     "wire": 0.132,
+     "train": 0.059,
+     "impact": 0.296
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     113.53,
+     101.41,
+     100.41,
+     100.33,
+     100.32
+    ]
+   },
+   "drop_entry": {
+    "left_mm": 0.892101,
+    "amplitude": 98.5507,
+    "beats_per_hour": 3625.36,
+    "rate": 608.59,
+    "beat_error_ms": 12.5471,
+    "lift": 41.6695,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.034,
+     "entry": 0.231,
+     "exit": 0.236,
+     "jewel": 0.026,
+     "wire": 0.128,
+     "train": 0.06,
+     "impact": 0.286
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     112.41,
+     99.58,
+     98.62,
+     98.56,
+     98.55
+    ]
+   },
+   "run_exit": {
+    "left_mm": 0.281469,
+    "amplitude": 79.1427,
+    "beats_per_hour": 3581.79,
+    "rate": -437.059,
+    "beat_error_ms": 8.29507,
+    "lift": 46.9033,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.027,
+     "entry": 0.253,
+     "exit": 0.256,
+     "jewel": 0.026,
+     "wire": 0.08,
+     "train": 0.063,
+     "impact": 0.295
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     97.63,
+     80.61,
+     79.26,
+     79.15,
+     79.14
+    ]
+   },
+   "safe_entry": {
+    "left_mm": 3.00635,
+    "amplitude": 97.225,
+    "beats_per_hour": 3625.21,
+    "rate": 605.142,
+    "beat_error_ms": 16.3973,
+    "lift": 41.0931,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.033,
+     "entry": 0.227,
+     "exit": 0.239,
+     "jewel": 0.028,
+     "wire": 0.124,
+     "train": 0.06,
+     "impact": 0.29
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     111.96,
+     98.42,
+     97.31,
+     97.23,
+     97.23
+    ]
+   },
+   "lock_exit": {
+    "left_mm": 0.373723,
+    "amplitude": 96.6634,
+    "beats_per_hour": 3627.1,
+    "rate": 650.483,
+    "beat_error_ms": 13.8455,
+    "lift": 39.7159,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.033,
+     "entry": 0.224,
+     "exit": 0.224,
+     "jewel": 0.026,
+     "wire": 0.123,
+     "train": 0.06,
+     "impact": 0.31
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     110.39,
+     97.81,
+     96.75,
+     96.67,
+     96.66
+    ]
+   },
+   "drop_exit": {
+    "left_mm": 1.19265,
+    "amplitude": 96.6831,
+    "beats_per_hour": 3621.63,
+    "rate": 519.118,
+    "beat_error_ms": 17.1392,
+    "lift": 42.3664,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.033,
+     "entry": 0.235,
+     "exit": 0.23,
+     "jewel": 0.025,
+     "wire": 0.123,
+     "train": 0.061,
+     "impact": 0.294
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     109.64,
+     97.68,
+     96.76,
+     96.69,
+     96.68
+    ]
+   },
+   "run_entry": {
+    "left_mm": 0.531227,
+    "amplitude": 80.4819,
+    "beats_per_hour": 3584.05,
+    "rate": -382.837,
+    "beat_error_ms": 15.7059,
+    "lift": 46.6991,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.027,
+     "entry": 0.244,
+     "exit": 0.263,
+     "jewel": 0.026,
+     "wire": 0.083,
+     "train": 0.063,
+     "impact": 0.293
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     100.77,
+     81.83,
+     80.58,
+     80.49,
+     80.48
+    ]
+   },
+   "safe_exit": {
+    "left_mm": 2.95588,
+    "amplitude": 100.792,
+    "beats_per_hour": 3628.93,
+    "rate": 694.368,
+    "beat_error_ms": 10.2218,
+    "lift": 40.3992,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.034,
+     "entry": 0.232,
+     "exit": 0.214,
+     "jewel": 0.025,
+     "wire": 0.134,
+     "train": 0.059,
+     "impact": 0.302
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     113.28,
+     101.82,
+     100.87,
+     100.8,
+     100.79
+    ]
+   },
+   "guard_free": {
+    "left_mm": 0.423633,
+    "amplitude": 90.3495,
+    "beats_per_hour": 3613.98,
+    "rate": 335.446,
+    "beat_error_ms": 10.3911,
+    "lift": 42.8873,
+    "drops": 21,
+    "mJ_per_beat": 53.1695,
+    "share": {
+     "pivot": 0.03,
+     "entry": 0.229,
+     "exit": 0.237,
+     "jewel": 0.024,
+     "wire": 0.104,
+     "train": 0.062,
+     "impact": 0.306
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     106.59,
+     91.93,
+     90.49,
+     90.36,
+     90.35
+    ]
+   },
+   "notch_room": {
+    "left_mm": 0.2,
+    "amplitude": 88.9366,
+    "beats_per_hour": 3608.12,
+    "rate": 194.937,
+    "beat_error_ms": 10.4857,
+    "lift": 45.1019,
+    "drops": 20,
+    "mJ_per_beat": 51.1822,
+    "share": {
+     "pivot": 0.03,
+     "entry": 0.253,
+     "exit": 0.251,
+     "jewel": 0.03,
+     "wire": 0.104,
+     "train": 0.063,
+     "impact": 0.277
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     106.26,
+     90.61,
+     89.09,
+     88.95,
+     88.94
+    ]
+   },
+   "pin_past_mouth": {
+    "left_mm": 0.291523,
+    "amplitude": 86.268,
+    "beats_per_hour": 3601.08,
+    "rate": 25.9521,
+    "beat_error_ms": 13.8052,
+    "lift": 46.4341,
+    "drops": 20,
+    "mJ_per_beat": 51.3475,
+    "share": {
+     "pivot": 0.029,
+     "entry": 0.256,
+     "exit": 0.256,
+     "jewel": 0.031,
+     "wire": 0.096,
+     "train": 0.062,
+     "impact": 0.268
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     104.1,
+     86.95,
+     86.28,
+     86.27,
+     86.27
+    ]
+   },
+   "horn_air": {
+    "left_mm": 1.21885,
+    "amplitude": 92.701,
+    "beats_per_hour": 3615.67,
+    "rate": 375.997,
+    "beat_error_ms": 10.0809,
+    "lift": 43.4684,
+    "drops": 21,
+    "mJ_per_beat": 52.047,
+    "share": {
+     "pivot": 0.031,
+     "entry": 0.241,
+     "exit": 0.24,
+     "jewel": 0.027,
+     "wire": 0.112,
+     "train": 0.062,
+     "impact": 0.287
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     108.55,
+     94.25,
+     92.84,
+     92.71,
+     92.7
+    ]
+   },
+   "guard_before_horn": {
+    "left_mm": 0.407727,
+    "amplitude": 88.9554,
+    "beats_per_hour": 3608.79,
+    "rate": 211.011,
+    "beat_error_ms": 10.4395,
+    "lift": 44.4301,
+    "drops": 20,
+    "mJ_per_beat": 51.2217,
+    "share": {
+     "pivot": 0.03,
+     "entry": 0.252,
+     "exit": 0.25,
+     "jewel": 0.029,
+     "wire": 0.104,
+     "train": 0.063,
+     "impact": 0.28
+    },
+    "nudges": 0,
+    "settled": true,
+    "hist": [
+     106.16,
+     90.61,
+     89.1,
+     88.97,
+     88.96
+    ]
+   }
+  }
+ },
+ "push": {
+  "friction": {
+   "name": "friction of stones and pin",
+   "rows": [
+    {
+     "value": 0.15,
+     "amplitude": 189.195,
+     "beats_per_hour": 3637.09,
+     "rate": 890.217,
+     "beat_error_ms": 5.32338,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.026,
+      "entry": 0.075,
+      "exit": 0.059,
+      "jewel": 0.008,
+      "wire": 0.317,
+      "train": 0.063,
+      "impact": 0.454
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      192.1,
+      189.82,
+      189.32,
+      189.22,
+      189.2
+     ]
+    },
+    {
+     "value": 0.25,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.272,
+     "beat_error_ms": 6.8277,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.203,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95
+     ]
+    },
+    {
+     "value": 0.35,
+     "amplitude": 109.675,
+     "beats_per_hour": 3627.28,
+     "rate": 654.81,
+     "beat_error_ms": 9.66166,
+     "lift": 43.8429,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.015,
+      "entry": 0.225,
+      "exit": 0.226,
+      "jewel": 0.025,
+      "wire": 0.106,
+      "train": 0.062,
+      "impact": 0.342
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      134.76,
+      115.69,
+      111.14,
+      110.03,
+      109.76,
+      109.7,
+      109.68
+     ]
+    },
+    {
+     "value": 0.45,
+     "amplitude": 120.914,
+     "beats_per_hour": 3694.67,
+     "rate": 2271.97,
+     "beat_error_ms": 23.8905,
+     "lift": 42.2845,
+     "drops": 17,
+     "mJ_per_beat": 43.682,
+     "share": {
+      "pivot": 0.02,
+      "entry": 0.247,
+      "exit": 0.244,
+      "jewel": 0.026,
+      "wire": 0.166,
+      "train": 0.061,
+      "impact": 0.237
+     },
+     "nudges": 12,
+     "settled": false,
+     "hist": [
+      131.28,
+      130.71,
+      127.61,
+      126.2,
+      123.64,
+      122.65,
+      61.03,
+      48.36,
+      140.51,
+      58.5,
+      135.19,
+      135.33,
+      131,
+      131.39,
+      127.14,
+      127.75,
+      123.54,
+      50.67,
+      119.56,
+      61.1,
+      58.63,
+      140.81,
+      136.08,
+      136.36,
+      132.09,
+      131.26,
+      127.95,
+      127.21,
+      124.22,
+      123.7
+     ]
+    },
+    {
+     "value": 0.55,
+     "amplitude": 152.429,
+     "beats_per_hour": 3720.34,
+     "rate": 2888.19,
+     "beat_error_ms": 24.2765,
+     "lift": 42.6497,
+     "drops": 15,
+     "mJ_per_beat": 38.5278,
+     "share": {
+      "pivot": 0.027,
+      "entry": 0.253,
+      "exit": 0.271,
+      "jewel": 0.029,
+      "wire": 0.257,
+      "train": 0.061,
+      "impact": 0.065
+     },
+     "nudges": 0,
+     "settled": false,
+     "hist": [
+      154.14,
+      70.04,
+      151.02,
+      68.39,
+      61.92,
+      159.93,
+      73.1,
+      156.43,
+      71.63,
+      153.83,
+      69.83,
+      143.55,
+      68.04,
+      74.09,
+      158.8,
+      72.81,
+      149.47,
+      71.26,
+      145.91,
+      69.71,
+      143.27,
+      153.24,
+      73.81,
+      150.96,
+      72.34,
+      148.44,
+      159.48,
+      146.29,
+      156.41,
+      142.7
+     ]
+    },
+    {
+     "value": 0.65,
+     "amplitude": 141.732,
+     "beats_per_hour": 3722.8,
+     "rate": 2947.29,
+     "beat_error_ms": 26.9372,
+     "lift": 42.5868,
+     "drops": 16,
+     "mJ_per_beat": 41.0521,
+     "share": {
+      "pivot": 0.025,
+      "entry": 0.265,
+      "exit": 0.338,
+      "jewel": 0.035,
+      "wire": 0.236,
+      "train": 0.061,
+      "impact": 0.094
+     },
+     "nudges": 0,
+     "settled": false,
+     "hist": [
+      153.35,
+      67.43,
+      146.41,
+      65.31,
+      132.44,
+      142.17,
+      161.33,
+      72.05,
+      143.9,
+      68.14,
+      56.79,
+      146.86,
+      156.96,
+      75.1,
+      151.84,
+      159.29,
+      59.96,
+      153.53,
+      67.63,
+      147.14,
+      157.6,
+      133.18,
+      74.75,
+      159.34,
+      71.52,
+      144.79,
+      67.66,
+      56.51,
+      148.69,
+      65.34
+     ]
+    }
+   ]
+  },
+  "weight": {
+   "name": "weight, kg",
+   "rows": [
+    {
+     "value": 2.5,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.27,
+     "beat_error_ms": 6.82771,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.203,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      151.04,
+      150.96,
+      150.95
+     ]
+    },
+    {
+     "value": 2,
+     "amplitude": 136.289,
+     "beats_per_hour": 3636.16,
+     "rate": 867.838,
+     "beat_error_ms": 7.40529,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 41.078,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.157,
+      "exit": 0.154,
+      "jewel": 0.017,
+      "wire": 0.205,
+      "train": 0.062,
+      "impact": 0.382
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      139.74,
+      137.03,
+      136.45,
+      136.32,
+      136.29
+     ]
+    },
+    {
+     "value": 1.5,
+     "amplitude": 119.156,
+     "beats_per_hour": 3637.19,
+     "rate": 892.632,
+     "beat_error_ms": 8.03883,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 30.7683,
+     "share": {
+      "pivot": 0.027,
+      "entry": 0.168,
+      "exit": 0.169,
+      "jewel": 0.018,
+      "wire": 0.212,
+      "train": 0.062,
+      "impact": 0.35
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      126.85,
+      120.9,
+      119.55,
+      119.24,
+      119.17,
+      119.16
+     ]
+    },
+    {
+     "value": 1,
+     "amplitude": 97.1655,
+     "beats_per_hour": 3638.24,
+     "rate": 917.681,
+     "beat_error_ms": 9.11824,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 20.7366,
+     "share": {
+      "pivot": 0.033,
+      "entry": 0.182,
+      "exit": 0.18,
+      "jewel": 0.018,
+      "wire": 0.209,
+      "train": 0.063,
+      "impact": 0.321
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      112.19,
+      100.76,
+      97.98,
+      97.35,
+      97.2,
+      97.17
+     ]
+    },
+    {
+     "value": 0.75,
+     "amplitude": 83.9687,
+     "beats_per_hour": 3638.26,
+     "rate": 918.215,
+     "beat_error_ms": 9.97082,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 15.632,
+     "share": {
+      "pivot": 0.038,
+      "entry": 0.191,
+      "exit": 0.189,
+      "jewel": 0.018,
+      "wire": 0.207,
+      "train": 0.063,
+      "impact": 0.298
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      103.85,
+      88.78,
+      85.02,
+      84.18,
+      84.01,
+      83.98
+     ]
+    },
+    {
+     "value": 0.5,
+     "amplitude": 67.837,
+     "beats_per_hour": 3636.81,
+     "rate": 883.349,
+     "beat_error_ms": 11.5881,
+     "lift": 44,
+     "drops": 21,
+     "mJ_per_beat": 10.6792,
+     "share": {
+      "pivot": 0.045,
+      "entry": 0.197,
+      "exit": 0.193,
+      "jewel": 0.019,
+      "wire": 0.198,
+      "train": 0.062,
+      "impact": 0.276
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      94.62,
+      74.66,
+      69.4,
+      68.19,
+      67.91,
+      67.85,
+      67.84
+     ]
+    },
+    {
+     "value": 0.35,
+     "amplitude": 56.1205,
+     "beats_per_hour": 3633.79,
+     "rate": 810.972,
+     "beat_error_ms": 13.5063,
+     "lift": null,
+     "drops": 21,
+     "mJ_per_beat": 7.5698,
+     "share": {
+      "pivot": 0.052,
+      "entry": 0.199,
+      "exit": 0.196,
+      "jewel": 0.018,
+      "wire": 0.19,
+      "train": 0.062,
+      "impact": 0.265
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      88.57,
+      64.64,
+      58.05,
+      56.54,
+      56.2,
+      56.14,
+      56.12
+     ]
+    },
+    {
+     "value": 0.25,
+     "amplitude": 46.6598,
+     "beats_per_hour": 3628.6,
+     "rate": 686.369,
+     "beat_error_ms": 16.1138,
+     "lift": null,
+     "drops": 20,
+     "mJ_per_beat": 5.18252,
+     "share": {
+      "pivot": 0.064,
+      "entry": 0.204,
+      "exit": 0.209,
+      "jewel": 0.019,
+      "wire": 0.191,
+      "train": 0.063,
+      "impact": 0.254
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      84.27,
+      56.98,
+      49.02,
+      47.16,
+      46.76,
+      46.68,
+      46.66
+     ]
+    },
+    {
+     "value": 0.15,
+     "amplitude": 35.0512,
+     "beats_per_hour": 3613.71,
+     "rate": 328.968,
+     "beat_error_ms": 23.2474,
+     "lift": null,
+     "drops": 20,
+     "mJ_per_beat": 3.08085,
+     "share": {
+      "pivot": 0.08,
+      "entry": 0.207,
+      "exit": 0.217,
+      "jewel": 0.02,
+      "wire": 0.178,
+      "train": 0.063,
+      "impact": 0.235
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      79.73,
+      48.11,
+      38.02,
+      35.66,
+      35.17,
+      35.07,
+      35.05
+     ]
+    },
+    {
+     "value": 0.1,
+     "amplitude": 27.8884,
+     "beats_per_hour": 3588.62,
+     "rate": -273.009,
+     "beat_error_ms": 57.4321,
+     "lift": null,
+     "drops": 20,
+     "mJ_per_beat": 2.04278,
+     "share": {
+      "pivot": 0.095,
+      "entry": 0.211,
+      "exit": 0.22,
+      "jewel": 0.021,
+      "wire": 0.167,
+      "train": 0.063,
+      "impact": 0.224
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      77.38,
+      43.02,
+      31.24,
+      28.47,
+      27.98,
+      27.9,
+      27.89
+     ]
+    },
+    {
+     "value": 0.05,
+     "stopped": "stopped",
+     "hist": [
+      74.91,
+      37.23,
+      0
+     ]
+    }
+   ]
+  },
+  "bearings": {
+   "name": "drag of both balance bearings, N mm",
+   "rows": [
+    {
+     "value": 0.2,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.272,
+     "beat_error_ms": 6.8277,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.203,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95
+     ]
+    },
+    {
+     "value": 0.5,
+     "amplitude": 142.298,
+     "beats_per_hour": 3634.54,
+     "rate": 828.975,
+     "beat_error_ms": 7.2037,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.049,
+      "entry": 0.156,
+      "exit": 0.147,
+      "jewel": 0.017,
+      "wire": 0.18,
+      "train": 0.062,
+      "impact": 0.391
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      155.36,
+      144.56,
+      142.72,
+      142.38,
+      142.31,
+      142.3
+     ]
+    },
+    {
+     "value": 1,
+     "amplitude": 129.291,
+     "beats_per_hour": 3632.43,
+     "rate": 778.389,
+     "beat_error_ms": 7.69884,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.088,
+      "entry": 0.168,
+      "exit": 0.157,
+      "jewel": 0.018,
+      "wire": 0.147,
+      "train": 0.062,
+      "impact": 0.36
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      142.88,
+      131.09,
+      129.57,
+      129.33,
+      129.3
+     ]
+    },
+    {
+     "value": 2,
+     "amplitude": 106.127,
+     "beats_per_hour": 3623.81,
+     "rate": 571.413,
+     "beat_error_ms": 8.95375,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.145,
+      "entry": 0.186,
+      "exit": 0.173,
+      "jewel": 0.019,
+      "wire": 0.099,
+      "train": 0.062,
+      "impact": 0.316
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      119.85,
+      107.43,
+      106.21,
+      106.13,
+      106.13
+     ]
+    },
+    {
+     "value": 4,
+     "amplitude": 76.0377,
+     "beats_per_hour": 3574.08,
+     "rate": -622.095,
+     "beat_error_ms": 12.4266,
+     "lift": 44,
+     "drops": 19,
+     "mJ_per_beat": 49.651,
+     "share": {
+      "pivot": 0.211,
+      "entry": 0.192,
+      "exit": 0.201,
+      "jewel": 0.02,
+      "wire": 0.05,
+      "train": 0.062,
+      "impact": 0.271
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      82.2,
+      76.17,
+      76.04,
+      76.04
+     ]
+    },
+    {
+     "value": 8,
+     "stopped": "stopped",
+     "hist": [
+      45.76,
+      0
+     ]
+    }
+   ]
+  },
+  "spring": {
+   "name": "loss factor of the hairspring",
+   "rows": [
+    {
+     "value": 0.012,
+     "amplitude": 183.484,
+     "beats_per_hour": 3637.18,
+     "rate": 892.223,
+     "beat_error_ms": 5.54837,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.025,
+      "entry": 0.117,
+      "exit": 0.113,
+      "jewel": 0.014,
+      "wire": 0.181,
+      "train": 0.063,
+      "impact": 0.49
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      190.12,
+      185.81,
+      184.28,
+      183.75,
+      183.57,
+      183.51
+     ]
+    },
+    {
+     "value": 0.02,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.272,
+     "beat_error_ms": 6.8277,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.203,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95
+     ]
+    },
+    {
+     "value": 0.03,
+     "amplitude": 128.506,
+     "beats_per_hour": 3632.51,
+     "rate": 780.331,
+     "beat_error_ms": 7.73162,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.018,
+      "entry": 0.169,
+      "exit": 0.158,
+      "jewel": 0.018,
+      "wire": 0.218,
+      "train": 0.062,
+      "impact": 0.358
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      138.14,
+      129.51,
+      128.62,
+      128.52,
+      128.51
+     ]
+    },
+    {
+     "value": 0.05,
+     "amplitude": 102.915,
+     "beats_per_hour": 3622.84,
+     "rate": 548.115,
+     "beat_error_ms": 9.1193,
+     "lift": 44,
+     "drops": 21,
+     "mJ_per_beat": 52.1151,
+     "share": {
+      "pivot": 0.014,
+      "entry": 0.186,
+      "exit": 0.172,
+      "jewel": 0.019,
+      "wire": 0.231,
+      "train": 0.062,
+      "impact": 0.317
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      107.24,
+      102.91,
+      102.91,
+      102.91
+     ]
+    },
+    {
+     "value": 0.08,
+     "amplitude": 83.5326,
+     "beats_per_hour": 3599.9,
+     "rate": -2.40739,
+     "beat_error_ms": 11.1382,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.011,
+      "entry": 0.196,
+      "exit": 0.187,
+      "jewel": 0.02,
+      "wire": 0.241,
+      "train": 0.062,
+      "impact": 0.283
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      84.23,
+      83.53,
+      83.53,
+      83.53
+     ]
+    },
+    {
+     "value": 0.15,
+     "amplitude": 63.3342,
+     "beats_per_hour": 3517.91,
+     "rate": -1970.12,
+     "beat_error_ms": 16.3872,
+     "lift": null,
+     "drops": 19,
+     "mJ_per_beat": 48.7528,
+     "share": {
+      "pivot": 0.009,
+      "entry": 0.215,
+      "exit": 0.196,
+      "jewel": 0.021,
+      "wire": 0.256,
+      "train": 0.062,
+      "impact": 0.246
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      63.36,
+      63.33,
+      63.33
+     ]
+    },
+    {
+     "value": 0.25,
+     "amplitude": 50.9635,
+     "beats_per_hour": 3329.63,
+     "rate": -6489,
+     "beat_error_ms": 29.0359,
+     "lift": null,
+     "drops": 18,
+     "mJ_per_beat": 46.1342,
+     "share": {
+      "pivot": 0.007,
+      "entry": 0.215,
+      "exit": 0.217,
+      "jewel": 0.023,
+      "wire": 0.259,
+      "train": 0.063,
+      "impact": 0.223
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      50.96,
+      50.96,
+      50.96
+     ]
+    }
+   ]
+  },
+  "steel": {
+   "name": "steel strip for a hairspring (loss factor 0.001), weight, kg",
+   "rows": [
+    {
+     "value": 1,
+     "amplitude": 238.367,
+     "beats_per_hour": 3642.37,
+     "rate": 1016.78,
+     "beat_error_ms": 3.47738,
+     "lift": null,
+     "drops": 0,
+     "mJ_per_beat": 20.9711,
+     "share": {
+      "pivot": 0.081,
+      "entry": 0.034,
+      "exit": 0.064,
+      "jewel": 0.004,
+      "wire": 0.063,
+      "train": 0.063,
+      "impact": 0.687
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      208.56,
+      214.16,
+      218.36,
+      221.39,
+      224.1,
+      226.3,
+      228.15,
+      229.76,
+      231.1,
+      232.28,
+      233.39,
+      234.43,
+      234.85,
+      235.23,
+      235.56,
+      235.88,
+      236.17,
+      236.46,
+      236.71,
+      236.95,
+      237.17,
+      237.39,
+      237.58,
+      237.76,
+      237.92,
+      238.09,
+      238.23
+     ]
+    },
+    {
+     "value": 0.5,
+     "amplitude": 167.158,
+     "beats_per_hour": 3640.96,
+     "rate": 983.135,
+     "beat_error_ms": 6.10858,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 10.3474,
+     "share": {
+      "pivot": 0.115,
+      "entry": 0.081,
+      "exit": 0.112,
+      "jewel": 0.008,
+      "wire": 0.062,
+      "train": 0.064,
+      "impact": 0.569
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      195.68,
+      190.64,
+      186.42,
+      182.91,
+      179.87,
+      177.48,
+      175.51,
+      173.9,
+      172.51,
+      171.43,
+      170.55,
+      169.83,
+      169.25,
+      168.75,
+      168.36,
+      168.05,
+      167.79,
+      167.57,
+      167.4,
+      167.27
+     ]
+    },
+    {
+     "value": 0.25,
+     "amplitude": 110.591,
+     "beats_per_hour": 3645.97,
+     "rate": 1103.27,
+     "beat_error_ms": 8.25691,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 5.13475,
+     "share": {
+      "pivot": 0.153,
+      "entry": 0.123,
+      "exit": 0.143,
+      "jewel": 0.012,
+      "wire": 0.055,
+      "train": 0.063,
+      "impact": 0.456
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      188.36,
+      176.77,
+      166.57,
+      157.6,
+      149.45,
+      142.86,
+      137.26,
+      132.51,
+      128.32,
+      125,
+      122.24,
+      119.96,
+      118.02,
+      116.51,
+      115.27,
+      114.28,
+      113.44,
+      112.79,
+      112.27,
+      111.86,
+      111.5,
+      111.24,
+      111.02,
+      110.85,
+      110.7
+     ]
+    }
+   ]
+  },
+  "beat": {
+   "name": "spring set out of beat, deg",
+   "rows": [
+    {
+     "value": 10,
+     "amplitude": 151.03,
+     "beats_per_hour": 3635.41,
+     "rate": 849.775,
+     "beat_error_ms": 35.2728,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.203,
+      "train": 0.063,
+      "impact": 0.413
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      160.54,
+      153.03,
+      151.44,
+      151.11,
+      151.05,
+      151.03
+     ]
+    },
+    {
+     "value": 30,
+     "amplitude": 151.507,
+     "beats_per_hour": 3635.07,
+     "rate": 841.769,
+     "beat_error_ms": 119.821,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.147,
+      "exit": 0.144,
+      "jewel": 0.017,
+      "wire": 0.202,
+      "train": 0.063,
+      "impact": 0.407
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      155.98,
+      152.44,
+      151.7,
+      151.54,
+      151.51
+     ]
+    },
+    {
+     "value": 45,
+     "amplitude": 152.128,
+     "beats_per_hour": 3634.44,
+     "rate": 826.573,
+     "beat_error_ms": 184.051,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.149,
+      "exit": 0.147,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.399
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      153.06,
+      152.32,
+      152.17,
+      152.13
+     ]
+    },
+    {
+     "value": 60,
+     "amplitude": 153.271,
+     "beats_per_hour": 3633.3,
+     "rate": 799.099,
+     "beat_error_ms": 249.034,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.151,
+      "exit": 0.152,
+      "jewel": 0.018,
+      "wire": 0.207,
+      "train": 0.063,
+      "impact": 0.389
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      150.84,
+      152.77,
+      153.17,
+      153.25,
+      153.27
+     ]
+    },
+    {
+     "value": 75,
+     "amplitude": 154.356,
+     "beats_per_hour": 3631.58,
+     "rate": 757.9,
+     "beat_error_ms": 316.414,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.16,
+      "exit": 0.158,
+      "jewel": 0.018,
+      "wire": 0.21,
+      "train": 0.062,
+      "impact": 0.371
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      148.9,
+      153.24,
+      154.13,
+      154.31,
+      154.35
+     ]
+    },
+    {
+     "value": 90,
+     "amplitude": 155.61,
+     "beats_per_hour": 3628.82,
+     "rate": 691.677,
+     "beat_error_ms": 387.098,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.166,
+      "exit": 0.162,
+      "jewel": 0.018,
+      "wire": 0.213,
+      "train": 0.062,
+      "impact": 0.358
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      147.83,
+      154.03,
+      155.28,
+      155.54,
+      155.6,
+      155.61
+     ]
+    }
+   ]
+  },
+  "stones": {
+   "name": "both stones too short, mm",
+   "rows": [
+    {
+     "value": 0.4,
+     "amplitude": 156.984,
+     "beats_per_hour": 3636.81,
+     "rate": 883.444,
+     "beat_error_ms": 6.59255,
+     "lift": 41.8333,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.143,
+      "exit": 0.127,
+      "jewel": 0.016,
+      "wire": 0.22,
+      "train": 0.06,
+      "impact": 0.415
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      167.73,
+      159.28,
+      157.43,
+      157.04,
+      156.99,
+      156.99
+     ]
+    },
+    {
+     "value": 0.8,
+     "amplitude": 162.029,
+     "beats_per_hour": 3637.99,
+     "rate": 911.721,
+     "beat_error_ms": 6.35772,
+     "lift": 39.7058,
+     "drops": 20,
+     "mJ_per_beat": 51.2046,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.139,
+      "exit": 0.117,
+      "jewel": 0.017,
+      "wire": 0.236,
+      "train": 0.059,
+      "impact": 0.419
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      171.72,
+      164.12,
+      162.47,
+      162.12,
+      162.05,
+      162.03
+     ]
+    },
+    {
+     "value": 1,
+     "amplitude": 165.375,
+     "beats_per_hour": 3638.45,
+     "rate": 922.698,
+     "beat_error_ms": 6.27035,
+     "lift": 38.6543,
+     "drops": 20,
+     "mJ_per_beat": 51.9644,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.135,
+      "exit": 0.111,
+      "jewel": 0.018,
+      "wire": 0.242,
+      "train": 0.058,
+      "impact": 0.419
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.75,
+      167.17,
+      165.75,
+      165.45,
+      165.39,
+      165.38
+     ]
+    },
+    {
+     "value": 1.2,
+     "amplitude": 88.7519,
+     "beats_per_hour": 3652.73,
+     "rate": 1265.63,
+     "beat_error_ms": 6.24762,
+     "lift": 37.578,
+     "drops": 21,
+     "mJ_per_beat": 53.925,
+     "share": {
+      "pivot": 0.012,
+      "entry": 0.206,
+      "exit": 0.181,
+      "jewel": 0.038,
+      "wire": 0.068,
+      "train": 0.062,
+      "impact": 0.428
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      111.62,
+      90.45,
+      88.83,
+      88.75,
+      88.75
+     ]
+    },
+    {
+     "value": 1.4,
+     "stopped": "no_lock",
+     "hist": [
+      80.79,
+      0
+     ]
+    }
+   ]
+  },
+  "wheel": {
+   "name": "wheel too small, mm on the radius",
+   "rows": [
+    {
+     "value": 0.4,
+     "amplitude": 157.796,
+     "beats_per_hour": 3636.86,
+     "rate": 884.641,
+     "beat_error_ms": 6.60553,
+     "lift": 41.6534,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.135,
+      "exit": 0.125,
+      "jewel": 0.017,
+      "wire": 0.223,
+      "train": 0.061,
+      "impact": 0.421
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      168.07,
+      159.94,
+      158.25,
+      157.89,
+      157.81,
+      157.8
+     ]
+    },
+    {
+     "value": 0.8,
+     "amplitude": 163.892,
+     "beats_per_hour": 3638.07,
+     "rate": 913.584,
+     "beat_error_ms": 6.43375,
+     "lift": 39.3644,
+     "drops": 20,
+     "mJ_per_beat": 51.2196,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.137,
+      "exit": 0.113,
+      "jewel": 0.017,
+      "wire": 0.241,
+      "train": 0.058,
+      "impact": 0.421
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      172.56,
+      165.74,
+      164.28,
+      163.97,
+      163.91,
+      163.89
+     ]
+    },
+    {
+     "value": 1,
+     "amplitude": 143.964,
+     "beats_per_hour": 3640.37,
+     "rate": 968.985,
+     "beat_error_ms": 8.61188,
+     "lift": 38.2018,
+     "drops": 21,
+     "mJ_per_beat": 53.8729,
+     "share": {
+      "pivot": 0.019,
+      "entry": 0.158,
+      "exit": 0.134,
+      "jewel": 0.024,
+      "wire": 0.178,
+      "train": 0.058,
+      "impact": 0.429
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      156.17,
+      146.1,
+      144.38,
+      144.05,
+      143.98,
+      143.97
+     ]
+    },
+    {
+     "value": 1.2,
+     "amplitude": 69.4884,
+     "beats_per_hour": 3664.85,
+     "rate": 1556.47,
+     "beat_error_ms": 6.91506,
+     "lift": 37.1219,
+     "drops": 20,
+     "mJ_per_beat": 51.3205,
+     "share": {
+      "pivot": 0.01,
+      "entry": 0.235,
+      "exit": 0.208,
+      "jewel": 0.052,
+      "wire": 0.044,
+      "train": 0.064,
+      "impact": 0.388
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      99.86,
+      75.71,
+      70.74,
+      69.72,
+      69.53,
+      69.5
+     ]
+    },
+    {
+     "value": 1.4,
+     "stopped": "no_lock",
+     "hist": [
+      60.01,
+      0
+     ]
+    }
+   ]
+  },
+  "draw": {
+   "name": "locking faces turned the wrong way, deg of draw lost",
+   "rows": [
+    {
+     "value": 2,
+     "amplitude": 153.641,
+     "beats_per_hour": 3635.94,
+     "rate": 862.581,
+     "beat_error_ms": 6.72764,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.144,
+      "exit": 0.137,
+      "jewel": 0.016,
+      "wire": 0.21,
+      "train": 0.062,
+      "impact": 0.412
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      165.11,
+      156.05,
+      154.13,
+      153.74,
+      153.66,
+      153.64
+     ]
+    },
+    {
+     "value": 4,
+     "amplitude": 156.772,
+     "beats_per_hour": 3636.49,
+     "rate": 875.779,
+     "beat_error_ms": 7.62795,
+     "lift": 43.7518,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.14,
+      "exit": 0.133,
+      "jewel": 0.015,
+      "wire": 0.219,
+      "train": 0.061,
+      "impact": 0.413
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      167.1,
+      158.87,
+      157.19,
+      156.86,
+      156.79,
+      156.77
+     ]
+    },
+    {
+     "value": 6,
+     "amplitude": 159.057,
+     "beats_per_hour": 3636.82,
+     "rate": 883.625,
+     "beat_error_ms": 6.53572,
+     "lift": 43.9983,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.137,
+      "exit": 0.13,
+      "jewel": 0.015,
+      "wire": 0.226,
+      "train": 0.061,
+      "impact": 0.412
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      169.22,
+      161.21,
+      159.51,
+      159.15,
+      159.07,
+      159.06
+     ]
+    },
+    {
+     "value": 8,
+     "amplitude": 162.917,
+     "beats_per_hour": 3637.25,
+     "rate": 894.004,
+     "beat_error_ms": 8.29343,
+     "lift": 43.5235,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.132,
+      "exit": 0.126,
+      "jewel": 0.014,
+      "wire": 0.237,
+      "train": 0.059,
+      "impact": 0.412
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      171.75,
+      164.73,
+      163.28,
+      162.99,
+      162.93,
+      162.92
+     ]
+    },
+    {
+     "value": 10,
+     "amplitude": 165.571,
+     "beats_per_hour": 3637.5,
+     "rate": 899.997,
+     "beat_error_ms": 7.62524,
+     "lift": 43.6632,
+     "drops": 20,
+     "mJ_per_beat": 51.3377,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.13,
+      "exit": 0.124,
+      "jewel": 0.014,
+      "wire": 0.245,
+      "train": 0.059,
+      "impact": 0.41
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.8,
+      167.27,
+      165.92,
+      165.64,
+      165.58,
+      165.57
+     ]
+    },
+    {
+     "value": 12,
+     "amplitude": 168.76,
+     "beats_per_hour": 3637.76,
+     "rate": 906.199,
+     "beat_error_ms": 5.93257,
+     "lift": 43.6173,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.128,
+      "exit": 0.119,
+      "jewel": 0.013,
+      "wire": 0.252,
+      "train": 0.058,
+      "impact": 0.408
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      176.04,
+      170.22,
+      169.05,
+      168.82,
+      168.77
+     ]
+    },
+    {
+     "value": 14,
+     "amplitude": 171.221,
+     "beats_per_hour": 3637.97,
+     "rate": 911.393,
+     "beat_error_ms": 5.00877,
+     "lift": 43.7084,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.126,
+      "exit": 0.117,
+      "jewel": 0.013,
+      "wire": 0.26,
+      "train": 0.057,
+      "impact": 0.405
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      178.07,
+      172.63,
+      171.5,
+      171.28,
+      171.23
+     ]
+    }
+   ]
+  },
+  "size": {
+   "name": "every error at once against the lock of the exit stone, mm",
+   "rows": [
+    {
+     "value": 0.2,
+     "amplitude": 158.351,
+     "beats_per_hour": 3637.5,
+     "rate": 899.944,
+     "beat_error_ms": 6.57507,
+     "lift": 40.298,
+     "drops": 20,
+     "mJ_per_beat": 51.3073,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.141,
+      "exit": 0.12,
+      "jewel": 0.017,
+      "wire": 0.225,
+      "train": 0.059,
+      "impact": 0.423
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      168.62,
+      160.53,
+      158.8,
+      158.43,
+      158.36,
+      158.35
+     ]
+    },
+    {
+     "value": 0.25,
+     "amplitude": 160.106,
+     "beats_per_hour": 3637.93,
+     "rate": 910.316,
+     "beat_error_ms": 6.5305,
+     "lift": 39.3966,
+     "drops": 20,
+     "mJ_per_beat": 51.2103,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.137,
+      "exit": 0.117,
+      "jewel": 0.017,
+      "wire": 0.23,
+      "train": 0.059,
+      "impact": 0.427
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      169.88,
+      162.2,
+      160.54,
+      160.2,
+      160.12,
+      160.11
+     ]
+    },
+    {
+     "value": 0.3,
+     "amplitude": 161.483,
+     "beats_per_hour": 3638.37,
+     "rate": 920.804,
+     "beat_error_ms": 6.48351,
+     "lift": 38.5035,
+     "drops": 20,
+     "mJ_per_beat": 51.8247,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.135,
+      "exit": 0.114,
+      "jewel": 0.018,
+      "wire": 0.232,
+      "train": 0.058,
+      "impact": 0.427
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      171.02,
+      163.53,
+      161.91,
+      161.57,
+      161.5,
+      161.49
+     ]
+    },
+    {
+     "value": 0.35,
+     "amplitude": 137.755,
+     "beats_per_hour": 3640.94,
+     "rate": 982.616,
+     "beat_error_ms": 9.13733,
+     "lift": 37.5755,
+     "drops": 21,
+     "mJ_per_beat": 53.8838,
+     "share": {
+      "pivot": 0.018,
+      "entry": 0.157,
+      "exit": 0.141,
+      "jewel": 0.025,
+      "wire": 0.163,
+      "train": 0.058,
+      "impact": 0.437
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      151.77,
+      140.08,
+      138.22,
+      137.85,
+      137.77,
+      137.76
+     ]
+    },
+    {
+     "value": 0.4,
+     "amplitude": 62.769,
+     "beats_per_hour": 3664.99,
+     "rate": 1559.87,
+     "beat_error_ms": 6.202,
+     "lift": 36.7396,
+     "drops": 20,
+     "mJ_per_beat": 51.2829,
+     "share": {
+      "pivot": 0.009,
+      "entry": 0.235,
+      "exit": 0.212,
+      "jewel": 0.053,
+      "wire": 0.036,
+      "train": 0.064,
+      "impact": 0.395
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      98,
+      70.78,
+      64.16,
+      63.06,
+      62.83,
+      62.78
+     ]
+    },
+    {
+     "value": 0.5,
+     "stopped": "no_lock",
+     "hist": [
+      0
+     ]
+    }
+   ]
+  },
+  "run": {
+   "name": "every error at once against the run to the banking, mm",
+   "rows": [
+    {
+     "value": 0.2,
+     "amplitude": 144.565,
+     "beats_per_hour": 3633.4,
+     "rate": 801.607,
+     "beat_error_ms": 5.31822,
+     "lift": 46.9037,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.02,
+      "entry": 0.162,
+      "exit": 0.154,
+      "jewel": 0.018,
+      "wire": 0.185,
+      "train": 0.063,
+      "impact": 0.4
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      158.21,
+      147.42,
+      145.15,
+      144.68,
+      144.59,
+      144.57
+     ]
+    },
+    {
+     "value": 0.25,
+     "stopped": "stopped",
+     "hist": [
+      0
+     ]
+    }
+   ]
+  },
+  "knock": {
+   "name": "knock sideways, times gravity for 5 ms",
+   "rows": [
+    {
+     "value": 1,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    },
+    {
+     "value": 2,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    },
+    {
+     "value": 4,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    },
+    {
+     "value": 8,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    },
+    {
+     "value": 16,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    },
+    {
+     "value": 32,
+     "amplitude": 150.945,
+     "beats_per_hour": 3635.39,
+     "rate": 849.267,
+     "beat_error_ms": 6.82774,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.1569,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.15,
+      "exit": 0.14,
+      "jewel": 0.017,
+      "wire": 0.204,
+      "train": 0.063,
+      "impact": 0.416
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      163.1,
+      153.5,
+      151.47,
+      151.05,
+      150.97,
+      150.95,
+      150.95
+     ]
+    }
+   ]
+  },
+  "push": {
+   "name": "first push by hand, deg",
+   "rows": [
+    {
+     "value": 90,
+     "amplitude": 150.944,
+     "beats_per_hour": 3635.39,
+     "rate": 849.256,
+     "beat_error_ms": 6.82784,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.202,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      140.93,
+      148.99,
+      150.54,
+      150.86,
+      150.93,
+      150.94
+     ]
+    },
+    {
+     "value": 60,
+     "amplitude": 150.944,
+     "beats_per_hour": 3635.39,
+     "rate": 849.254,
+     "beat_error_ms": 6.82786,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.202,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      137.58,
+      148.39,
+      150.42,
+      150.84,
+      150.92,
+      150.94
+     ]
+    },
+    {
+     "value": 45,
+     "amplitude": 150.944,
+     "beats_per_hour": 3635.39,
+     "rate": 849.254,
+     "beat_error_ms": 6.82786,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.021,
+      "entry": 0.146,
+      "exit": 0.139,
+      "jewel": 0.017,
+      "wire": 0.201,
+      "train": 0.063,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      136.48,
+      148.19,
+      150.38,
+      150.83,
+      150.92,
+      150.94
+     ]
+    },
+    {
+     "value": 35,
+     "stopped": "stopped",
+     "hist": [
+      0
+     ]
+    }
+   ]
+  },
+  "cord": {
+   "name": "stretchy cord, weight not felt by the wheel as mass",
+   "rows": [
+    {
+     "value": 0,
+     "amplitude": 162.685,
+     "beats_per_hour": 3636.19,
+     "rate": 868.621,
+     "beat_error_ms": 6.43153,
+     "lift": 44,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.207,
+      "exit": 0.215,
+      "jewel": 0.018,
+      "wire": 0.236,
+      "train": 0.063,
+      "impact": 0.241
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.51,
+      165.43,
+      163.37,
+      162.85,
+      162.72,
+      162.69
+     ]
+    }
+   ]
+  },
+  "watchdraw": {
+   "name": "the watch's own draw (9.5 and 5.4 deg less than here), printed wrong for",
+   "rows": [
+    {
+     "value": "lock_entry",
+     "amplitude": 169.889,
+     "beats_per_hour": 3638.69,
+     "rate": 928.551,
+     "beat_error_ms": 9.73803,
+     "lift": 39.6602,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.119,
+      "exit": 0.107,
+      "jewel": 0.015,
+      "wire": 0.256,
+      "train": 0.058,
+      "impact": 0.424
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      176.71,
+      171.21,
+      170.14,
+      169.94,
+      169.9
+     ]
+    },
+    {
+     "value": "drop_entry",
+     "amplitude": 169.171,
+     "beats_per_hour": 3638.04,
+     "rate": 913.055,
+     "beat_error_ms": 6.34597,
+     "lift": 42.0147,
+     "drops": 20,
+     "mJ_per_beat": 51.2652,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.13,
+      "exit": 0.118,
+      "jewel": 0.015,
+      "wire": 0.257,
+      "train": 0.058,
+      "impact": 0.407
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      177.05,
+      170.79,
+      169.5,
+      169.24,
+      169.18,
+      169.17
+     ]
+    },
+    {
+     "value": "run_exit",
+     "amplitude": 159.077,
+     "beats_per_hour": 3635.71,
+     "rate": 856.969,
+     "beat_error_ms": 4.88589,
+     "lift": 46.8951,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.147,
+      "exit": 0.136,
+      "jewel": 0.015,
+      "wire": 0.225,
+      "train": 0.06,
+      "impact": 0.397
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      168.87,
+      161.1,
+      159.48,
+      159.16,
+      159.09,
+      159.08
+     ]
+    },
+    {
+     "value": "safe_entry",
+     "amplitude": 167.515,
+     "beats_per_hour": 3638.26,
+     "rate": 918.325,
+     "beat_error_ms": 9.39282,
+     "lift": 41.2043,
+     "drops": 20,
+     "mJ_per_beat": 51.5994,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.125,
+      "exit": 0.117,
+      "jewel": 0.015,
+      "wire": 0.25,
+      "train": 0.058,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      175.65,
+      169.19,
+      167.85,
+      167.58,
+      167.53,
+      167.52
+     ]
+    },
+    {
+     "value": "lock_exit",
+     "amplitude": 165.548,
+     "beats_per_hour": 3638.64,
+     "rate": 927.367,
+     "beat_error_ms": 8.56389,
+     "lift": 39.7152,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.12,
+      "exit": 0.112,
+      "jewel": 0.015,
+      "wire": 0.243,
+      "train": 0.058,
+      "impact": 0.43
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.39,
+      167.07,
+      165.83,
+      165.6,
+      165.56
+     ]
+    },
+    {
+     "value": "drop_exit",
+     "amplitude": 167.706,
+     "beats_per_hour": 3637.55,
+     "rate": 901.089,
+     "beat_error_ms": 9.13891,
+     "lift": 42.7045,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.129,
+      "exit": 0.118,
+      "jewel": 0.015,
+      "wire": 0.249,
+      "train": 0.058,
+      "impact": 0.408
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      175.19,
+      169.19,
+      167.99,
+      167.76,
+      167.71
+     ]
+    },
+    {
+     "value": "run_entry",
+     "amplitude": 163.234,
+     "beats_per_hour": 3636.46,
+     "rate": 875.062,
+     "beat_error_ms": 13.5232,
+     "lift": 45.2968,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.133,
+      "exit": 0.133,
+      "jewel": 0.014,
+      "wire": 0.244,
+      "train": 0.06,
+      "impact": 0.411
+     },
+     "nudges": 0,
+     "settled": false,
+     "hist": [
+      170.2,
+      163.37,
+      170.14,
+      163.36,
+      168.95,
+      163.11,
+      168.41,
+      85.61,
+      167.42,
+      188.21,
+      166.98,
+      186.26,
+      166.2,
+      182.72,
+      165.86,
+      181.13,
+      165.23,
+      178.26,
+      164.96,
+      176.98,
+      164.7,
+      174.67,
+      164.25,
+      173.64,
+      164.04,
+      171.78,
+      163.68,
+      170.96,
+      163.52,
+      169.55
+     ]
+    },
+    {
+     "value": "safe_exit",
+     "amplitude": 170.454,
+     "beats_per_hour": 3638.61,
+     "rate": 926.696,
+     "beat_error_ms": 8.97317,
+     "lift": 39.7638,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.121,
+      "exit": 0.104,
+      "jewel": 0.014,
+      "wire": 0.258,
+      "train": 0.058,
+      "impact": 0.424
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      176.88,
+      171.53,
+      170.63,
+      170.49,
+      170.46
+     ]
+    },
+    {
+     "value": "guard_free",
+     "amplitude": 163.987,
+     "beats_per_hour": 3637.3,
+     "rate": 895.318,
+     "beat_error_ms": 7.234,
+     "lift": 42.671,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.129,
+      "exit": 0.124,
+      "jewel": 0.014,
+      "wire": 0.241,
+      "train": 0.059,
+      "impact": 0.414
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      172.58,
+      165.76,
+      164.35,
+      164.06,
+      164,
+      163.99
+     ]
+    },
+    {
+     "value": "notch_room",
+     "amplitude": 165.213,
+     "beats_per_hour": 3637,
+     "rate": 887.992,
+     "beat_error_ms": 7.78463,
+     "lift": 44.7261,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.139,
+      "exit": 0.131,
+      "jewel": 0.016,
+      "wire": 0.244,
+      "train": 0.06,
+      "impact": 0.391
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.52,
+      166.93,
+      165.56,
+      165.28,
+      165.23,
+      165.22
+     ]
+    },
+    {
+     "value": "pin_past_mouth",
+     "amplitude": 163.273,
+     "beats_per_hour": 3636.55,
+     "rate": 877.128,
+     "beat_error_ms": 6.34998,
+     "lift": 46.8094,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.022,
+      "entry": 0.146,
+      "exit": 0.136,
+      "jewel": 0.018,
+      "wire": 0.238,
+      "train": 0.06,
+      "impact": 0.383
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      172.33,
+      165.05,
+      163.64,
+      163.35,
+      163.29,
+      163.28
+     ]
+    },
+    {
+     "value": "horn_air",
+     "amplitude": 166.604,
+     "beats_per_hour": 3637.28,
+     "rate": 894.687,
+     "beat_error_ms": 7.0109,
+     "lift": 43.2744,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.135,
+      "exit": 0.126,
+      "jewel": 0.015,
+      "wire": 0.248,
+      "train": 0.059,
+      "impact": 0.398
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      174.5,
+      168.22,
+      166.93,
+      166.67,
+      166.62,
+      166.61
+     ]
+    },
+    {
+     "value": "guard_before_horn",
+     "amplitude": 164.871,
+     "beats_per_hour": 3637.05,
+     "rate": 889.297,
+     "beat_error_ms": 7.70579,
+     "lift": 44.0752,
+     "drops": 20,
+     "mJ_per_beat": 51.3475,
+     "share": {
+      "pivot": 0.023,
+      "entry": 0.137,
+      "exit": 0.129,
+      "jewel": 0.016,
+      "wire": 0.243,
+      "train": 0.06,
+      "impact": 0.396
+     },
+     "nudges": 0,
+     "settled": true,
+     "hist": [
+      173.2,
+      166.58,
+      165.22,
+      164.94,
+      164.88,
+      164.87
+     ]
+    }
+   ]
+  }
+ }
+}

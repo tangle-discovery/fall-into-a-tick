@@ -1,0 +1,200 @@
+{
+ "balance_wheel": [
+  {
+   "q": "does",
+   "say": "The screws on my rim run 35 kilometres a day and never get anywhere.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, rim_path_km_a_day"
+  },
+  {
+   "q": "does",
+   "say": "The watch touches me for less than five hundredths of the time. The rest I swing alone.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, touch_share; R.I.O. part 1 says 4 to 6 percent"
+  },
+  {
+   "q": "shape",
+   "say": "Lying down, I lose almost nine times more to the air than to my own pivots.",
+   "tag": "calculated",
+   "src": "build/run_efficiency.json, balance_air and balance_pivots"
+  },
+  {
+   "q": "learned",
+   "say": "Our first drawing of me would have gained four hours a day. A factory sheet of 1981 corrected my rim.",
+   "tag": "calculated",
+   "src": "faults.md, F01"
+  },
+  {
+   "q": "made",
+   "say": "For a century my kind was cut open and made of two metals, against heat. The spring does that now.",
+   "tag": "published",
+   "src": "Guillaume, Nobel lecture 1920, p. 469"
+  }
+ ],
+ "mean_time_screw_1": [
+  {
+   "q": "does",
+   "say": "Turn me and my partner out by one turn, and the watch loses 33 seconds a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, mean_time_pair_one_turn_s"
+  }
+ ],
+ "mean_time_screw_2": [
+  {
+   "q": "fails",
+   "say": "Never turn me alone. A quarter turn without my partner, and the watch keeps a different time each way up.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, quarter_turn_one_screw_ug_cm"
+  }
+ ],
+ "mean_time_screw_3": [
+  {
+   "q": "shape",
+   "say": "We are three pairs because the wheel has three arms, and no arm may be the heavy one.",
+   "tag": "guess",
+   "src": "crew/parts/balance.py; the reason is ours"
+  }
+ ],
+ "timing_screw_1": [
+  {
+   "q": "learned",
+   "say": "At 220 degrees of swing, a heavy spot on me does nothing to the time. Phillips tested that in 1866.",
+   "tag": "published",
+   "src": "Phillips, Annales des Mines, series 6, vol. 9, 1866, p. 331"
+  },
+  {
+   "q": "does",
+   "say": "Eighteen of us cost about 4 degrees of swing. The watch you see running is computed without us.",
+   "tag": "calculated",
+   "src": "analysis/air/screws.md"
+  }
+ ],
+ "timing_screw_2": [
+  {
+   "q": "learned",
+   "say": "Swing very wide, as some English chronometers did, and the poising rule turns round. Phillips printed it in 1866.",
+   "tag": "published",
+   "src": "Phillips, Annales des Mines, series 6, vol. 9, 1866, p. 321"
+  }
+ ],
+ "timing_screw_3": [
+  {
+   "q": "fails",
+   "say": "A badly poised watch can look perfect. Test it hanging at 220 degrees and it passes, then fails in the pocket.",
+   "tag": "published",
+   "src": "Phillips, Annales des Mines, series 6, vol. 9, 1866, p. 332"
+  }
+ ],
+ "timing_screw_4": [
+  {
+   "q": "does",
+   "say": "I weigh two milligrams. Lose me, and the watch gains ten minutes a day, even lying flat.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, timing_screw_mg and one_screw_out_lying_s"
+  }
+ ],
+ "timing_screw_5": [
+  {
+   "q": "learned",
+   "say": "May you file me by watching the rate while I run? Jendritzki says yes. Rolex says avoid it.",
+   "tag": "published",
+   "src": "Jendritzki 2011; Rolex, WO 2014/001341"
+  }
+ ],
+ "timing_screw_6": [
+  {
+   "q": "learned",
+   "say": "One of the five chronometers in Phillips's test missed his law by far. We found nobody who explains it.",
+   "tag": "calculated",
+   "src": "Phillips, Annales des Mines, series 6, vol. 9, 1866, p. 331; build/frontier_runs.json, job phillips"
+  }
+ ],
+ "timing_washer": [
+  {
+   "q": "does",
+   "say": "Two of us weigh a seventh of a milligram together, and slow the watch by 41 seconds a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, washer_pair_s"
+  }
+ ],
+ "balance_staff": [
+  {
+   "q": "fails",
+   "say": "Fall from one metre, and the fifth of a gram I carry presses on me like a whole kilogram.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, staff_force_in_a_fall_g; Incabloc gives 5000 g"
+  },
+  {
+   "q": "does",
+   "say": "Lying down, I dance on a spot 0.024 millimetres wide. Ten years, at our middle guess, widen it to 0.054.",
+   "tag": "calculated",
+   "src": "analysis/wear/README.md"
+  },
+  {
+   "q": "fails",
+   "say": "When my oil dries, my tip cuts the ruby under it \"like having a small drill bit\", says one repairer.",
+   "tag": "published",
+   "src": "Omega Forums, Basic watchmaking tips: spotting wear"
+  },
+  {
+   "q": "shape",
+   "say": "My ends are 0.11 millimetres thick. Thicker would be safer, and every hanging hour would cost more.",
+   "tag": "calculated",
+   "src": "build/params.json, pivot_diameter; analysis/wear/README.md"
+  }
+ ],
+ "roller_table": [
+  {
+   "q": "shape",
+   "say": "I am two rollers in one: a big one to be pushed, a small one for safety. That took until about 1850.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 3, A short history"
+  },
+  {
+   "q": "does",
+   "say": "My small roller has one hollow. Only there may the guard pin cross, and only while the jewel is in the fork.",
+   "tag": "published",
+   "src": "R.I.O., The Swiss lever escapement, part 1"
+  }
+ ],
+ "impulse_jewel": [
+  {
+   "q": "does",
+   "say": "First I push the lever, then the lever pushes me. All of it takes nine thousandths of a second.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, first_noise_to_landing_ms"
+  },
+  {
+   "q": "learned",
+   "say": "My touch is soft and comes first. The timing machine reads the rate from me, not from the loud noise after.",
+   "tag": "published",
+   "src": "Witschi, Prüfung von mechanischen Uhren, 2025"
+  },
+  {
+   "q": "fails",
+   "say": "Past 340 degrees of swing I come right round and strike the fork on its back.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job knock"
+  },
+  {
+   "q": "learned",
+   "say": "ETA gives my visit to the fork 44 degrees, but not where it ends. That moves the reading by 25.",
+   "tag": "calculated",
+   "src": "build/frontier_runs.json, job tick"
+  }
+ ],
+ "impulse_shellac": [
+  {
+   "q": "does",
+   "say": "I hold a jewel of less than half a milligram that is pushed 432,000 times a day.",
+   "tag": "calculated",
+   "src": "crew/voice/sums.json, jewel_mg and beats_a_day"
+  },
+  {
+   "q": "fails",
+   "say": "When I give up, the jewel drops right through its hole. One repairer had several like that.",
+   "tag": "published",
+   "src": "NAWCC forum, Time to shellac some roller jewels"
+  }
+ ]
+}

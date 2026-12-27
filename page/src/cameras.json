@@ -1,0 +1,103 @@
+{
+ "about": "Agreed cameras, all lengths in mm. `stone` is the bottom of the fall: the eye lies on the locking face of the entry stone while a tooth comes down on it. `open` is the first picture. `bottom` is the earlier place on the impulse face, kept for the lift. fov: the long side of the picture, degrees.",
+ "formula": "eye = lock + (letoff - lock) u + n h, z = z_escape + w thickness/2; aim = (z cos yaw - t sin yaw) cos pitch + n sin pitch",
+ "why": "From the impulse face the balance staff lies straight down through the stone, because impulse faces look at the wheel. So the coils cannot stand in this sky (render/sky.py: spring 0 %, rim 22 %, open sky 15 % of the upper half). The rim can: it passes 0.4 mm away and rises over the edge of the ruby like a planet's ring, with the lamp in the gap under it. No part is cut or hidden.",
+ "bottom": {
+  "landscape": {
+   "u": 0.97,
+   "w": -0.95,
+   "h": 0.07,
+   "yaw": 30,
+   "pitch": 0,
+   "fov": 95
+  },
+  "portrait": {
+   "u": 0.99,
+   "w": -0.95,
+   "h": 0.085,
+   "yaw": 33,
+   "pitch": -2,
+   "fov": 104
+  },
+  "near_mm": 0.002,
+  "best_instant_ms_after_the_jewel_meets_the_notch": 3.4
+ },
+ "stone": {
+  "face": "locking",
+  "landscape": {
+   "face": "locking",
+   "u": 0.29,
+   "w": 1.02,
+   "h": 0.05,
+   "yaw": -43,
+   "pitch": 18,
+   "fov": 116
+  },
+  "portrait": {
+   "face": "locking",
+   "u": 0.29,
+   "w": 1.02,
+   "h": 0.07,
+   "yaw": -37,
+   "pitch": 18,
+   "fov": 116
+  },
+  "near_mm": 0.002,
+  "formula": "corner = stones.entry.locking_corner, deep = the other end of stones.entry.locking_face, both turned by the lever (phi); t = unit(deep - corner), n = normal_locking turned the same way, z out of the plate. eye = corner + (deep - corner) u + n h, z = z_escape + w thickness/2; aim = (-t cos yaw + z sin yaw) cos pitch + n sin pitch; up = n. yaw 0 looks along the ruby at the cliff, where the impulse face begins; minus yaw turns to the dial side, across the falling tooth to the opening in the plate.",
+  "what_happens": "From the engine (render/poses.mjs, landing): the tooth drops 0.81 ms before it lands, from 120 um over the ruby, comes down 60 um from the cliff at 0.23 m/s, bounces 8 um for 0.5 ms and rests at 64.5 um. Half a beat later the lever drags it back over the cliff.",
+  "why": "Behind the gap lies the main plate's own round opening under this stone, radius 0.8997 at (-7.619, -4.900) on ETA's drawing, where a watchmaker looks in at the lock. A lamp in the well of the stand shines through it: a bright band just over the ruby's horizon and a warm pool round it, so the tooth comes down dark in front of light and the gap closes to a hair. The eye lies at the balance side edge of the stone, 0.105 mm from the landing place: from there the whole hook of the tooth is seen, the spokes, the next tooth above it and the brass wheel behind. No part is cut or hidden.",
+  "state": "chosen from ray traced tests (render/landing.py)",
+  "light": {
+   "exposure": 3.2,
+   "about": "The picture was ray traced at 3.2 times the lamps of studio.js, plain sRGB. Lamps: well (the bright band in the gap), glow (the warm pool behind the tooth), coal (the same lamp from below the horizon, only the stone sees it), all three under the plate, seen through its opening. A light guide 2 mm long over the wheel (render/landing.py, guide) puts one edge of light on the following teeth. No real bench has that guide: it is staging."
+  }
+ },
+ "open": {
+  "landscape": {
+   "eye": [
+    -13,
+    -35,
+    16
+   ],
+   "target": [
+    -2.8,
+    -6.2,
+    0.2
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "fov": 25,
+   "side": "short"
+  },
+  "portrait": {
+   "eye": [
+    -10,
+    -26,
+    25
+   ],
+   "target": [
+    -3.4,
+    -6.2,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "fov": 29,
+   "side": "short"
+  },
+  "sharp_at": [
+   -4.29,
+   -10.11,
+   0.2
+  ],
+  "formula": "movement frame, mm, for the movement alone at the origin, bridge side +z. fov is the short side of the picture, degrees, at the distance |eye - target| written here. The page and render/open.py move the eye back to 250 mm on the same axis and narrow the lens so the picture at the target keeps its size.",
+  "why": "Low and close over the balance, which is nearest and large; the stripes run away under the lamp and the far bridges fall out of focus. On the phone the outline leaves the picture on every side.",
+  "state": "first guess, chosen from small ray traced tests"
+ }
+}

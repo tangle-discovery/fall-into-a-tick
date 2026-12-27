@@ -1,0 +1,17 @@
+{
+ "_about": "The 6497-1 hairspring as ETA draws it. src: measured. Source: ETA CT 6497-1 FDE 482160 10, 08.02.2016, page 1 (bridge side, regulator and stud in place) and page 16 (part 27, balance complete, every coil visible), vector paths. Read 2026-12-24. Same sheet, later issue: https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/",
+ "_error": "radii +/-0.02 mm, angles +/-1 deg, turns +/-0.05, height +/-0.01 mm, thickness +/-0.002 mm as drawn. It is an illustration of a spring at rest, not a spring under a microscope: thickness enters stiffness cubed, so 0.002 mm is 14 percent.",
+ "frame": "movement frame of CONTRIBUTING.md, seen from the bridge side, angles anticlockwise from +x (the crown), origin at the balance staff",
+ "winding": "radius grows anticlockwise from the collet outward, seen from the bridge side",
+ "collet_outside_radius_mm": 0.70,
+ "collet_note": "published: collet diameter 1.40, bore 0.68, height 0.60, 0.30 under the spring, 1981 Unitas sheet UT 6.1",
+ "inner_spiral": {"turns_collet_to_dogleg": 13.0, "pitch_mm": 0.232, "centre_line_radius_at_dogleg_mm": 3.73, "start_angle_deg": 90, "dogleg_from_angle_deg": 90, "dogleg_to_angle_deg": 97},
+ "outer_arc": {"kind": "flat dogleg out to a circle about the staff, no overcoil", "centre_line_radius_mm": 4.25},
+ "index_pins": {"angle_deg": 144, "radius_mm": 4.18},
+ "stud": {"angle_deg": 203.5, "radius_mm": 4.15},
+ "pins_to_stud_deg": 59.5,
+ "strip": {"height_mm": 0.20, "thickness_mm": 0.044},
+ "length_collet_to_pins_mm": 185.5,
+ "length_collet_to_stud_mm": 189.9,
+ "closure": "E 200 GPa, 0.20 x 0.044 mm, 185.5 mm gives 1.53e-6 N m/rad, which beats 2.5 Hz with 62 mg cm2. The 1981 sheet says 63, a 2022 thesis 55.6. The drawing was not tuned to either."
+}

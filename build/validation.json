@@ -1,0 +1,1688 @@
+{
+ "about": "node validation/compare_outside.mjs. src: computed, against files in validation/outside",
+ "made": "2026-12-24T04:52Z",
+ "commit": "981234e",
+ "not_committed": [
+  "build/geometry.json"
+ ],
+ "inputs": {
+  "build/params.json": "af00ae2596dd",
+  "build/geometry.json": "033013330061",
+  "engine/engine.js": "60a5a16f5fbf",
+  "engine/hairspring.js": "ad3584060e7d",
+  "engine/mainspring.js": "44ecb432fb0b",
+  "engine/positions.js": "cf0a6cab170c",
+  "engine/train.js": "00cae383a930"
+ },
+ "hits": 6,
+ "narrow_hits": 0,
+ "narrow_misses": 5,
+ "narrow_rule": "a test is narrow when every answer that would pass spans 20 percent of the middle of the measurement or less",
+ "misses": 7,
+ "not_fair": 15,
+ "model": {
+  "train_ratio": 4400,
+  "push_ms": 2.3969587956409466,
+  "landing_ms": 9.33228815634548,
+  "thickness_um": 45.02450252758662,
+  "torque_24h_Nmm": 16.060281345007038,
+  "run_hours": 51.75,
+  "rate_change_24h": -2.3498851421138056,
+  "spread": [
+   7.41381034561995,
+   10.124568335829899
+  ]
+ },
+ "tests": [
+  {
+   "id": "swing_lying",
+   "pm": "ours, for machine and pick-up",
+   "title": "Swing lying flat, fully wound",
+   "when": "dial up and dial down, half a turn down from full",
+   "unit": "deg",
+   "model": 300.2,
+   "measured": [
+    271,
+    316.5
+   ],
+   "error": 3,
+   "kind": "measured",
+   "origin": "No. The readings came in while friction and air were still being written, so the team had seen them, but no number was set to them.",
+   "off": 0,
+   "inside": true,
+   "split": true,
+   "door": 17.5,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "model_if_44_is_between_noises": 329.5,
+   "text": "Watches: W01 316.5, W02 275, W06 275, W08 271, W10 300, W11 300, W12 305, W13 280. The span takes in much of what a healthy watch can do, so it is just inside our rule for a narrow door. If 44 is the angle between the noises, our 329 is wider than any of the eight.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "swing_hanging",
+   "pm": "ours, as above",
+   "title": "Swing hanging, fully wound",
+   "when": "mean of four hanging positions, half a turn down from full",
+   "unit": "deg",
+   "model": 255.9,
+   "measured": [
+    207.5,
+    290
+   ],
+   "error": 3,
+   "kind": "measured",
+   "origin": "No, as above.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 35.6,
+   "narrow": false,
+   "verdict": "hit",
+   "model_if_44_is_between_noises": 278.6,
+   "text": "Watches: W01 281.8, W02 237.5, W06 207.5, W10 240, W11 235, W12 290, W13 255.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "lying_to_hanging",
+   "pm": "ours, as above",
+   "title": "Swing lost when stood on edge",
+   "when": "mean lying less mean hanging, fully wound",
+   "unit": "deg",
+   "model": 44.2,
+   "measured": [
+    15,
+    67.5
+   ],
+   "error": 3,
+   "kind": "measured",
+   "origin": "No, as above.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 141.8,
+   "narrow": false,
+   "verdict": "hit",
+   "model_if_44_is_between_noises": 50.9,
+   "text": "Watches: W01 34.8, W02 37.5, W06 67.5, W10 60, W11 65, W12 15, W13 25. Errors common to one machine cancel here, so this is a better test of the pivots than either swing alone.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "day_loss",
+   "pm": "ours, as above",
+   "title": "Swing lost in 24 hours",
+   "when": "mean lying, fully wound less 24 h",
+   "unit": "deg",
+   "model": 25.3,
+   "measured": [
+    10,
+    47.5
+   ],
+   "error": 3,
+   "kind": "measured",
+   "origin": "In part: the mainspring curve behind it is fitted to ETA's torque at half a turn. Nothing was set to these watches.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 151.3,
+   "narrow": false,
+   "verdict": "hit",
+   "model_if_44_is_between_noises": 27.8,
+   "text": "Watches: W01 47.5, W06 10. Only two, and the owner of W01 suspects its first reading is high. Hanging, W01 loses 45.5 and the model 25.3.",
+   "source": "Owners on watchrepairtalk.com, 2016 to 2025, topics 34934, 5200, 30705",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "thesis_swing",
+   "pm": "none that can be given, see below",
+   "title": "Swing of one new ETA watch, filmed",
+   "when": "dial down, fully wound, true swing on both sides",
+   "unit": "deg",
+   "model": 329.5,
+   "measured": 192,
+   "error": null,
+   "kind": "measured",
+   "origin": "No.",
+   "off": 137.5,
+   "inside": false,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "Taken as printed it is a miss by 137 degrees, and that is how we first counted it; but it was read from the angle between two arms of the balance in two pictures at rest, 24.71 degrees, and the balance has three equal arms, so swings of 192, 228, 252, 288, 312 fit the pictures alike (ours lies near one of them, which proves nothing: they are 25 to 35 apart). With everything the thesis measured put into the engine our swing goes to 328, not down to 192; that would take 53 percent of our torque. By the thesis's own run-down of the balance the lever would pass on 14 percent of its work at 192 and 33 at 312, and the books say 36 to 43 (validation/filmed_watch.mjs).",
+   "source": "B. Naperkoski, thesis, Virginia Tech, 2022, PDF p45 to p48",
+   "link": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content"
+  },
+  {
+   "id": "rate_spread",
+   "pm": "ours, 1 s/day a reading",
+   "title": "Rate, best to worst position",
+   "when": "six positions, fully wound; the model's range is every place on the rim where the poise error can sit",
+   "unit": "s/day",
+   "model": [
+    7.4,
+    10.1
+   ],
+   "measured": [
+    4.5,
+    19
+   ],
+   "error": 2,
+   "kind": "measured",
+   "seen": true,
+   "origin": "In part: the play at the index pins was changed from 0.030 to 0.011 mm, for a published rule (Kleinlein, 1920), after these readings had been seen. With 0.030 the model gave 12.7 to 16.8, a hit then. The poise error, 8 ug cm, is the middle of three watches weighed by Rolex.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 180.4,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "Watches: W01 4.5, W02 19, W06 10, W17 16, W18 11. After 24 h the watches give W01 8.6, W06 12, W17 16 and the model 10.1. W18 came down from 11 to 2 after poising in motion, so the size depends on the hand that poised it.",
+   "source": "watchrepairtalk.com topics 34934, 30705; omegaforums.net thread 75013",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "rate_drift",
+   "pm": "ours, 1 s/day a reading",
+   "title": "Rate change over the first day",
+   "when": "dial up, 24 h less fully wound",
+   "unit": "s/day",
+   "model": -2.3,
+   "measured": 9.3,
+   "error": 1.5,
+   "kind": "measured",
+   "seen": true,
+   "origin": "In part, through the play at the pins, as above: a hit would not have counted, and the miss stands. With 0.030 mm the change was -5.4. The mean rate is set by construction, its change is not.",
+   "off": 11.6,
+   "inside": false,
+   "split": false,
+   "door": 32.3,
+   "narrow": false,
+   "verdict": "miss",
+   "text": "The real watch gains as it runs down, the model loses. Mean of six positions: watch 6.9, model -2.4. It is one watch, its owner doubts the first reading, and how its spring is pinned is not known, so we cannot say why.",
+   "source": "watchrepairtalk.com topic 34934, watch W01, 25 and 26 January 2024",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "rate_lying",
+   "pm": "ours, 1 s/day",
+   "title": "Rate lying less rate standing",
+   "when": "mean of two lying positions less mean of four hanging ones, fully wound",
+   "unit": "s/day",
+   "model": 6.4,
+   "measured": [
+    -3.3,
+    0.5
+   ],
+   "error": 1,
+   "kind": "measured",
+   "seen": true,
+   "origin": "In part, through the play at the pins, as above: a hit would not have counted.",
+   "off": 5.9,
+   "inside": false,
+   "split": false,
+   "door": 414.3,
+   "narrow": false,
+   "verdict": "miss",
+   "text": "Watches: W01 0.5, W02 -3.3. The first run of this test, with 0.030 mm of play at the pins, gave 12.5, and that miss stays on record. A heavy spot on the rim cancels over four hanging positions, so what is left is the pins, the spring and the pivots.",
+   "source": "watchrepairtalk.com topic 34934, watches W01 and W02",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "free_quality",
+   "pm": "ours, 5 percent; the source gives only R2 0.9997",
+   "title": "How freely the bare balance turns",
+   "when": "no hairspring, no escapement, lying dial down, speed as in a swing of 270 degrees",
+   "unit": "Q",
+   "model": 349,
+   "measured": 331,
+   "error": 17,
+   "kind": "measured",
+   "seen": true,
+   "origin": "In part: the air round the balance was solved afresh because this test had missed (255 with a hand law). Nothing in it is set to the measured curve, and what was expected stands written before the run (analysis/air/README.md), but a hit would not have counted. The weight of the balance, 199 mg, comes from the same thesis, but from its scale and not from this run.",
+   "off": 18,
+   "inside": false,
+   "split": false,
+   "door": 10.3,
+   "narrow": true,
+   "verdict": "miss",
+   "text": "Q is how slowly a swing dies: 6.28 times the energy held over the energy lost in one swing. At 100 rad/s the real balance slows by 4.45 rad/s2 and ours by 4.69, at 20 by 1.21 and 0.98: the air is right when it turns fast, and something that does not fade with speed is too small in ours, most likely the rubbing at the pivots.",
+   "source": "B. Naperkoski, thesis, Virginia Tech, 2022, PDF p70 and p78, Table 6",
+   "link": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content"
+  },
+  {
+   "id": "spin_time",
+   "pm": "ours, 5 percent",
+   "title": "Time for the bare balance to stop",
+   "when": "from 109 rad/s, no hairspring, lying dial down",
+   "unit": "s",
+   "model": 75.3,
+   "measured": 61.9,
+   "error": 3,
+   "kind": "measured",
+   "seen": true,
+   "origin": "In part, as above. With the hand law it came to 63.7 s for a thin rim, a hit then, and 58.4 for the true one. It also leans on the weighed balance.",
+   "off": 13.4,
+   "inside": false,
+   "split": false,
+   "door": 9.7,
+   "narrow": true,
+   "verdict": "miss",
+   "text": "The last seconds are all rubbing at the pivot end, the part of our friction with the weakest source, and that is where ours runs on too long.",
+   "source": "B. Naperkoski, thesis, Virginia Tech, 2022, PDF p70 and p78, Table 6",
+   "link": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/de16823f-d950-46e5-997c-22a892498e8f/content"
+  },
+  {
+   "id": "oil_thick",
+   "pm": "rounding of the printed figures; the source gives no error",
+   "title": "Loss on edge over flat, thick oil",
+   "when": "Rolex 3130 balance, 4 Hz, 280 degrees, oil of 12.9 St; model over nine guesses of the balance's size and pivot",
+   "unit": "times",
+   "model": [
+    1.02,
+    1.16
+   ],
+   "measured": 1.21,
+   "error": 0.01,
+   "kind": "measured",
+   "origin": "No. Seen by the team after the friction law was written.",
+   "off": 0.05,
+   "inside": false,
+   "split": false,
+   "door": 13.2,
+   "narrow": true,
+   "verdict": "miss",
+   "text": "In the model thick oil lifts the pivot off the jewel, and the difference between lying and hanging goes away. In ten real watches it stays, so the pivots go on rubbing. With the thin oil a watch really gets, the model rubs too, so the 6497-1 runs above do not lean on this.",
+   "source": "Rolex SA, US 11392091 B2, description of figures 3 to 8",
+   "link": "https://patents.google.com/patent/US11392091B2/en"
+  },
+  {
+   "id": "oil_thin",
+   "pm": "as above",
+   "title": "Loss on edge over flat, 9010",
+   "when": "as above, Moebius 9010, 1.2 St",
+   "unit": "times",
+   "model": [
+    1.15,
+    1.58
+   ],
+   "measured": 1.31,
+   "error": 0.01,
+   "kind": "measured",
+   "origin": "No.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 34.4,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "The size, weight and pivot of the 3130's balance are not on file, and they decide the answer. A micrometer on one 3130 balance would make it a test.",
+   "source": "Rolex SA, US 11392091 B2, description of figures 3 to 8",
+   "link": "https://patents.google.com/patent/US11392091B2/en"
+  },
+  {
+   "id": "oil_growth",
+   "pm": "as above",
+   "title": "Flat loss, thickest oil over 9010",
+   "when": "as above, 44 St over 1.2 St",
+   "unit": "times",
+   "model": [
+    1.33,
+    2.75
+   ],
+   "measured": 1.49,
+   "error": 0.01,
+   "kind": "measured",
+   "origin": "No.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 96.6,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "The guessed sizes decide this one too. All ten oils, thinnest first, flat loss as a multiple of 9010, measured then model: 9010 1.00 then 1 to 1; A (PAO) 0.99 then 1 to 1; HP500 1.07 then 1.03 to 1.13; B (PAO) 1.07 then 1.03 to 1.19; HP750 1.09 then 1.04 to 1.2; HP1000 1.12 then 1.05 to 1.29; C (PAO) 1.13 then 1.07 to 1.41; HP1300 1.16 then 1.07 to 1.41; D (PAO) 1.22 then 1.14 to 1.77; E (PAO) 1.49 then 1.33 to 2.75.",
+   "source": "Rolex SA, US 11392091 B2, description of figures 3 to 8",
+   "link": "https://patents.google.com/patent/US11392091B2/en"
+  },
+  {
+   "id": "tick_middle",
+   "pm": "reading the picture",
+   "title": "Middle noise of the tick",
+   "when": "dial up, wound so that a timing machine prints 277 degrees; from the first noise to the start of the second",
+   "unit": "ms",
+   "model": 2.6,
+   "measured": 3.9,
+   "error": 0.3,
+   "kind": "measured",
+   "origin": "No. The first noise and the landing agree because the swing was matched through them; the noise between is free.",
+   "off": 1.3,
+   "inside": false,
+   "split": false,
+   "door": 15.4,
+   "narrow": true,
+   "verdict": "miss",
+   "text": "Ours comes too early, and the weight of the parts explains only some of it: with the masses of our own solids it comes at 2.6 ms, with wheel and fork scaled up to the weights measured on a real 6497-1 (20.1 and 14.2 mg, a 2022 thesis) at 2.9, with the turning masses that thesis gives (0.77 and 0.51 mg cm2, ours 0.40 and 0.47) at 3. The recording is quiet from 6.2 to 9.3 ms, where the model strikes a second time at 7.7 and 6.9 ms.",
+   "source": "watchrepairtalk.com topic 34934, scope screen, watch W02, 2.12.2025",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "tick_after",
+   "pm": "reading the picture",
+   "title": "Last noise after the landing",
+   "when": "as above, from the first noise",
+   "unit": "ms",
+   "model": 10.7,
+   "measured": [
+    11.8,
+    12.9
+   ],
+   "error": 0.3,
+   "kind": "measured",
+   "origin": "No.",
+   "off": 1.1,
+   "inside": false,
+   "split": false,
+   "door": 13.8,
+   "narrow": true,
+   "verdict": "miss",
+   "text": "The model's last blow is the wheel bouncing on the stone. We do not know whether the late noise in the recording is a blow or the case ringing.",
+   "source": "watchrepairtalk.com topic 34934, scope screen, watch W02, 2.12.2025",
+   "link": "https://www.watchrepairtalk.com/topic/34934-amplitude-delta-differences-between-wristwatches-and-pocket-watches/"
+  },
+  {
+   "id": "tick_screen",
+   "pm": "reading the picture",
+   "title": "Middle noise on Witschi's screen",
+   "when": "share of the time from first noise to landing, at 297 degrees",
+   "unit": "share",
+   "model": 0.26,
+   "measured": 0.33,
+   "error": 0.02,
+   "kind": "measured",
+   "origin": "No.",
+   "off": 0.07,
+   "inside": false,
+   "split": false,
+   "door": 12.1,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "text": "Another calibre, 28800 beats and 52 degrees of lift. It still points the same way as W02, whose share is 0.39: real middle noises come later than ours.",
+   "source": "Witschi training course 71.1010D35e, October 2010, p11",
+   "link": "https://www.welwynwatches.co.uk/uploads/9/1/4/3/9143536/witschi_training_course.pdf"
+  },
+  {
+   "id": "eta_most",
+   "title": "ETA's limit on the swing, wound",
+   "when": "dial up, 1 h after winding, the hardest of ETA's 1 to 3",
+   "unit": "deg",
+   "model": 303.2,
+   "measured": 320,
+   "limit": "at most",
+   "error": null,
+   "kind": "published",
+   "origin": "In part: the torque comes from the same sheet, and it was looked up again when an early run seemed to break this limit, its true swing having been compared by mistake. With the older torque, 21.08, today's engine gives 312 and passes too.",
+   "off": 0,
+   "inside": true,
+   "split": true,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "model_if_44_is_between_noises": 332.8,
+   "text": "With the machine's reading at 303 the limit is kept, with the true swing of 333 it is broken, so it all hangs on what ETA means by 44 degrees.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "eta_least",
+   "title": "ETA's limit on the swing, 24 h",
+   "when": "6 up, 24 h",
+   "unit": "deg",
+   "model": 230.6,
+   "measured": 180,
+   "limit": "at least",
+   "error": null,
+   "kind": "published",
+   "origin": "In part, through the torque.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "hit",
+   "model_if_44_is_between_noises": 250.9,
+   "text": "A wide limit: passing it proves little.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "eta_spread",
+   "title": "ETA's limit between positions",
+   "when": "fully wound, all six positions, worst place for the poise error",
+   "unit": "s/day",
+   "model": 10.1,
+   "measured": 30,
+   "limit": "at most",
+   "error": null,
+   "kind": "published",
+   "origin": "No.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "hit",
+   "text": "The tighter of ETA's two grades; the plain one allows 40. Kept with either play at the pins, 0.030 or 0.011 mm.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "eta_isochronism",
+   "title": "ETA's limit on rate change, 24 h",
+   "when": "dial up, wound less 24 h, either sign",
+   "unit": "s/day",
+   "model": 2.3,
+   "measured": 20,
+   "limit": "at most",
+   "error": null,
+   "kind": "published",
+   "origin": "No.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "hit",
+   "text": "The tighter grade; the plain one allows 30. The size passes, the direction is the miss reported above.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "eta_rate",
+   "title": "ETA's limits on the rate",
+   "when": "dial up, fully wound",
+   "unit": "s/day",
+   "model": -3,
+   "measured": [
+    0,
+    24
+   ],
+   "error": null,
+   "kind": "published",
+   "origin": "Yes: the hairspring is cut to keep time at 270 degrees.",
+   "tuned": true,
+   "off": 3,
+   "inside": false,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "Set by construction.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "eta_hours",
+   "title": "Running time, ETA's least",
+   "when": "dial up, until the swing falls under 65 degrees",
+   "unit": "h",
+   "model": 51.8,
+   "measured": 46,
+   "limit": "at least",
+   "error": null,
+   "kind": "published",
+   "origin": "Yes: the mainspring's size was looked up again because the first one failed this test and the one on torque below.",
+   "tuned": true,
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "At 46 h the model still swings 187 degrees by the machine.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "club_hours",
+   "pm": "ours",
+   "title": "Running time of four watches",
+   "when": "as above",
+   "unit": "h",
+   "model": 51.8,
+   "measured": [
+    47.9,
+    53.3
+   ],
+   "error": 0.5,
+   "kind": "measured",
+   "origin": "Nothing was set to these four, but see the line above.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 12.6,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "text": "Sold as Swiss, on a page about copies, and one was still running when its owner wrote.",
+   "source": "forum.replica-watch.info 12097, four owners, 2007",
+   "link": "https://forum.replica-watch.info/threads/12097"
+  },
+  {
+   "id": "torque_day",
+   "title": "Torque after 24 h, from full wind",
+   "when": "at the barrel, 24 h after the last turn of the crown",
+   "unit": "N mm",
+   "model": 16.06,
+   "measured": 15.4,
+   "limit": "at least",
+   "error": null,
+   "kind": "published",
+   "origin": "Yes: the curve is fitted to ETA's 19.13 on the same page, and the spring's size was looked up again because 0.175 x 440 mm gave 14.38 here.",
+   "tuned": true,
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "The size now used, 0.165 x 540 mm, is on the 1981 Unitas sheet and at a parts dealer, so it is not a fit. But we went looking because this test failed.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "torque_day_half",
+   "title": "Torque after 24 h, from half a turn down",
+   "when": "at the barrel, 24 h after the point where ETA reads its first torque",
+   "unit": "N mm",
+   "model": 15.33,
+   "measured": 15.4,
+   "limit": "at least",
+   "error": null,
+   "kind": "published",
+   "origin": "Yes, as above.",
+   "tuned": true,
+   "off": 0.07,
+   "inside": false,
+   "split": false,
+   "door": null,
+   "narrow": false,
+   "verdict": "not a fair test",
+   "text": "ETA gives a most half a turn down, 19.13, and a least after 24 h, and does not say from where the 24 h count. We set our spring to the most, so from there the least should be easy, and it is not.",
+   "source": "ETA IH 6497-1 version 10, 25.01.2012, p3 and p4",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  },
+  {
+   "id": "torque_1981",
+   "pm": "the sheet says \"about\"; half of its last round hundred",
+   "title": "Mainspring torque, 1981 sheet",
+   "when": "at the barrel, ours at full wind; the sheet does not say how far it was wound",
+   "unit": "N mm",
+   "model": 19.65,
+   "measured": 20.59,
+   "error": 0.49,
+   "kind": "published",
+   "origin": "No, but our curve is set to another print of the same thing, 19.13 half a turn down (ETA, 2012).",
+   "off": 0.94,
+   "inside": false,
+   "split": false,
+   "door": 4.8,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "text": "Three factory papers print three torques for one spring: about 2100 p mm in 1981 (20.59 N mm), 2150 in 2010 (21.08) and 1950 in 2012 (19.13, called a correction). Ours goes through the last and reaches 19.65 at full wind, 5 percent under 1981. With the 2010 figure our swing would be 312 by the machine where it is now 303.",
+   "source": "FHF/Unitas data sheet 6497 6498, 1981, sheet UT 6.1, page 1",
+   "link": "http://www.clubderelojeria.com/comunicaciones/F/FHF/FHF%206497,%206498.pdf"
+  },
+  {
+   "id": "wire",
+   "pm": "reading the drawing",
+   "title": "Thickness of the hairspring",
+   "when": "as the solver cuts it to beat 18000 with a balance of 63 mg cm2, for a stiffness of the alloy from 165 to 200 GPa",
+   "unit": "um",
+   "model": [
+    44.3,
+    47.2
+   ],
+   "measured": 44,
+   "error": 2,
+   "kind": "measured",
+   "origin": "In part: the spring's height and length come from the same drawing, the thickness does not.",
+   "off": 0.3,
+   "inside": true,
+   "split": false,
+   "door": 15.7,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "text": "Until now we counted this as a hit, at our assumed 190 GPa, which gives 45. The stiffness of Nivarox 2 is not on file; a sister alloy, Ni-Span-C 902, is printed at [165 to 200 GPa](https://www.specialmetals.com/documents/technical-bulletins/ni-span-c-alloy-902.pdf) (p6), and the soft end would miss. Turned round, it measures the alloy: ETA's 44 um asks for 204 GPa, with 14 percent either way for 2 um.",
+   "source": "ETA CT 6497-1, 08.02.2016, p1, p6 and p16, vector drawing",
+   "link": "https://portal.eta.ch/en/technicaldocuments/index/pdf/id/1792/"
+  },
+  {
+   "id": "lift",
+   "pm": "ETA prints a whole number",
+   "title": "Lift angle from ETA's drawn stones",
+   "when": "stones, fork and staff as drawn, for a lock of 1 to 2 degrees",
+   "unit": "deg",
+   "model": [
+    42.2,
+    45.1
+   ],
+   "measured": 44,
+   "error": 0.5,
+   "kind": "published",
+   "origin": "No, but both papers are ETA's. The engine's own 44.0 is no test: its impulse jewel is placed to give 44.",
+   "off": 0,
+   "inside": true,
+   "split": false,
+   "door": 8.9,
+   "narrow": true,
+   "verdict": "not a fair test",
+   "text": "Until now we counted this as a hit, at a textbook lock of 1.5, which gives 43.7. Nobody has measured the lock, and at 1.5 the drawn stones share it badly, 0.59 degrees on the entry stone and 2.41 on the exit. The sheet also shows both stones the wrong way round for this wheel; they were turned and pushed out by 0.16 and 0.05 mm before measuring.",
+   "source": "ETA IH 6497-1, 2012, p2; stones from ETA CT 6497-1, 2016, p6",
+   "link": "http://www.files.masteroftime.ch/6497-1%20ETA%20Manufacturing%20information.pdf"
+  }
+ ],
+ "runs": {
+  "one": {
+   "swing": 332.7573615807261,
+   "machine": 303.16958759079967,
+   "rate": -2.7047671750452196,
+   "gap_ms": 9.23963921254618,
+   "between": 48.182382745273316,
+   "torque": 19.513362383799585,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.3732259455269133,
+   "train_ratio": 4400
+  },
+  "older": {
+   "swing": 342.0957538838705,
+   "machine": 312.0593447485903,
+   "rate": 871.7114630933786,
+   "gap_ms": 8.976419050307793,
+   "between": 48.13131458063596,
+   "torque": 21.455081673676958,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.276534513736106,
+   "train_ratio": 4400
+  },
+  "tick": {
+   "swing": 304.4047973034206,
+   "machine": 277.29899799830247,
+   "rate": -5.179360771611741,
+   "gap_ms": 10.101650215025337,
+   "between": 48.17950921991792,
+   "torque": 16.34699970411184,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.593690197587817,
+   "train_ratio": 4400,
+   "beats": [
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 8.997103689495422
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.4647008226501548,
+      "energy_nJ": 1.3161019788026393
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.222949440663591,
+      "energy_nJ": 5.451537577812898
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.416248684472322,
+      "energy_nJ": 1.331842324061661
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.6418112362431856,
+      "energy_nJ": 8.05872264680871
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.1137443154456435,
+      "energy_nJ": 1.7304349364486988
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.746203610664804,
+      "energy_nJ": 26.608955612016317
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.010228151912546,
+      "energy_nJ": 6.581150207288959
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.102957521522125,
+      "energy_nJ": 1.9734013014222984
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.661047253403332,
+      "energy_nJ": 8.11598858867853
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.058766158231425,
+      "energy_nJ": 114.39059170108195
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.617546531592748,
+      "energy_nJ": 6.626577902985638
+     }
+    ],
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 8.853674854758221
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.5877538920091574,
+      "energy_nJ": 1.289591286737096
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.495989678033883,
+      "energy_nJ": 11.308355158312287
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.7711317107033118,
+      "energy_nJ": 3.1196822696250415
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.7938474894337872,
+      "energy_nJ": 7.362261065012667
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.796326208212019,
+      "energy_nJ": 8.02073138568427
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 6.882432546293948,
+      "energy_nJ": 15.373742028958924
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.085557977558832,
+      "energy_nJ": 3.940117835304739
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.156733309097163,
+      "energy_nJ": 1.2036099809860725
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.657524965127617,
+      "energy_nJ": 8.114568021963867
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.144535426142909,
+      "energy_nJ": 107.05876380225943
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.694712899020686,
+      "energy_nJ": 6.526657325849647
+     },
+     {
+      "kind": "bank",
+      "t_ms": 10.77972431998031,
+      "energy_nJ": 1.060533790330615
+     }
+    ]
+   ]
+  },
+  "heavy": {
+   "swing": 308.314257838896,
+   "machine": 277.0344697807186,
+   "rate": -5.569140554624852,
+   "gap_ms": 10.111474088654893,
+   "between": 48.84039468652977,
+   "torque": 18.012670185457626,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 3.0465901883653945,
+   "train_ratio": 4400,
+   "beats": [
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 10.246744354354192
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.47805398953837397,
+      "energy_nJ": 1.5782596356831151
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.5585197798805304,
+      "energy_nJ": 8.846180622659045
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.8851416423512077,
+      "energy_nJ": 2.3055782765474415
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.921389372481098,
+      "energy_nJ": 5.568927484127651
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.9251909972027867,
+      "energy_nJ": 5.721830021340567
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.031808098154958,
+      "energy_nJ": 45.298242675107694
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.43270236103999,
+      "energy_nJ": 10.83910849896419
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.57392080591568,
+      "energy_nJ": 3.194124286432339
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.623452730557979,
+      "energy_nJ": 1.0450702400193683
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.539663535045317,
+      "energy_nJ": 9.084695074629224
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.051101362262838,
+      "energy_nJ": 138.98658296344797
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.799932136209556,
+      "energy_nJ": 8.412533120179825
+     }
+    ],
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 9.985496955555462
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.5951956948342385,
+      "energy_nJ": 1.5095881455612945
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.9775409751180426,
+      "energy_nJ": 17.53139734232467
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.2080387343795813,
+      "energy_nJ": 7.715724493179659
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 3.247969105956816,
+      "energy_nJ": 15.094684773089362
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.270889596734605,
+      "energy_nJ": 3.2127260092420054
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 3.299793156450459,
+      "energy_nJ": 2.2940968859343496
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 3.417050544807676,
+      "energy_nJ": 1.0326604153222414
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.1216065406436435,
+      "energy_nJ": 26.465778650051025
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.437740644136603,
+      "energy_nJ": 6.561183272079242
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.548643971157176,
+      "energy_nJ": 1.9807216540085282
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.53659921772454,
+      "energy_nJ": 9.08395531921789
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.171848460950983,
+      "energy_nJ": 125.12592334813053
+     },
+     {
+      "kind": "bank",
+      "t_ms": 10.769719577939263,
+      "energy_nJ": 1.2562736315396978
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.887064877585395,
+      "energy_nJ": 8.219279560960628
+     }
+    ]
+   ]
+  },
+  "screen": {
+   "swing": 326.3940654597365,
+   "machine": 297.36305169016435,
+   "rate": -3.323867682653514,
+   "gap_ms": 9.420059323773877,
+   "between": 48.18187158152375,
+   "torque": 18.777170163451665,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.4194315044021586,
+   "train_ratio": 4400,
+   "beats": [
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 10.351817047427026
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.4339700723510198,
+      "energy_nJ": 1.5140882804926026
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.0733188697859006,
+      "energy_nJ": 6.269727672847641
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.2537971515266264,
+      "energy_nJ": 1.5317678197860598
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.464030709774079,
+      "energy_nJ": 9.260861650785014
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.904396298004208,
+      "energy_nJ": 1.9887542731035524
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.224230923668529,
+      "energy_nJ": 30.595982784836384
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.4706969896563,
+      "energy_nJ": 7.567003893579514
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.55726074911145,
+      "energy_nJ": 2.2690044614717753
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.008856617771066,
+      "energy_nJ": 9.338417114229994
+     },
+     {
+      "kind": "lock",
+      "t_ms": 9.38002777654745,
+      "energy_nJ": 131.43035944402044
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 9.901463132088395,
+      "energy_nJ": 7.6134571806955735
+     }
+    ],
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 10.186779965817383
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.5488623429816819,
+      "energy_nJ": 1.483670337297158
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.328199997340352,
+      "energy_nJ": 13.005783720509132
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.585065857277691,
+      "energy_nJ": 3.5879043833751734
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.606021736826225,
+      "energy_nJ": 8.467005516605035
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.6083189356422842,
+      "energy_nJ": 9.210532773068692
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.611099146003326,
+      "energy_nJ": 1.0582412055819994
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.7793834151004226,
+      "energy_nJ": 1.1095580939766374
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 6.418571019603636,
+      "energy_nJ": 17.676061287007098
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 6.608186543537009,
+      "energy_nJ": 4.53000284845163
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 6.674628048036535,
+      "energy_nJ": 1.3837665862910922
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.005580366693966,
+      "energy_nJ": 9.336782134175818
+     },
+     {
+      "kind": "lock",
+      "t_ms": 9.460092881913962,
+      "energy_nJ": 122.99395910599021
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 9.973471164267611,
+      "energy_nJ": 7.497785701939002
+     },
+     {
+      "kind": "bank",
+      "t_ms": 10.053552635106211,
+      "energy_nJ": 1.2169614380618237
+     }
+    ]
+   ]
+  },
+  "h46": {
+   "swing": 205.57798506087084,
+   "machine": 187.12088340624945,
+   "rate": -13.538162066636872,
+   "gap_ms": 14.969874281987172,
+   "between": 48.14996599076461,
+   "torque": 7.563557913493694,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 3.8253780971486684,
+   "train_ratio": 4400
+  },
+  "drawn": {
+   "swing": 304.0030947211121,
+   "machine": 277.09016661692914,
+   "rate": -5.0082874488623474,
+   "gap_ms": 10.109258553595035,
+   "between": 48.15420143154922,
+   "torque": 16.1252945290805,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5794525512097266,
+   "train_ratio": 4400,
+   "beats": [
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 7.93221523187615
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.41789489844923366,
+      "energy_nJ": 1.1783232077851422
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.2151490654787054,
+      "energy_nJ": 5.179821606631375
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.405157722526141,
+      "energy_nJ": 1.2772725007684456
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.6109499674387138,
+      "energy_nJ": 8.007091906615111
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.0646029356722337,
+      "energy_nJ": 1.711880799197844
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.74369077906556,
+      "energy_nJ": 25.802177788137463
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.003608596528267,
+      "energy_nJ": 6.388642829655792
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.094887800815354,
+      "energy_nJ": 1.9167783489407468
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.673364712662558,
+      "energy_nJ": 7.134668479789402
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.066918205437148,
+      "energy_nJ": 112.42177741790115
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.621050197485715,
+      "energy_nJ": 6.575341171029806
+     }
+    ],
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 7.7933045982022096
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.5295703285113085,
+      "energy_nJ": 1.1458341522854156
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.483776912941771,
+      "energy_nJ": 10.588788118197455
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.753747379893312,
+      "energy_nJ": 2.9599175558746738
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.7676382775485564,
+      "energy_nJ": 7.212205257226781
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.7692670046737256,
+      "energy_nJ": 7.967132957518611
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.7710767422126636,
+      "energy_nJ": 1.0157723372924445
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 6.880988038414415,
+      "energy_nJ": 14.90165564359451
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.080787226694696,
+      "energy_nJ": 3.8230647231472727
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.150794709371411,
+      "energy_nJ": 1.168477350223544
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.66985968666556,
+      "energy_nJ": 7.133405218639799
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.151600352162227,
+      "energy_nJ": 105.3166910902761
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.698597569431811,
+      "energy_nJ": 6.5090858871370845
+     },
+     {
+      "kind": "bank",
+      "t_ms": 10.69931951793679,
+      "energy_nJ": 1.3033353418525642
+     }
+    ]
+   ]
+  },
+  "CH@0": {
+   "swing": 329.45900419232055,
+   "machine": 300.15978416480596,
+   "rate": -3.0305301501332593,
+   "gap_ms": 9.33228815634548,
+   "between": 48.18212883568084,
+   "torque": 19.129879482975934,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.3969587956409466,
+   "train_ratio": 4400
+  },
+  "FH@0": {
+   "swing": 329.45900419232055,
+   "machine": 300.15978416480596,
+   "rate": -3.0305301501332593,
+   "gap_ms": 9.33228815634548,
+   "between": 48.18212883568084,
+   "torque": 19.129879482975934,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.3969587956409466,
+   "train_ratio": 4400
+  },
+  "6H@0": {
+   "swing": 278.5804066510391,
+   "machine": 255.90760738042133,
+   "rate": -8.485727221872352,
+   "gap_ms": 10.945965930766821,
+   "between": 47.74514024134339,
+   "torque": 19.129879482975937,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5528290893246375,
+   "train_ratio": 4400
+  },
+  "weighed": {
+   "swing": 306.8917563446533,
+   "machine": 277.0297543877731,
+   "rate": -5.471799570206315,
+   "gap_ms": 10.111574531860734,
+   "between": 48.61702726084705,
+   "torque": 17.40191779946923,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.871837077807138,
+   "train_ratio": 4400,
+   "beats": [
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 10.152387386375453
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.4900371451239671,
+      "energy_nJ": 1.5227283850478097
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.424634229399203,
+      "energy_nJ": 7.614973885243173
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.69687957568987,
+      "energy_nJ": 1.9332791307946466
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 2.815814082486323,
+      "energy_nJ": 5.054189701551556
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 2.816224299449388,
+      "energy_nJ": 4.935408690997893
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.9236029116733775,
+      "energy_nJ": 37.87490478779793
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.27271972077126,
+      "energy_nJ": 9.173140131656266
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 8.395555274836042,
+      "energy_nJ": 2.7205277217335007
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.583583301752352,
+      "energy_nJ": 9.075512900707464
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.057535064680767,
+      "energy_nJ": 129.3742290075729
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.734048252745154,
+      "energy_nJ": 7.677183396490907
+     }
+    ],
+    [
+     {
+      "kind": "jewel_strikes_notch",
+      "t_ms": 0,
+      "energy_nJ": 9.939359722405442
+     },
+     {
+      "kind": "jewel_touch",
+      "t_ms": 0.6136290059766125,
+      "energy_nJ": 1.4747919725179546
+     },
+     {
+      "kind": "impulse_starts",
+      "t_ms": 2.7889107341665387,
+      "energy_nJ": 15.368121370946827
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.0467945799244056,
+      "energy_nJ": 6.37446021431432
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 3.075424323866649,
+      "energy_nJ": 13.787997849898625
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.0913264195508994,
+      "energy_nJ": 2.8471703512662643
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 3.116682649506597,
+      "energy_nJ": 1.5923038744470024
+     },
+     {
+      "kind": "jewel_impulse",
+      "t_ms": 3.2569444883772114,
+      "energy_nJ": 1.2008354415547242
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.028746327019331,
+      "energy_nJ": 22.04328296804775
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.301592683994329,
+      "energy_nJ": 5.534580733610009
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 7.397265743722237,
+      "energy_nJ": 1.6725044674263623
+     },
+     {
+      "kind": "bank",
+      "t_ms": 9.580320634257955,
+      "energy_nJ": 9.074432926913287
+     },
+     {
+      "kind": "lock",
+      "t_ms": 10.165616481543793,
+      "energy_nJ": 118.16557849277862
+     },
+     {
+      "kind": "tooth_strikes",
+      "t_ms": 10.825864438163801,
+      "energy_nJ": 7.874783131425701
+     }
+    ]
+   ]
+  },
+  "3H@0": {
+   "swing": 278.48297732791116,
+   "machine": 255.82691851423965,
+   "rate": -12.450099073204868,
+   "gap_ms": 10.949424416432185,
+   "between": 47.74475775131652,
+   "torque": 19.129879482975944,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5552794330174766,
+   "train_ratio": 4400
+  },
+  "9H@0": {
+   "swing": 278.768413161684,
+   "machine": 256.0703658702691,
+   "rate": -6.367697089983082,
+   "gap_ms": 10.939002902974648,
+   "between": 47.74651594359457,
+   "torque": 19.12987948297593,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.550332919095233,
+   "train_ratio": 4400
+  },
+  "FH@24": {
+   "swing": 301.7006597632937,
+   "machine": 274.8317359125931,
+   "rate": -5.380415292247065,
+   "gap_ms": 10.192336256820989,
+   "between": 48.179147584261294,
+   "torque": 16.060281345007038,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.616840609771076,
+   "train_ratio": 4400
+  },
+  "CH@24": {
+   "swing": 301.7006597632937,
+   "machine": 274.8317359125931,
+   "rate": -5.380415292247065,
+   "gap_ms": 10.192336256820989,
+   "between": 48.179147584261294,
+   "torque": 16.060281345007038,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.616840609771076,
+   "train_ratio": 4400
+  },
+  "6H@24": {
+   "swing": 250.87574306997215,
+   "machine": 230.59069765035377,
+   "rate": -11.631034545003516,
+   "gap_ms": 12.147732740625017,
+   "between": 47.69915113512504,
+   "torque": 16.06028134500707,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.8100838648132953,
+   "train_ratio": 4400
+  },
+  "12H@0": {
+   "swing": 278.51107547742623,
+   "machine": 255.85286359429588,
+   "rate": -10.31779638017305,
+   "gap_ms": 10.94830756693792,
+   "between": 47.74422946165762,
+   "torque": 19.129879482975944,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5496686637092036,
+   "train_ratio": 4400
+  },
+  "3H@24": {
+   "swing": 250.7903877994926,
+   "machine": 230.5247829625304,
+   "rate": -15.509811665388185,
+   "gap_ms": 12.151212826272806,
+   "between": 47.69893567565797,
+   "torque": 16.060281345007073,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.813154164669651,
+   "train_ratio": 4400
+  },
+  "9H@24": {
+   "swing": 251.04481801292334,
+   "machine": 230.73512745932277,
+   "rate": -8.07147412095901,
+   "gap_ms": 12.140122665822783,
+   "between": 47.70052066262002,
+   "torque": 16.060281345007063,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.806515744754323,
+   "train_ratio": 4400
+  },
+  "3H@none": {
+   "swing": 278.48243800364804,
+   "machine": 255.82324874757086,
+   "rate": -10.39609624652691,
+   "gap_ms": 10.949581467994474,
+   "between": 47.744720213273936,
+   "torque": 19.12987948297592,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.555296253665462,
+   "train_ratio": 4400
+  },
+  "3H@90": {
+   "swing": 278.4830212113995,
+   "machine": 255.82662227104373,
+   "rate": -12.240476520887,
+   "gap_ms": 10.949437071783885,
+   "between": 47.74475183987265,
+   "torque": 19.129879482975934,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5552817991099097,
+   "train_ratio": 4400
+  },
+  "6H@none": {
+   "swing": 278.5808905548194,
+   "machine": 255.91088737357094,
+   "rate": -10.326453076246622,
+   "gap_ms": 10.94582563044928,
+   "between": 47.74517088206464,
+   "torque": 19.12987948297593,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.552815052624169,
+   "train_ratio": 4400
+  },
+  "12H@24": {
+   "swing": 250.79846518158726,
+   "machine": 230.53249061154708,
+   "rate": -11.932661606507011,
+   "gap_ms": 12.150799234006682,
+   "between": 47.69800118014018,
+   "torque": 16.060281345007045,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.805559341900743,
+   "train_ratio": 4400
+  },
+  "6H@90": {
+   "swing": 278.58152552644367,
+   "machine": 255.9146327952216,
+   "rate": -12.385846080425722,
+   "gap_ms": 10.945665450496467,
+   "between": 47.7452091898044,
+   "torque": 19.129879482975902,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5527978800992113,
+   "train_ratio": 4400
+  },
+  "9H@none": {
+   "swing": 278.76912109879277,
+   "machine": 256.07416135107934,
+   "rate": -8.429813606368342,
+   "gap_ms": 10.938840783772763,
+   "between": 47.7465547204112,
+   "torque": 19.129879482975937,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.55031575851028,
+   "train_ratio": 4400
+  },
+  "9H@90": {
+   "swing": 278.76870254721564,
+   "machine": 256.07095261521596,
+   "rate": -6.588003369592599,
+   "gap_ms": 10.93897786105984,
+   "between": 47.74652485281083,
+   "torque": 19.129879482975955,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5503295164157613,
+   "train_ratio": 4400
+  },
+  "12H@none": {
+   "swing": 278.5105596675517,
+   "machine": 255.84955196463548,
+   "rate": -8.473862166243151,
+   "gap_ms": 10.948449284719475,
+   "between": 47.74419847407828,
+   "torque": 19.12987948297592,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5496829583833147,
+   "train_ratio": 4400
+  },
+  "12H@90": {
+   "swing": 278.50995224539747,
+   "machine": 255.84582385863405,
+   "rate": -6.4189051448483525,
+   "gap_ms": 10.94860880530737,
+   "between": 47.74416034500594,
+   "torque": 19.129879482975937,
+   "thickness_um": 45.02450252758662,
+   "push_ms": 2.5496998983209895,
+   "train_ratio": 4400
+  },
+  "stops": {
+   "hours": 51.75
+  }
+ }
+}

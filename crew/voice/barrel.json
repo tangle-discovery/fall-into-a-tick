@@ -1,0 +1,50 @@
+{
+  "barrel": [
+    {"q": "does", "say": "I turn once in 7 hours 20 minutes. One tooth of mine, at most two, pushes the whole watch.", "tag": "calculated", "src": "analysis/hand.md, section 1; analysis/train/README.md, contact ratio 1.54"},
+    {"q": "fails", "say": "ETA says never wash me whole. Water stays inside, and the spring rusts where nobody looks.", "tag": "published", "src": "ETA CT 6497-1 2016 p15; mikrolisk.de, chapter 6"},
+    {"q": "learned", "say": "When a mainspring broke I kicked backwards: a bent tooth, a leaf gone from the centre pinion, or a pivot.", "tag": "published", "src": "Watch Cleaning and Repairing, Cassell, p62"},
+    {"q": "shape", "say": "Beginners think my teeth matter least. If I rub or butt, the push is gone before the train begins.", "tag": "published", "src": "Schultz 1924, section 294, p128"},
+    {"q": "learned", "say": "In me, they said, springs break more often during thunderstorms. Jendritzki still printed it in 1950.", "tag": "published", "src": "Jendritzki, Die Zugfeder, 1950, p5"}
+  ],
+  "barrel_cover": [
+    {"q": "made", "say": "I snap in under an edge, with fingers or against the bench. There is no screw.", "tag": "published", "src": "Hasluck, Watch Jobber's Handybook, 1889, p30"},
+    {"q": "fails", "say": "Turned thinner to make room for a wider spring, I dent when pressed in, and the spring jams.", "tag": "published", "src": "Schultz 1924, section 521, p211"},
+    {"q": "learned", "say": "On fine barrels a notch shows how I must sit. Turned another way, the drum no longer runs flat.", "tag": "published", "src": "Jendritzki, Vom Federhaus, 1983"},
+    {"q": "made", "say": "Loose? Put thin paper on me and tap round my edge with a round hammer. I spread, and hold.", "tag": "published", "src": "Hasluck, Watch Jobber's Handybook, 1889, p46"}
+  ],
+  "barrel_arbor": [
+    {"q": "does", "say": "You turn me. While the watch runs I stand still and the drum goes round me.", "tag": "calculated", "src": "crew/parts/barrel.py"},
+    {"q": "shape", "say": "I am 26 times as thick as the spring. On too thin a core a spring soon breaks.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 1; Schultz 1924, section 507, p207"},
+    {"q": "fails", "say": "Let the spring down too fast and my hook tears out its heart.", "tag": "published", "src": "Jendritzki, Das Gesperr, 1953, p1"}
+  ],
+  "mainspring": [
+    {"q": "does", "say": "I hold six tenths of a joule: an apple lifted 60 centimetres. It pays for 46 hours.", "tag": "calculated", "src": "analysis/hand.md, section 2"},
+    {"q": "shape", "say": "Wound, my tightest coil is stretched 3.7 percent. That is past elastic; I live bent for good.", "tag": "calculated", "src": "analysis/wear/README.md, Fatigue"},
+    {"q": "made", "say": "Do not touch me with bare fingers. Sweat broke the old steel springs within days.", "tag": "published", "src": "Jendritzki, Vom Federhaus, 1983, p4 of the reprint"},
+    {"q": "fails", "say": "When I break, the crown turns for ever and never grows stiff.", "tag": "published", "src": "forumamontres, Unitas 6497 en panne, 9 Sept 2024"},
+    {"q": "learned", "say": "Elgin asked in 1935 why springs break. Mostly rust, too small to see even with a loupe.", "tag": "published", "src": "elgin.watch, DuraPower mainspring"}
+  ],
+  "bridle": [
+    {"q": "does", "say": "I keep the last coil from being bent sharply at the wall, where a full winding pulls hardest.", "tag": "published", "src": "Jendritzki, Die Zugfeder, 1950, p2"},
+    {"q": "fails", "say": "If I lie straight like a bowstring I steal the room of several coils, and the watch may miss its full day.", "tag": "published", "src": "Jendritzki, Die Zugfeder, 1950, p2"}
+  ],
+  "bridle_rivet_1": [
+    {"q": "made", "say": "I am soft on purpose. The spring round me is hard and would crack if I were too.", "tag": "guess", "src": "Jendritzki, Die Zugfeder, 1950, p3: soft steel rivet"}
+  ],
+  "bridle_rivet_2": [
+    {"q": "learned", "say": "Later makers welded instead of riveting. Wound too hard, the bridle broke.", "tag": "published", "src": "Jendritzki, Vom Federhaus, 1983, p3 of the reprint"}
+  ],
+  "grease_floor": [
+    {"q": "does", "say": "Even a spring that greases itself wants me here on the floor.", "tag": "published", "src": "Jendritzki, Vom Federhaus, 1983, p4 of the reprint"}
+  ],
+  "grease_lid": [
+    {"q": "shape", "say": "The spring has 0.15 millimetres to spare in height. My twin on the floor and I share it.", "tag": "calculated", "src": "FHF/Unitas sheet 1981: drum 1.65, spring 1.50"}
+  ],
+  "oil_lower": [
+    {"q": "does", "say": "I am eight times as thick as the oil at the fast wheels. Down here everything is slow and heavy.", "tag": "calculated", "src": "crew/voice/SOURCES_power.md, sum 4"}
+  ],
+  "oil_upper": [
+    {"q": "fails", "say": "This hole has no jewel. Without me, we guess, it wears five times faster.", "tag": "guess", "src": "analysis/wear/README.md, 19 against 3.9 um in ten years"},
+    {"q": "fails", "say": "Too much of me creeps out on top, catches hairs, and stops the balance.", "tag": "published", "src": "Fritts, The Watch Adjuster's Manual, 1894, p13"}
+  ]
+}

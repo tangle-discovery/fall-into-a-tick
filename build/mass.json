@@ -1,0 +1,1162 @@
+{
+ "about": "Inertia is in mg cm2 about the part's own axis (the node axis in the GLB). Groups are what turns together. Where somebody weighed a real one, the difference is printed: it is a check on the drawing. One thing is fitted: the width of the balance rim, solved so that the balance has the published inertia. Its weight is not fitted, nor is anything else. ",
+ "parts": {
+  "winding_stem": {
+   "mass_mg": 98.83253,
+   "inertia_mg_cm2": 0.1712,
+   "centre_mm": [
+    16.90157,
+    -0.0,
+    -0.4
+   ],
+   "density_g_cm3": 7.85
+  },
+  "escape_wheel": {
+   "mass_mg": 7.76758,
+   "inertia_mg_cm2": 0.400469,
+   "centre_mm": [
+    -10.679,
+    -4.398,
+    -0.9275
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pallet_fork": {
+   "mass_mg": 8.53592,
+   "inertia_mg_cm2": 0.309432,
+   "centre_mm": [
+    -7.52259,
+    -7.48618,
+    -0.9275
+   ],
+   "density_g_cm3": 8.47
+  },
+  "pallet_stone_entry": {
+   "mass_mg": 0.55347,
+   "inertia_mg_cm2": 0.015648,
+   "centre_mm": [
+    -7.1067,
+    -5.42602,
+    -0.9275
+   ],
+   "density_g_cm3": 3.98
+  },
+  "pallet_stone_exit": {
+   "mass_mg": 0.56573,
+   "inertia_mg_cm2": 0.026655,
+   "centre_mm": [
+    -9.76064,
+    -7.98954,
+    -0.9275
+   ],
+   "density_g_cm3": 3.98
+  },
+  "guard_pin": {
+   "mass_mg": 0.24984,
+   "inertia_mg_cm2": 0.033733,
+   "centre_mm": [
+    -5.25273,
+    -9.24965,
+    -1.08414
+   ],
+   "density_g_cm3": 8.44
+  },
+  "pallet_arbor": {
+   "mass_mg": 1.09137,
+   "inertia_mg_cm2": 0.000203,
+   "centre_mm": [
+    -7.98038,
+    -6.81085,
+    -1.09689
+   ],
+   "density_g_cm3": 7.85
+  },
+  "centre_wheel": {
+   "mass_mg": 100.36106,
+   "inertia_mg_cm2": 21.405543,
+   "centre_mm": [
+    0.0,
+    0.0,
+    1.022
+   ],
+   "density_g_cm3": 8.44
+  },
+  "third_wheel": {
+   "mass_mg": 73.37086,
+   "inertia_mg_cm2": 7.026377,
+   "centre_mm": [
+    -6.287,
+    2.374,
+    -1.0745
+   ],
+   "density_g_cm3": 8.44
+  },
+  "fourth_wheel": {
+   "mass_mg": 72.12656,
+   "inertia_mg_cm2": 6.735756,
+   "centre_mm": [
+    -10.249,
+    -0.0,
+    0.025
+   ],
+   "density_g_cm3": 8.44
+  },
+  "centre_pinion": {
+   "mass_mg": 54.62847,
+   "inertia_mg_cm2": 0.245907,
+   "centre_mm": [
+    -0.0,
+    -0.0,
+    -0.02497
+   ],
+   "density_g_cm3": 7.85
+  },
+  "third_pinion": {
+   "mass_mg": 15.16247,
+   "inertia_mg_cm2": 0.02672,
+   "centre_mm": [
+    -6.287,
+    2.374,
+    0.11112
+   ],
+   "density_g_cm3": 7.85
+  },
+  "fourth_pinion": {
+   "mass_mg": 9.46397,
+   "inertia_mg_cm2": 0.008829,
+   "centre_mm": [
+    -10.249,
+    0.0,
+    -0.51913
+   ],
+   "density_g_cm3": 7.85
+  },
+  "escape_pinion": {
+   "mass_mg": 5.30353,
+   "inertia_mg_cm2": 0.003438,
+   "centre_mm": [
+    -10.679,
+    -4.398,
+    -0.21986
+   ],
+   "density_g_cm3": 7.85
+  },
+  "barrel": {
+   "mass_mg": 1105.766,
+   "inertia_mg_cm2": 499.243234,
+   "centre_mm": [
+    4.493,
+    8.369,
+    -0.94815
+   ],
+   "density_g_cm3": 8.44
+  },
+  "barrel_cover": {
+   "mass_mg": 314.67623,
+   "inertia_mg_cm2": 89.768126,
+   "centre_mm": [
+    4.47538,
+    8.369,
+    0.38038
+   ],
+   "density_g_cm3": 8.44
+  },
+  "barrel_arbor": {
+   "mass_mg": 219.81871,
+   "inertia_mg_cm2": 4.381385,
+   "centre_mm": [
+    4.48618,
+    8.36955,
+    -0.36
+   ],
+   "density_g_cm3": 7.85
+  },
+  "mainspring": {
+   "mass_mg": 1069.19903,
+   "inertia_mg_cm2": 293.247395,
+   "centre_mm": [
+    4.39618,
+    8.44876,
+    -0.553
+   ],
+   "density_g_cm3": 8.0
+  },
+  "main_plate": {
+   "mass_mg": 11018.42407,
+   "inertia_mg_cm2": 21670.466468,
+   "centre_mm": [
+    -0.74401,
+    -0.9131,
+    -1.26944
+   ],
+   "density_g_cm3": 8.47
+  },
+  "barrel_bridge": {
+   "mass_mg": 5043.12153,
+   "inertia_mg_cm2": 9345.56387,
+   "centre_mm": [
+    6.04382,
+    4.06256,
+    1.00427
+   ],
+   "density_g_cm3": 8.47
+  },
+  "train_bridge": {
+   "mass_mg": 2220.92785,
+   "inertia_mg_cm2": 4851.060522,
+   "centre_mm": [
+    -13.15855,
+    0.94046,
+    1.11423
+   ],
+   "density_g_cm3": 8.47
+  },
+  "pallet_bridge": {
+   "mass_mg": 346.67372,
+   "inertia_mg_cm2": 480.760314,
+   "centre_mm": [
+    -3.66363,
+    -10.36017,
+    -0.55176
+   ],
+   "density_g_cm3": 8.47
+  },
+  "balance_cock": {
+   "mass_mg": 1101.88375,
+   "inertia_mg_cm2": 2530.951596,
+   "centre_mm": [
+    3.98528,
+    -13.9614,
+    1.02779
+   ],
+   "density_g_cm3": 8.47
+  },
+  "jewel_centre_lower": {
+   "mass_mg": 3.94245,
+   "inertia_mg_cm2": 0.02516,
+   "centre_mm": [
+    -0.0,
+    -0.0,
+    -0.91591
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_centre_upper": {
+   "mass_mg": 5.59595,
+   "inertia_mg_cm2": 0.038694,
+   "centre_mm": [
+    -0.0,
+    -0.0,
+    1.50834
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_third_lower": {
+   "mass_mg": 1.1077,
+   "inertia_mg_cm2": 0.002214,
+   "centre_mm": [
+    -6.287,
+    2.374,
+    -1.78547
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_third_upper": {
+   "mass_mg": 3.85508,
+   "inertia_mg_cm2": 0.021024,
+   "centre_mm": [
+    -6.287,
+    2.374,
+    1.51254
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_fourth_lower": {
+   "mass_mg": 1.08833,
+   "inertia_mg_cm2": 0.002208,
+   "centre_mm": [
+    -10.249,
+    -0.0,
+    -1.78599
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_fourth_upper": {
+   "mass_mg": 3.85508,
+   "inertia_mg_cm2": 0.021024,
+   "centre_mm": [
+    -10.249,
+    0.0,
+    1.51254
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_escape_lower": {
+   "mass_mg": 0.64851,
+   "inertia_mg_cm2": 0.000874,
+   "centre_mm": [
+    -10.679,
+    -4.398,
+    -1.76193
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_escape_upper": {
+   "mass_mg": 3.14902,
+   "inertia_mg_cm2": 0.013769,
+   "centre_mm": [
+    -10.679,
+    -4.398,
+    1.5122
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_pallet_lower": {
+   "mass_mg": 0.64851,
+   "inertia_mg_cm2": 0.000874,
+   "centre_mm": [
+    -7.98038,
+    -6.81085,
+    -1.82193
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_pallet_upper": {
+   "mass_mg": 0.64851,
+   "inertia_mg_cm2": 0.000874,
+   "centre_mm": [
+    -7.98038,
+    -6.81085,
+    -0.36807
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_balance_hole_lower": {
+   "mass_mg": 0.39645,
+   "inertia_mg_cm2": 0.000414,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    -1.71262
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_balance_cap_lower": {
+   "mass_mg": 1.13436,
+   "inertia_mg_cm2": 0.002203,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    -1.91782
+   ],
+   "density_g_cm3": 3.98
+  },
+  "shock_setting_lower": {
+   "mass_mg": 3.74791,
+   "inertia_mg_cm2": 0.019919,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    -1.83951
+   ],
+   "density_g_cm3": 8.44
+  },
+  "shock_block_lower": {
+   "mass_mg": 11.66856,
+   "inertia_mg_cm2": 0.128143,
+   "centre_mm": [
+    -4.29027,
+    -10.10804,
+    -1.82814
+   ],
+   "density_g_cm3": 7.85
+  },
+  "incabloc_spring_lower": {
+   "mass_mg": 0.33207,
+   "inertia_mg_cm2": 0.002351,
+   "centre_mm": [
+    -4.2916,
+    -10.29877,
+    -2.08
+   ],
+   "density_g_cm3": 8.0
+  },
+  "jewel_balance_hole_upper": {
+   "mass_mg": 0.39645,
+   "inertia_mg_cm2": 0.000414,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    1.71262
+   ],
+   "density_g_cm3": 3.98
+  },
+  "jewel_balance_cap_upper": {
+   "mass_mg": 1.13436,
+   "inertia_mg_cm2": 0.002203,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    1.91782
+   ],
+   "density_g_cm3": 3.98
+  },
+  "shock_setting_upper": {
+   "mass_mg": 3.74791,
+   "inertia_mg_cm2": 0.019919,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    1.83951
+   ],
+   "density_g_cm3": 8.44
+  },
+  "shock_block_upper": {
+   "mass_mg": 152.08913,
+   "inertia_mg_cm2": 4.22709,
+   "centre_mm": [
+    -4.29027,
+    -10.11035,
+    1.55967
+   ],
+   "density_g_cm3": 7.85
+  },
+  "incabloc_spring_upper": {
+   "mass_mg": 0.33207,
+   "inertia_mg_cm2": 0.002351,
+   "centre_mm": [
+    -4.28894,
+    -9.9216,
+    2.08
+   ],
+   "density_g_cm3": 8.0
+  },
+  "balance_staff": {
+   "mass_mg": 6.65132,
+   "inertia_mg_cm2": 0.00651,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    -0.04472
+   ],
+   "density_g_cm3": 7.85
+  },
+  "roller_table": {
+   "mass_mg": 16.52928,
+   "inertia_mg_cm2": 0.177794,
+   "centre_mm": [
+    -4.27769,
+    -10.1214,
+    -0.4378
+   ],
+   "density_g_cm3": 7.85
+  },
+  "impulse_jewel": {
+   "mass_mg": 0.44552,
+   "inertia_mg_cm2": 0.004788,
+   "centre_mm": [
+    -5.05458,
+    -9.42681,
+    -0.63338
+   ],
+   "density_g_cm3": 3.98
+  },
+  "collet": {
+   "mass_mg": 3.87288,
+   "inertia_mg_cm2": 0.011705,
+   "centre_mm": [
+    -4.3,
+    -10.11018,
+    0.38
+   ],
+   "density_g_cm3": 8.0
+  },
+  "balance_wheel": {
+   "mass_mg": 165.76789,
+   "inertia_mg_cm2": 62.799195,
+   "centre_mm": [
+    -4.29027,
+    -10.11018,
+    0.14683
+   ],
+   "density_g_cm3": 8.44
+  },
+  "hairspring": {
+   "mass_mg": 13.63541,
+   "inertia_mg_cm2": 1.046987,
+   "centre_mm": [
+    -4.35305,
+    -10.02083,
+    0.45
+   ],
+   "density_g_cm3": 8.0
+  },
+  "regulator_pin_holder": {
+   "mass_mg": 8.77068,
+   "inertia_mg_cm2": 0.864597,
+   "centre_mm": [
+    -5.81422,
+    -9.00323,
+    1.38
+   ],
+   "density_g_cm3": 7.85
+  },
+  "stud_holder": {
+   "mass_mg": 8.22992,
+   "inertia_mg_cm2": 0.671414,
+   "centre_mm": [
+    -5.41485,
+    -10.84043,
+    1.16
+   ],
+   "density_g_cm3": 7.85
+  },
+  "regulator_index": {
+   "mass_mg": 5.87496,
+   "inertia_mg_cm2": 0.991446,
+   "centre_mm": [
+    -1.4228,
+    -12.04278,
+    1.7351
+   ],
+   "density_g_cm3": 7.85
+  },
+  "hairspring_stud": {
+   "mass_mg": 2.39594,
+   "inertia_mg_cm2": 0.4339,
+   "centre_mm": [
+    -8.18727,
+    -11.8061,
+    0.84345
+   ],
+   "density_g_cm3": 7.85
+  },
+  "regulator_key": {
+   "mass_mg": 0.87334,
+   "inertia_mg_cm2": 0.158137,
+   "centre_mm": [
+    -7.72859,
+    -7.6121,
+    1.36298
+   ],
+   "density_g_cm3": 7.85
+  },
+  "regulator_pin_1": {
+   "mass_mg": 0.11383,
+   "inertia_mg_cm2": 0.019626,
+   "centre_mm": [
+    -7.6493,
+    -7.66971,
+    0.72182
+   ],
+   "density_g_cm3": 8.44
+  },
+  "regulator_pin_2": {
+   "mass_mg": 0.11383,
+   "inertia_mg_cm2": 0.021523,
+   "centre_mm": [
+    -7.80789,
+    -7.55449,
+    0.72182
+   ],
+   "density_g_cm3": 8.44
+  },
+  "cannon_pinion": {
+   "mass_mg": 32.24251,
+   "inertia_mg_cm2": 0.174236,
+   "centre_mm": [
+    0.0,
+    -0.0,
+    -2.34802
+   ],
+   "density_g_cm3": 7.85
+  },
+  "minute_wheel": {
+   "mass_mg": 123.83773,
+   "inertia_mg_cm2": 8.814306,
+   "centre_mm": [
+    2.47395,
+    -4.46501,
+    -1.56491
+   ],
+   "density_g_cm3": 8.44
+  },
+  "minute_wheel_post": {
+   "mass_mg": 5.8247,
+   "inertia_mg_cm2": 0.004486,
+   "centre_mm": [
+    2.474,
+    -4.465,
+    -1.45876
+   ],
+   "density_g_cm3": 7.85
+  },
+  "hour_wheel": {
+   "mass_mg": 141.83896,
+   "inertia_mg_cm2": 10.670236,
+   "centre_mm": [
+    -0.0,
+    -0.0,
+    -2.15317
+   ],
+   "density_g_cm3": 8.44
+  },
+  "crown": {
+   "mass_mg": 765.07859,
+   "inertia_mg_cm2": 37.14494,
+   "centre_mm": [
+    22.29518,
+    0.0,
+    -0.4
+   ],
+   "density_g_cm3": 7.85
+  },
+  "winding_pinion": {
+   "mass_mg": 33.4141,
+   "inertia_mg_cm2": 0.424931,
+   "centre_mm": [
+    15.4316,
+    -0.00024,
+    -0.40091
+   ],
+   "density_g_cm3": 7.85
+  },
+  "sliding_pinion": {
+   "mass_mg": 46.44531,
+   "inertia_mg_cm2": 0.367697,
+   "centre_mm": [
+    13.50561,
+    0.0,
+    -0.40005
+   ],
+   "density_g_cm3": 7.85
+  },
+  "setting_lever": {
+   "mass_mg": 47.2972,
+   "inertia_mg_cm2": 2.877656,
+   "centre_mm": [
+    15.73728,
+    3.18151,
+    -1.51136
+   ],
+   "density_g_cm3": 7.85
+  },
+  "yoke": {
+   "mass_mg": 70.05222,
+   "inertia_mg_cm2": 21.679915,
+   "centre_mm": [
+    13.34755,
+    -4.29705,
+    -1.49606
+   ],
+   "density_g_cm3": 7.85
+  },
+  "yoke_post": {
+   "mass_mg": 20.30135,
+   "inertia_mg_cm2": 0.049738,
+   "centre_mm": [
+    13.389,
+    -8.3568,
+    -1.39
+   ],
+   "density_g_cm3": 7.85
+  },
+  "yoke_spring": {
+   "mass_mg": 15.99641,
+   "inertia_mg_cm2": 1.210047,
+   "centre_mm": [
+    10.5805,
+    -6.56358,
+    -1.4965
+   ],
+   "density_g_cm3": 8.0
+  },
+  "setting_lever_jumper": {
+   "mass_mg": 236.91529,
+   "inertia_mg_cm2": 305.493703,
+   "centre_mm": [
+    9.45841,
+    -4.20134,
+    -1.98389
+   ],
+   "density_g_cm3": 7.85
+  },
+  "setting_wheel_1": {
+   "mass_mg": 27.20446,
+   "inertia_mg_cm2": 0.473736,
+   "centre_mm": [
+    9.982,
+    -0.0,
+    -1.5135
+   ],
+   "density_g_cm3": 7.85
+  },
+  "setting_wheel_post_1": {
+   "mass_mg": 15.67774,
+   "inertia_mg_cm2": 0.03863,
+   "centre_mm": [
+    9.982,
+    0.0,
+    -1.595
+   ],
+   "density_g_cm3": 7.85
+  },
+  "setting_wheel_2": {
+   "mass_mg": 27.20446,
+   "inertia_mg_cm2": 0.473736,
+   "centre_mm": [
+    7.657,
+    -2.49,
+    -1.5135
+   ],
+   "density_g_cm3": 7.85
+  },
+  "setting_wheel_post_2": {
+   "mass_mg": 10.14799,
+   "inertia_mg_cm2": 0.025005,
+   "centre_mm": [
+    7.657,
+    -2.49,
+    -1.3675
+   ],
+   "density_g_cm3": 7.85
+  },
+  "crown_wheel": {
+   "mass_mg": 351.45934,
+   "inertia_mg_cm2": 31.825968,
+   "centre_mm": [
+    11.15,
+    -0.0,
+    1.44337
+   ],
+   "density_g_cm3": 7.85
+  },
+  "crown_wheel_core": {
+   "mass_mg": 10.13292,
+   "inertia_mg_cm2": 0.117471,
+   "centre_mm": [
+    11.15,
+    -0.0,
+    1.32
+   ],
+   "density_g_cm3": 7.85
+  },
+  "ratchet_wheel": {
+   "mass_mg": 491.70519,
+   "inertia_mg_cm2": 105.576379,
+   "centre_mm": [
+    4.493,
+    8.369,
+    1.6272
+   ],
+   "density_g_cm3": 7.85
+  },
+  "click": {
+   "mass_mg": 38.83369,
+   "inertia_mg_cm2": 1.136826,
+   "centre_mm": [
+    -3.11468,
+    12.75836,
+    1.589
+   ],
+   "density_g_cm3": 7.85
+  },
+  "click_spring": {
+   "mass_mg": 3.76874,
+   "inertia_mg_cm2": 0.169761,
+   "centre_mm": [
+    -2.88845,
+    12.55487,
+    1.08
+   ],
+   "density_g_cm3": 8.0
+  },
+  "screw_barrel_bridge_1": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    14.4971,
+    6.8494,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_barrel_bridge_2": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    -7.8006,
+    11.7001,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_barrel_bridge_3": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    11.4964,
+    -7.9974,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_train_bridge_1": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    -12.848,
+    8.2188,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_train_bridge_2": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    -14.5181,
+    -7.1988,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_balance_cock": {
+   "mass_mg": 34.38811,
+   "inertia_mg_cm2": 0.113536,
+   "centre_mm": [
+    3.47153,
+    -15.34608,
+    0.83888
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_pallet_bridge_1": {
+   "mass_mg": 12.22727,
+   "inertia_mg_cm2": 0.027413,
+   "centre_mm": [
+    -1.93108,
+    -6.87725,
+    -0.77773
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_pallet_bridge_2": {
+   "mass_mg": 12.22727,
+   "inertia_mg_cm2": 0.027413,
+   "centre_mm": [
+    -7.24938,
+    -12.81755,
+    -0.77773
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_crown_wheel": {
+   "mass_mg": 26.58564,
+   "inertia_mg_cm2": 0.276141,
+   "centre_mm": [
+    11.15,
+    0.0,
+    1.7747
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_ratchet_wheel": {
+   "mass_mg": 31.48668,
+   "inertia_mg_cm2": 0.309502,
+   "centre_mm": [
+    4.493,
+    8.369,
+    1.69299
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_click": {
+   "mass_mg": 11.89725,
+   "inertia_mg_cm2": 0.055873,
+   "centre_mm": [
+    -2.812,
+    12.308,
+    1.79367
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_setting_lever": {
+   "mass_mg": 32.6366,
+   "inertia_mg_cm2": 0.062492,
+   "centre_mm": [
+    16.9972,
+    2.201,
+    -0.06355
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_jumper": {
+   "mass_mg": 12.30965,
+   "inertia_mg_cm2": 0.019875,
+   "centre_mm": [
+    8.4128,
+    -5.5994,
+    -1.36988
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_dial_1": {
+   "mass_mg": 4.85721,
+   "inertia_mg_cm2": 0.006947,
+   "centre_mm": [
+    10.42424,
+    -11.28421,
+    -0.63335
+   ],
+   "density_g_cm3": 7.85
+  },
+  "screw_dial_2": {
+   "mass_mg": 4.85721,
+   "inertia_mg_cm2": 0.006947,
+   "centre_mm": [
+    -10.8028,
+    11.16914,
+    -0.63335
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_pallet_bridge_1": {
+   "mass_mg": 9.26449,
+   "inertia_mg_cm2": 0.011505,
+   "centre_mm": [
+    -8.27888,
+    -10.74655,
+    -0.99381
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_pallet_bridge_2": {
+   "mass_mg": 9.26449,
+   "inertia_mg_cm2": 0.011505,
+   "centre_mm": [
+    -4.10788,
+    -6.08155,
+    -0.99381
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_barrel_bridge_1": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    -6.999,
+    14.998,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_barrel_bridge_2": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    14.998,
+    -6.999,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_train_bridge_1": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    -13.598,
+    -10.499,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_train_bridge_2": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    -11.498,
+    5.999,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_balance_cock_1": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    0.7,
+    -16.798,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  },
+  "pin_balance_cock_2": {
+   "mass_mg": 12.19485,
+   "inertia_mg_cm2": 0.015105,
+   "centre_mm": [
+    8.319,
+    -13.999,
+    -0.09311
+   ],
+   "density_g_cm3": 7.85
+  }
+ },
+ "groups": {
+  "balance": {
+   "parts": [
+    "balance_wheel",
+    "balance_staff",
+    "roller_table",
+    "impulse_jewel",
+    "collet"
+   ],
+   "mass_mg": 193.2669,
+   "inertia_mg_cm2": 62.99999,
+   "off_axis_um": [
+    -0.88,
+    0.62
+   ],
+   "note": "without hairspring"
+  },
+  "lever": {
+   "parts": [
+    "pallet_fork",
+    "pallet_stone_entry",
+    "pallet_stone_exit",
+    "guard_pin",
+    "pallet_arbor"
+   ],
+   "mass_mg": 10.9963,
+   "inertia_mg_cm2": 0.38567,
+   "off_axis_um": [
+    369.72,
+    -570.57
+   ],
+   "note": ""
+  },
+  "escape": {
+   "parts": [
+    "escape_wheel",
+    "escape_pinion"
+   ],
+   "mass_mg": 13.0711,
+   "inertia_mg_cm2": 0.40391,
+   "off_axis_um": [
+    0.0,
+    -0.0
+   ],
+   "note": ""
+  },
+  "fourth": {
+   "parts": [
+    "fourth_wheel",
+    "fourth_pinion"
+   ],
+   "mass_mg": 81.5905,
+   "inertia_mg_cm2": 6.74458,
+   "off_axis_um": [
+    -0.0,
+    -0.0
+   ],
+   "note": "without a seconds hand"
+  },
+  "third": {
+   "parts": [
+    "third_wheel",
+    "third_pinion"
+   ],
+   "mass_mg": 88.5333,
+   "inertia_mg_cm2": 7.0531,
+   "off_axis_um": [
+    0.0,
+    -0.0
+   ],
+   "note": ""
+  },
+  "centre": {
+   "parts": [
+    "centre_wheel",
+    "centre_pinion",
+    "cannon_pinion"
+   ],
+   "mass_mg": 187.232,
+   "inertia_mg_cm2": 21.82569,
+   "off_axis_um": [
+    -0.0,
+    -0.0
+   ],
+   "note": "without a minute hand"
+  },
+  "barrel": {
+   "parts": [
+    "barrel",
+    "barrel_cover"
+   ],
+   "mass_mg": 1420.4422,
+   "inertia_mg_cm2": 589.01136,
+   "off_axis_um": [
+    -3.9,
+    0.0
+   ],
+   "note": "drum and cover, spring and arbor apart"
+  },
+  "hairspring": {
+   "parts": [
+    "hairspring"
+   ],
+   "mass_mg": 13.6354,
+   "inertia_mg_cm2": 1.04699,
+   "off_axis_um": [
+    -62.78,
+    89.36
+   ],
+   "note": ""
+  }
+ },
+ "against": [
+  {
+   "what": "balance, mass in mg",
+   "drawn": 193.267,
+   "other": 199.0,
+   "off_percent": -2.9,
+   "source": "weighed, +/-0.2: Naperkoski 2022, validation/outside/thesis_6497.csv"
+  },
+  {
+   "what": "pallet fork, mass in mg",
+   "drawn": 10.996,
+   "other": 14.2,
+   "off_percent": -22.6,
+   "source": "weighed, +/-0.2: Naperkoski 2022, validation/outside/thesis_6497.csv"
+  },
+  {
+   "what": "escape wheel with pinion, mass in mg",
+   "drawn": 13.071,
+   "other": 20.1,
+   "off_percent": -35.0,
+   "source": "weighed, +/-0.2: Naperkoski 2022, validation/outside/thesis_6497.csv"
+  },
+  {
+   "what": "balance, inertia in mg cm2",
+   "drawn": 63.0,
+   "other": 63.0,
+   "off_percent": -0.0,
+   "source": "published, 1981 sheet: movement.yaml balance.inertia"
+  },
+  {
+   "what": "pallet fork, inertia in mg cm2",
+   "drawn": 0.386,
+   "other": 0.51,
+   "off_percent": -24.4,
+   "source": "not measured, from the author's own drawing: Naperkoski 2022, validation/outside/thesis_6497.csv"
+  },
+  {
+   "what": "escape wheel, inertia in mg cm2",
+   "drawn": 0.404,
+   "other": 0.77,
+   "off_percent": -47.5,
+   "source": "not measured, from the author's own drawing: Naperkoski 2022, validation/outside/thesis_6497.csv"
+  }
+ ],
+ "total_g": 26.2838
+}
