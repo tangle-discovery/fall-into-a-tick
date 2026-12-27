@@ -5,6 +5,8 @@
 
 The works of a wind-up watch, 36.6 mm across, a little less than a table tennis ball. You start at arm's length, where it beats five times a second, and fall in: the closer your eye gets, the slower time runs. At 0.04 mm you stand on a ruby while a steel tooth comes down on it, and one tick lasts about a minute.
 
+**Fall in, in your browser: https://disco.tangle.tools/posts/2bd51469efa3f7d16a6ca91b82b3c502**
+
 **Calculated, never built or tested. No watchmaker has looked at it.** It is drawn after a real Swiss movement, the ETA/Unitas 6497-1, from sheets its makers have published. Held against other people's measurements of real watches it agrees with 6 of 28, all of them wide ranges, and misses 7; the other 15 turned out not to be fair tests. It was made by a team of AI agents on 24 December 2026.
 
 <table>
